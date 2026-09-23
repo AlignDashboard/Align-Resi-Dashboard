@@ -7,7 +7,9 @@ page, cut down to a whitelist, and re-encrypted with the same password.
 
 Fixture-free: every tracker page is built and encrypted here, in a temp dir,
 with a throwaway password, so nothing needs the real tracker, its password or
-the network.
+the network. **Every figure in `data()` is invented** -- this file is public and
+the tracker's data is not -- and internally consistent, so the arithmetic checks
+have something true to check. Keep it that way: never paste a real row in.
 
 The checks that matter are the invisible failures:
 
@@ -26,7 +28,9 @@ The checks that matter are the invisible failures:
 Run: python scripts/test_rental_tracker.py
 """
 import base64
+import contextlib
 import hashlib
+import io
 import json
 import os
 import pathlib
@@ -209,6 +213,17 @@ def main():
         p = opened(out)
         check("lease_detail.html imports too, with no stated occupancy",
               code == 0 and p["occ_stated"] == {} and p["properties"][0] == "The Landing")
+        # The scheduled refresh logs to a PUBLIC Actions page, so its quiet mode
+        # must say no more than the file's own plaintext: totals and a date.
+        loud, quiet = io.StringIO(), io.StringIO()
+        with contextlib.redirect_stdout(loud):
+            run(tmp, data(), argv_extra=("--dry-run",))
+        with contextlib.redirect_stdout(quiet):
+            run(tmp, data(), argv_extra=("--dry-run", "--quiet"))
+        check("--quiet names no building and no date span, where the normal log does",
+              "Brand New" in loud.getvalue() and "2026-05-12 .." in loud.getvalue()
+              and not any(x in quiet.getvalue() for x in ("Brand New", "The Landing", "Chorus", " .. "))
+              and "2 leases" in quiet.getvalue(), quiet.getvalue())
         about = t._about('<div class="sub">write to someone@example.com</div>')
         check("a sources line carrying an email address is refused", about is None)
         d = data()
