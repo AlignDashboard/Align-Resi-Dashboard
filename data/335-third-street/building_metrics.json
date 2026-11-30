@@ -127,6 +127,20 @@
       "first_tours_attended": 20.0,
       "applications_completed": 3.0,
       "leases_signed": 4.0
+    },
+    {
+      "as_of": "2026-11-30",
+      "source_file": "metrics-building-2026-11-30.csv",
+      "landed_at": "2026-11-30T18:53:47.450Z",
+      "heading": "335 3rd Street",
+      "occupancy": 26.3158,
+      "exposure": 52.6316,
+      "vacant_units": 28.0,
+      "new_prospects": 129.0,
+      "first_tours_booked": 25.0,
+      "first_tours_attended": 17.0,
+      "applications_completed": 4.0,
+      "leases_signed": 4.0
     }
   ]
 }
