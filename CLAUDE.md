@@ -3416,7 +3416,7 @@ The sweep is scoped, and each limit exists for a reason:
 | Never a name two report types claim | Reported and skipped. Entries agreeing on `report_type` *and* `parser` are one claim wearing two folder names (the funnel parses from two folders, delinquency from two), so only a real disagreement is ambiguous |
 | Never over an existing download | Two folders holding one filename would overwrite on disk and let the second parse win |
 
-`scripts/test_fetch_sweep.py` holds this down — 32 checks against a stubbed Drive
+`scripts/test_fetch_sweep.py` holds this down — 39 checks against a stubbed Drive
 mirroring the real layout, no network or fixtures. Both archive protections are
 tested *independently*: removing either one alone fails a check, since the name
 guard would otherwise cover for the missing tree scoping.
@@ -3429,6 +3429,19 @@ many times, and its default is never. So one 500 on one download ended run
 `API_RETRIES` (5, about a minute of backoff at worst) now goes on every folder
 listing and every download chunk; `test_fetch_sweep.py` section 8 drives the
 real calls against a recording client, and dropping either fails a check.
+
+**A file whose Drive name has lost its extension is read by its Drive type.**
+The Landing's rent roll of 2026-11-30 arrived as `2026-11-30 RentRoll11_30_2026
+- Landing`, no `.xlsx`. Drive still records it as a spreadsheet, but every
+`file_glob` is matched on the name, so the folder pass left it out; the rescue
+sweep took it on `*rentroll*`; and openpyxl refuses a path with no Excel
+extension before it reads a byte. Every step would have been green and the
+roll a week stale. `with_extension` in `fetch_drive` now gives a name with no
+extension the pipeline knows the one its `mimeType` implies, logs a `[note]`
+naming both, and keeps Drive's own name as `drive_name` in the manifest. A name
+that already carries an extension is never touched, right or wrong — the
+lease tradeout report is an `.xlsx` named `.XLS`, and its parser handles that
+from the bytes. `test_fetch_sweep.py` section 9, verified by mutation.
 
 ### A snapshot report never walks backwards
 

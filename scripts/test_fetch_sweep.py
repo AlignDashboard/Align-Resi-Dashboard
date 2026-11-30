@@ -327,6 +327,40 @@ def main():
           {n for v in claimed_by.values() for n in v} | set(nobody)
           <= {e["name"] for e in man})
 
+    print("\n9. a Drive name that has lost its extension still reaches its parser")
+    # The Landing's rent roll of 2026-11-30 arrived named without ".xlsx".
+    # The folder pass left it out on Rent Roll's *.xlsx glob, the sweep took it
+    # on its name, and openpyxl refuses a path with no Excel extension -- so it
+    # would have failed to parse with the rent roll a week stale on the page.
+    bare = "2026-11-30 RentRoll11_30_2026 - Landing"
+    man = run(fd, {"R": [(FOLDER, "Rent Roll", "rr"), (FOLDER, "_Unsorted", "u"),
+                         (FOLDER, "Historical Tradeout Reports", "ht"),
+                         (FOLDER, "EliseAI Reports", "el")],
+                   "rr": [(FILE, bare, "n1")],
+                   "u": [(FILE, "RentRoll11.30.2026 - Chorus", "n2")],
+                   "ht": [(FILE, "LeaseTradeoutReport-Landing.XLS", "n3")],
+                   "el": [("text/csv", "metrics-building-2026-11-30", "n4")]})
+    by_id = {e["drive_id"]: e for e in man}
+    rr = by_id.get("n1", {})
+    check("a bare name in its own folder is taken by the folder pass",
+          rr and not rr.get("rescued_by_name") and rr.get("report_type") == "rent_roll")
+    check("...under the extension its Drive type implies, on disk too",
+          rr.get("name") == bare + ".xlsx" and rr.get("path", "").endswith(bare + ".xlsx"))
+    check("...and the manifest keeps the name Drive gave it",
+          rr.get("drive_name") == bare)
+    check("a dotted name with no real extension gets one too, in the sweep",
+          by_id.get("n2", {}).get("name") == "RentRoll11.30.2026 - Chorus.xlsx"
+          and by_id.get("n2", {}).get("rescued_by_name"))
+    check("a name that already carries an extension is left alone, wrong or not",
+          by_id.get("n3", {}).get("name") == "LeaseTradeoutReport-Landing.XLS"
+          and "drive_name" not in by_id.get("n3", {}))
+    check("a bare CSV is read as a .csv and claimed by the CSV entry",
+          by_id.get("n4", {}).get("name") == "metrics-building-2026-11-30.csv"
+          and by_id.get("n4", {}).get("report_type") == "bldg_metrics_csv")
+    check("a type the pipeline has no extension for is left as Drive named it",
+          fd.with_extension({"name": "notes", "mimeType": "application/octet-stream"})
+          == {"name": "notes", "mimeType": "application/octet-stream"})
+
     print("\n8. a transient Drive error is retried, not fatal")
     # The real list and download calls, against a client that records what it
     # is asked. The library only retries a 500 or a 429 when num_retries says

@@ -95,6 +95,35 @@ READ_FROM_DISK = {
                         "CSV in _downloads/bldg_metrics_csv/",
 }
 
+# A file whose Drive name has lost its extension. Drive keeps the file's type
+# in mimeType whatever the name says, but every entry's file_glob is matched
+# against the name, and openpyxl refuses a path that does not end in an Excel
+# extension before it reads a byte. The Landing's rent roll of 2026-11-30
+# arrived as "2026-11-30 RentRoll11_30_2026 - Landing": the folder pass left it
+# out on the glob, the rescue sweep took it on its name, and the parser would
+# have refused it. So a name with no extension the pipeline knows gets the one
+# its Drive type implies, and the log says it did. A name that already carries
+# one is never touched, right or wrong: the lease tradeout report is an .xlsx
+# named .XLS, and its parser deals with that from the bytes.
+MIME_EXT = {
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": ".xlsx",
+    "application/vnd.ms-excel.sheet.macroEnabled.12": ".xlsm",
+    "application/vnd.ms-excel": ".xls",
+    "text/csv": ".csv",
+    "application/pdf": ".pdf",
+}
+KNOWN_EXT = set(MIME_EXT.values()) | {".xltx", ".xltm", ".txt", ".json",
+                                      ".docx", ".doc", ".zip"}
+
+
+def with_extension(f):
+    """f, or a copy named with the extension its Drive type implies."""
+    ext = MIME_EXT.get(f.get("mimeType"))
+    name = f.get("name", "")
+    if not ext or os.path.splitext(name)[1].lower() in KNOWN_EXT:
+        return f
+    return dict(f, name=name + ext, drive_name=name)
+
 
 def _service():
     key = json.loads(os.environ["GDRIVE_SA_KEY"])
@@ -288,7 +317,7 @@ def main():
         def walk(folder_id, rel, depth):
             for f in _list_children(svc, folder_id):
                 if f["mimeType"] != FOLDER_MIME:
-                    out.append(dict(f, _sub=rel or None))
+                    out.append(dict(with_extension(f), _sub=rel or None))
                     continue
                 here = f"{rel}/{f['name']}" if rel else f["name"]
                 where = f"{entry['drive_folder']}/{here}"
@@ -375,6 +404,10 @@ def main():
                 "drive_modified_time": f.get("modifiedTime"),
                 "drive_id": f["id"],
                 "md5": f.get("md5Checksum")}
+        if f.get("drive_name"):
+            item["drive_name"] = f["drive_name"]
+            print(f"[note] {found_in}/{f['drive_name']!r} has no extension in "
+                  f"Drive; read as {f['name']!r}, the type Drive records for it")
         size = int(f.get("size") or 0)
         left = (cache is not None and item["md5"]
                 and entry["report_type"] not in READ_FROM_DISK
@@ -491,6 +524,7 @@ def main():
             for f in _list_children(svc, folder_id):
                 if f["mimeType"] == FOLDER_MIME or f["id"] in claimed:
                     continue
+                f = with_extension(f)
                 hits = [e for e in named if matches(f["name"], e)]
                 # Entries that agree on report_type AND parser are the same claim
                 # wearing two folder names (the funnel parses from two folders,
