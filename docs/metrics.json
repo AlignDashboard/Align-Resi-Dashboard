@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T19:04:48.762486+00:00",
+    "generated_at": "2026-11-30T23:58:44.671593+00:00",
     "portfolio": "Align Asset Management",
     "note": "Populated from uploaded reports. Placeholder charts await their source feeds."
   },
@@ -4540,40 +4540,14 @@
           "mean_tradeout": 0.255398
         },
         "renewals": {
-          "as_of": "2027-01",
+          "as_of": "2027-02",
           "covers": {
-            "from": "2024-02",
-            "to": "2027-01"
+            "from": "2024-04",
+            "to": "2027-02"
           },
-          "landed_at": "2026-11-16T23:28:49.352Z",
-          "source_file": "2026-11-16 Chorus 2026 Renewal Tracker (10).xlsx",
+          "landed_at": "2026-11-30T20:28:47.247Z",
+          "source_file": "2026-11-30 Chorus 2026 Renewal Tracker (11).xlsx",
           "months": [
-            {
-              "month": "2024-02",
-              "leases": 15,
-              "mean_increase": 0.034333,
-              "wtd_increase": 0.03506,
-              "current_rent": 53274.0,
-              "offered_rent": 55141.8,
-              "statuses": {
-                "MTM": 3,
-                "Notice": 5,
-                "Renewed": 10
-              }
-            },
-            {
-              "month": "2024-03",
-              "leases": 15,
-              "mean_increase": 0.034333,
-              "wtd_increase": 0.037402,
-              "current_rent": 60660.0,
-              "offered_rent": 62928.8,
-              "statuses": {
-                "MTM": 2,
-                "Notice": 4,
-                "Renewed": 11
-              }
-            },
             {
               "month": "2024-04",
               "leases": 10,
@@ -4588,46 +4562,6 @@
               }
             },
             {
-              "month": "2024-05",
-              "leases": 19,
-              "mean_increase": 0.054211,
-              "wtd_increase": 0.05232,
-              "current_rent": 70221.0,
-              "offered_rent": 73894.98,
-              "statuses": {
-                "MTM": 1,
-                "Notice": 5,
-                "Renewed": 12,
-                "Sent": 1
-              }
-            },
-            {
-              "month": "2024-06",
-              "leases": 13,
-              "mean_increase": 0.055385,
-              "wtd_increase": 0.054295,
-              "current_rent": 52234.0,
-              "offered_rent": 55070.07,
-              "statuses": {
-                "MTM": 1,
-                "Notice": 5,
-                "Renewed": 7
-              }
-            },
-            {
-              "month": "2024-07",
-              "leases": 17,
-              "mean_increase": 0.052941,
-              "wtd_increase": 0.053148,
-              "current_rent": 68739.0,
-              "offered_rent": 72392.35,
-              "statuses": {
-                "MTM": 1,
-                "Notice": 10,
-                "Renewed": 6
-              }
-            },
-            {
               "month": "2024-08",
               "leases": 17,
               "mean_increase": 0.036765,
@@ -4637,34 +4571,6 @@
               "statuses": {
                 "Notice": 6,
                 "Renewed": 10,
-                "Sent": 1
-              }
-            },
-            {
-              "month": "2024-09",
-              "leases": 15,
-              "mean_increase": 0.020523,
-              "wtd_increase": 0.018863,
-              "current_rent": 61920.0,
-              "offered_rent": 63088.0,
-              "statuses": {
-                "MTM": 1,
-                "Notice": 1,
-                "Renewed": 1,
-                "Sent": 12
-              }
-            },
-            {
-              "month": "2024-10",
-              "leases": 8,
-              "mean_increase": 0.00375,
-              "wtd_increase": 0.0026,
-              "current_rent": 34616.0,
-              "offered_rent": 34706.0,
-              "statuses": {
-                "MTM": 3,
-                "Notice": 4,
-                "Renewed": 3,
                 "Sent": 1
               }
             },
@@ -5003,10 +4909,10 @@
               "current_rent": 77065.0,
               "offered_rent": 89084.0,
               "statuses": {
-                "Notice": 4,
-                "Offer Accepted": 4,
-                "Renewed": 6,
-                "Waiting For Response": 4
+                "MTM": 1,
+                "Notice": 5,
+                "Renewed": 11,
+                "Waiting For Response": 1
               }
             },
             {
@@ -5020,6 +4926,18 @@
                 "Notice": 2,
                 "Offer Accepted": 1,
                 "Waiting For Response": 15
+              }
+            },
+            {
+              "month": "2027-02",
+              "leases": 31,
+              "mean_increase": 0.25398,
+              "wtd_increase": 0.26089,
+              "current_rent": 130897.0,
+              "offered_rent": 165046.7,
+              "statuses": {
+                "Notice": 1,
+                "Pending": 30
               }
             }
           ],

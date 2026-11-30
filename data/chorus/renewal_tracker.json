@@ -1,52 +1,12 @@
 {
   "report_type": "renewal_tracker",
   "property": "Chorus",
-  "as_of": "2027-01",
+  "as_of": "2027-02",
   "covers": {
-    "from": "2024-02",
-    "to": "2027-01"
+    "from": "2024-04",
+    "to": "2027-02"
   },
   "months": [
-    {
-      "month": "2024-02",
-      "rows": 18,
-      "mean_increase": 0.034333,
-      "leases": 15,
-      "current_rent": 53274.0,
-      "offered_rent": 55141.8,
-      "wtd_increase": 0.03506,
-      "statuses": {
-        "MTM": 3,
-        "Notice": 5,
-        "Renewed": 10
-      },
-      "offer_basis": [
-        "offered_rent (a rate)"
-      ],
-      "unresolved": 3,
-      "sheet": "February 2024",
-      "header_row": 14
-    },
-    {
-      "month": "2024-03",
-      "rows": 17,
-      "mean_increase": 0.034333,
-      "leases": 15,
-      "current_rent": 60660.0,
-      "offered_rent": 62928.8,
-      "wtd_increase": 0.037402,
-      "statuses": {
-        "MTM": 2,
-        "Notice": 4,
-        "Renewed": 11
-      },
-      "offer_basis": [
-        "offered_rent (a rate)"
-      ],
-      "unresolved": 2,
-      "sheet": "March 2024",
-      "header_row": 14
-    },
     {
       "month": "2024-04",
       "rows": 14,
@@ -68,67 +28,6 @@
       "header_row": 14
     },
     {
-      "month": "2024-05",
-      "rows": 19,
-      "mean_increase": 0.054211,
-      "leases": 19,
-      "current_rent": 70221.0,
-      "offered_rent": 73894.98,
-      "wtd_increase": 0.05232,
-      "statuses": {
-        "MTM": 1,
-        "Notice": 5,
-        "Renewed": 12,
-        "Sent": 1
-      },
-      "offer_basis": [
-        "offered_rent (a rate)"
-      ],
-      "unresolved": 0,
-      "sheet": "May 2024",
-      "header_row": 14
-    },
-    {
-      "month": "2024-06",
-      "rows": 13,
-      "mean_increase": 0.055385,
-      "leases": 13,
-      "current_rent": 52234.0,
-      "offered_rent": 55070.07,
-      "wtd_increase": 0.054295,
-      "statuses": {
-        "MTM": 1,
-        "Notice": 5,
-        "Renewed": 7
-      },
-      "offer_basis": [
-        "offered_rent (a rate)"
-      ],
-      "unresolved": 0,
-      "sheet": "June 2024",
-      "header_row": 14
-    },
-    {
-      "month": "2024-07",
-      "rows": 17,
-      "mean_increase": 0.052941,
-      "leases": 17,
-      "current_rent": 68739.0,
-      "offered_rent": 72392.35,
-      "wtd_increase": 0.053148,
-      "statuses": {
-        "MTM": 1,
-        "Notice": 10,
-        "Renewed": 6
-      },
-      "offer_basis": [
-        "offered_rent (a rate)"
-      ],
-      "unresolved": 0,
-      "sheet": "July 2024",
-      "header_row": 14
-    },
-    {
       "month": "2024-08",
       "rows": 17,
       "mean_increase": 0.036765,
@@ -146,48 +45,6 @@
       ],
       "unresolved": 0,
       "sheet": "August 2024",
-      "header_row": 14
-    },
-    {
-      "month": "2024-09",
-      "rows": 15,
-      "mean_increase": 0.020523,
-      "leases": 15,
-      "current_rent": 61920.0,
-      "offered_rent": 63088.0,
-      "wtd_increase": 0.018863,
-      "statuses": {
-        "MTM": 1,
-        "Notice": 1,
-        "Renewed": 1,
-        "Sent": 12
-      },
-      "offer_basis": [
-        "offered_rent (a rate)"
-      ],
-      "unresolved": 0,
-      "sheet": "September 2024",
-      "header_row": 14
-    },
-    {
-      "month": "2024-10",
-      "rows": 11,
-      "mean_increase": 0.00375,
-      "leases": 8,
-      "current_rent": 34616.0,
-      "offered_rent": 34706.0,
-      "wtd_increase": 0.0026,
-      "statuses": {
-        "MTM": 3,
-        "Notice": 4,
-        "Renewed": 3,
-        "Sent": 1
-      },
-      "offer_basis": [
-        "offered_rent (a rate)"
-      ],
-      "unresolved": 3,
-      "sheet": "October 2024",
       "header_row": 14
     },
     {
@@ -702,10 +559,10 @@
       "offered_rent": 89084.0,
       "wtd_increase": 0.155959,
       "statuses": {
-        "Notice": 4,
-        "Offer Accepted": 4,
-        "Renewed": 6,
-        "Waiting For Response": 4
+        "MTM": 1,
+        "Notice": 5,
+        "Renewed": 11,
+        "Waiting For Response": 1
       },
       "offer_basis": [
         "offered_rent (a rate)"
@@ -733,6 +590,25 @@
       "unresolved": 0,
       "sheet": "January 2027",
       "header_row": 10
+    },
+    {
+      "month": "2027-02",
+      "rows": 31,
+      "mean_increase": 0.25398,
+      "leases": 31,
+      "current_rent": 130897.0,
+      "offered_rent": 165046.7,
+      "wtd_increase": 0.26089,
+      "statuses": {
+        "Notice": 1,
+        "Pending": 30
+      },
+      "offer_basis": [
+        "offered_rent (a rate)"
+      ],
+      "unresolved": 0,
+      "sheet": "February 2027",
+      "header_row": 8
     }
   ],
   "mtm": null,
@@ -745,13 +621,13 @@
   "problems": [
     "1 sheet(s) were skipped because their header could not be matched \u2014 they are older layouts, and their months are absent from the series rather than wrong: MTM"
   ],
-  "source_file": "2026-11-16 Chorus 2026 Renewal Tracker (10).xlsx",
-  "landed_at": "2026-11-16T23:28:49.352Z",
+  "source_file": "2026-11-30 Chorus 2026 Renewal Tracker (11).xlsx",
+  "landed_at": "2026-11-30T20:28:47.247Z",
   "checks": [
     {
       "check": "month sheets read",
       "ok": true,
-      "note": "36 month sheet(s) read, 1 not read"
+      "note": "30 month sheet(s) read, 1 not read"
     },
     {
       "check": "MTM roster read",
