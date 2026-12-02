@@ -723,10 +723,8 @@
       "offered_rent": 109273.0,
       "wtd_increase": 0.378717,
       "statuses": {
-        "Notice": 8,
-        "Offer Accepted": 2,
-        "Renewed": 3,
-        "Waiting For Response": 3
+        "Notice": 10,
+        "Renewed": 6
       },
       "offer_basis": [
         "offer_difference (a rate)",
@@ -749,9 +747,9 @@
       "offered_rent": 105512.0,
       "wtd_increase": 0.442643,
       "statuses": {
-        "Notice": 3,
+        "Notice": 9,
         "Renewed": 1,
-        "Waiting For Response": 11
+        "Waiting For Response": 5
       },
       "offer_basis": [
         "offered_rent (a rate)"
@@ -773,9 +771,8 @@
       "offered_rent": 65610.0,
       "wtd_increase": 0.321104,
       "statuses": {
-        "(blank)": 2,
-        "TOTAL": 1,
-        "Waiting For Response": 7
+        "Offer Accepted": 1,
+        "Waiting For Response": 9
       },
       "offer_basis": [
         "offered_rent (a rate)"
@@ -1301,23 +1298,18 @@
       }
     ]
   },
-  "unread_sheets": [
-    {
-      "sheet": "Feb 2027 Letter Data",
-      "why": "not a month sheet"
-    }
-  ],
+  "unread_sheets": [],
   "problems": [
     "2025-04 appears on two sheets ('April 2025 - Pending Approval' with 24 offers and 'April 2025' with 25); the fuller one is used",
     "2025-07 appears on two sheets ('July 2025 (2)' with 21 offers and 'July 2025' with 21); the fuller one is used"
   ],
-  "source_file": "2026-11-16 Landing 2025 Renewal Tracker - Full.xlsx",
-  "landed_at": "2026-11-17T00:28:39.378Z",
+  "source_file": "2026-11-30 Landing 2025 Renewal Tracker - Full (53).xlsx",
+  "landed_at": "2026-12-01T02:28:48.406Z",
   "checks": [
     {
       "check": "month sheets read",
       "ok": true,
-      "note": "38 month sheet(s) read, 1 not read"
+      "note": "38 month sheet(s) read, 0 not read"
     },
     {
       "check": "MTM roster read",

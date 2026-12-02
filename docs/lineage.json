@@ -400,7 +400,7 @@
   }
  },
  "meta": {
-  "generated_at": "2026-11-30T23:58:45.210338+00:00",
+  "generated_at": "2026-12-02T08:34:44.318615+00:00",
   "note": "The chain from a report in Google Drive to a card on the dashboard. The Drive side is derived from config/report_map.json, so a newly registered folder appears here by itself; the downstream edges are declared in scripts/build_lineage.py and checked against index.html and data.html on every run. Arrival times and as-of dates are read from what the pipeline actually wrote, not asserted.",
   "counts": {
    "live": 14,
@@ -812,10 +812,10 @@
    "evidence": [
     {
      "property": "Landing",
-     "file": "2026-11-23 rs_rp_DelinquencySummaryReport - The Landing (4).xlsx",
+     "file": "2026-11-30 rs_rp_DelinquencySummaryReport - The Landing (5).xlsx",
      "as_of": null,
-     "source_file": "2026-11-23 rs_rp_DelinquencySummaryReport - The Landing (4).xlsx",
-     "landed_at": "2026-11-24T02:28:34.986Z",
+     "source_file": "2026-11-30 rs_rp_DelinquencySummaryReport - The Landing (5).xlsx",
+     "landed_at": "2026-12-01T02:28:30.628Z",
      "detail": "1 KPI cell(s): Split Between 30/60/90"
     },
     {
@@ -904,10 +904,10 @@
    "evidence": [
     {
      "property": "Landing",
-     "file": "2026-11-23 rs_rp_DelinquencySummaryReport - The Landing (4).xlsx",
+     "file": "2026-11-30 rs_rp_DelinquencySummaryReport - The Landing (5).xlsx",
      "as_of": null,
-     "source_file": "2026-11-23 rs_rp_DelinquencySummaryReport - The Landing (4).xlsx",
-     "landed_at": "2026-11-24T02:28:34.986Z",
+     "source_file": "2026-11-30 rs_rp_DelinquencySummaryReport - The Landing (5).xlsx",
+     "landed_at": "2026-12-01T02:28:30.628Z",
      "detail": "1 KPI cell(s): Split Between 30/60/90"
     },
     {
@@ -1346,8 +1346,8 @@
      "property": "the-landing",
      "file": "data/the-landing/renewal_tracker.json",
      "as_of": "2027-02",
-     "source_file": "2026-11-16 Landing 2025 Renewal Tracker - Full.xlsx",
-     "landed_at": "2026-11-17T00:28:39.378Z",
+     "source_file": "2026-11-30 Landing 2025 Renewal Tracker - Full (53).xlsx",
+     "landed_at": "2026-12-01T02:28:48.406Z",
      "detail": null
     }
    ],
@@ -2208,17 +2208,17 @@
     {
      "property": "335-third-street",
      "file": "data/335-third-street/eliseai_daily.json",
-     "as_of": "2026-11-30",
+     "as_of": "2026-12-01",
      "source_file": null,
-     "landed_at": "2026-11-30T16:37:20Z",
-     "detail": "103 day(s) recorded"
+     "landed_at": "2026-12-01T16:37:22Z",
+     "detail": "104 day(s) recorded"
     },
     {
      "property": "335 Third",
      "file": "Leasing AI Daily Report email (counts only; the prospect roster is never persisted)",
-     "as_of": "2026-11-30",
+     "as_of": "2026-12-01",
      "source_file": "Leasing AI Daily Report email (counts only; the prospect roster is never persisted)",
-     "landed_at": "2026-11-30T16:37:20Z",
+     "landed_at": "2026-12-01T16:37:22Z",
      "detail": "2 KPI cell(s): # of Tours/Leads/Applications, Open Elise Tasks"
     }
    ],
@@ -2434,9 +2434,9 @@
     {
      "property": "all",
      "file": "docs/rental_tracker.enc.json",
-     "as_of": "2026-11-29",
+     "as_of": "2026-11-30",
      "source_file": "Rental Rate Tracker, github.com/dbalduc/rental-rates (index.html)",
-     "landed_at": "2026-11-29T22:05:55Z",
+     "landed_at": "2026-12-01T05:38:41Z",
      "detail": "212 leases, 292 renewals and 88 weekly rows across 5 buildings, encrypted"
     }
    ],
@@ -2487,7 +2487,7 @@
      "file": "docs/metrics.json",
      "as_of": null,
      "source_file": null,
-     "landed_at": "2026-11-30T23:58:44.671593+00:00",
+     "landed_at": "2026-12-02T08:34:43.376561+00:00",
      "detail": "carried through the last pipeline run untouched"
     }
    ],

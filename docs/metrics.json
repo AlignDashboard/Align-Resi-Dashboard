@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T23:58:44.671593+00:00",
+    "generated_at": "2026-12-02T08:34:43.376561+00:00",
     "portfolio": "Align Asset Management",
     "note": "Populated from uploaded reports. Placeholder charts await their source feeds."
   },
@@ -3980,8 +3980,8 @@
             "from": "2024-01",
             "to": "2027-02"
           },
-          "landed_at": "2026-11-17T00:28:39.378Z",
-          "source_file": "2026-11-16 Landing 2025 Renewal Tracker - Full.xlsx",
+          "landed_at": "2026-12-01T02:28:48.406Z",
+          "source_file": "2026-11-30 Landing 2025 Renewal Tracker - Full (53).xlsx",
           "months": [
             {
               "month": "2024-01",
@@ -4452,10 +4452,8 @@
               "current_rent": 79257.0,
               "offered_rent": 109273.0,
               "statuses": {
-                "Notice": 8,
-                "Offer Accepted": 2,
-                "Renewed": 3,
-                "Waiting For Response": 3
+                "Notice": 10,
+                "Renewed": 6
               }
             },
             {
@@ -4466,9 +4464,9 @@
               "current_rent": 73138.0,
               "offered_rent": 105512.0,
               "statuses": {
-                "Notice": 3,
+                "Notice": 9,
                 "Renewed": 1,
-                "Waiting For Response": 11
+                "Waiting For Response": 5
               }
             },
             {
@@ -4479,9 +4477,8 @@
               "current_rent": 49663.0,
               "offered_rent": 65610.0,
               "statuses": {
-                "(blank)": 2,
-                "TOTAL": 1,
-                "Waiting For Response": 7
+                "Offer Accepted": 1,
+                "Waiting For Response": 9
               }
             }
           ],
@@ -4948,10 +4945,10 @@
         "slug": "madelon",
         "name": "Madelon",
         "new_leases": {
-          "weeks": 52,
-          "as_of": "2026-11-24",
-          "landed_at": "2026-11-25T01:28:37.788Z",
-          "source_file": "2026-11-24 11.24.26 - The Madelon - Daily Report.xlsx",
+          "weeks": 53,
+          "as_of": "2026-11-30",
+          "landed_at": "2026-12-01T01:28:33.428Z",
+          "source_file": "2026-11-30 11.30.26 - The Madelon - Daily Report .xlsx",
           "months": [
             {
               "month": "2026-09",
@@ -10725,7 +10722,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -12319,7 +12316,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -13966,7 +13963,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -14949,7 +14946,7 @@
         "properties_in_file": 10,
         "listings_in_file": 739,
         "source_file": "2026-10-06 HelloData - Simple - 335 Third Street.xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T17:28:32.665Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
