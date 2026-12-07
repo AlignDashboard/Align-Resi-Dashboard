@@ -1945,7 +1945,7 @@ async function loadAll() {
       feeds: "Nothing on the dashboard — kept for reference",
       note: "Every status as the analyst set it by hand in the KPI workbook, "
           + "including the cells no report has supplied. This is what the dashboard "
-          + "used to colour and count, which had the portfolio reporting 90% at or "
+          + "used to color and count, which had the portfolio reporting 90% at or "
           + "above target off cells that had never been measured. Retained because "
           + "it is a real record of the analyst's read — just not evidence.",
       cols: [{ key: "group", label: "Group" }, { key: "metric", label: "KPI" }].concat(
@@ -2000,7 +2000,7 @@ async function loadAll() {
       id: "t-sc-thresholds", group: "Scorecard", title: "KPI target ranges",
       feeds: "Cell tooltips on the scorecard (the band behind each symbol)",
       note: "New in v10 — the numeric bands behind each status, with measurement and "
-          + "sourcing. In range carries no colour indicator, by design.",
+          + "sourcing. In range carries no color indicator, by design.",
       cols: [{ key: "group", label: "Group" }, { key: "kpi", label: "KPI" },
              { key: "how", label: "How to measure", wrap: true },
              { key: "direction", label: "Direction" },
@@ -2084,7 +2084,7 @@ async function loadAll() {
       id: "t-sc-overrides", group: "Scorecard", title: "Lease-up overrides (Palma North/South)",
       feeds: "The override note on the Palma tab's scorecard card",
       note: "Palma North and Palma South are in lease-up; these KPIs are scored against "
-          + "these bands there instead of the stabilised ones.",
+          + "these bands there instead of the stabilized ones.",
       cols: [{ key: "kpi", label: "KPI" }, { key: "approach", label: "Override approach", wrap: true },
              { key: "exceeding", label: "Exceeding" },
              { key: "in_range", label: "In range" },
@@ -2156,7 +2156,7 @@ async function loadAll() {
     const eo = d.expense_overview || {};
     renderTable(host, {
       id: "t-l-buckets", group: "The Landing", title: "Expense deep dive — buckets",
-      feeds: "Expense Deep Dive bar chart (bar colour = status)",
+      feeds: "Expense Deep Dive bar chart (bar color = status)",
       note: eo.period_note,
       cols: [{ key: "name", label: "Bucket" }, { key: "p2025", label: "Jan–Jul 2025", fmt: "money" },
              { key: "p2026", label: "Jan–Jul 2026", fmt: "money" },
@@ -2216,7 +2216,7 @@ async function loadAll() {
       id: "t-l-renewal-rollup", group: "The Landing",
       title: "Renewal pipeline — workbook roll-up",
       feeds: "Reference for the recomputed figures on the card",
-      note: "Stabilised sensitivity: move-outs re-lease at the market assumption, and "
+      note: "Stabilized sensitivity: move-outs re-lease at the market assumption, and "
           + "vacancy/downtime are charged as a recurring incremental-vacancy haircut on the "
           + "new run-rate. The card recomputes these live from unit level.",
       cols: KVCOLS,
@@ -2341,7 +2341,7 @@ async function loadAll() {
       id: "t-l-leases", group: "The Landing", title: "New-lease trade-outs — lease detail",
       feeds: "New-Lease Trade-Outs chart (bars = trade-out, line = capture)",
       note: "Hand-entered in the workbook from the RealPage rate tracker — this table does not "
-          + "refresh from the grey source tabs.",
+          + "refresh from the gray source tabs.",
       cols: [{ key: "date", label: "Lease date" }, { key: "unit", label: "Unit" },
              { key: "sqft", label: "Sq ft", fmt: "int" }, { key: "term", label: "Term (mo)", fmt: "int" },
              { key: "rent", label: "Lease rent", fmt: "money0" },

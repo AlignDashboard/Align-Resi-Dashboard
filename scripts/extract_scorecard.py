@@ -255,7 +255,7 @@ data = {
                  "each status are published under \"thresholds\"; in-range carries no "
                  "color indicator, by design. Palma North/South are in lease-up and "
                  "four of their KPIs are scored against the lease-up overrides. "
-                 "A cell carries a colour and counts toward the tally only where a "
+                 "A cell carries a color and counts toward the tally only where a "
                  "report has supplied a number and the published band could grade "
                  "it; the workbook's hand-set symbol is kept in \"statuses\" and in "
                  "\"status_workbook\" but is not treated as a result."),

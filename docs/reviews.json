@@ -326,7 +326,7 @@
    "themes": [],
    "owner_reply": "Yes",
    "excerpt": null,
-   "note": "Star rating only; the owner's reply apologises"
+   "note": "Star rating only; the owner's reply apologizes"
   },
   {
    "n": 8,
@@ -922,7 +922,7 @@
    "themes": [],
    "owner_reply": "Yes",
    "excerpt": null,
-   "note": "Star rating only; the owner's reply apologises",
+   "note": "Star rating only; the owner's reply apologizes",
    "carried_from": "2026-09-30"
   },
   {
@@ -1180,7 +1180,7 @@
    },
    {
     "metric": "theme:H1",
-    "lead": "Praise still centres on the leasing team",
+    "lead": "Praise still centers on the leasing team",
     "finding": "A new review praises a tour with the community manager (58), and Lina is still named again and again (19, 21, 22, 27, 32), the rewritten review included."
    },
    {

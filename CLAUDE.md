@@ -4404,6 +4404,15 @@ encrypting the JSON or putting the site behind real auth.
 - Charts come from a Chart.js CDN script tag. Sandboxed environments often block
   it, producing `Chart is not defined` — that is an environment artifact, not a
   page bug.
+- **Text a reader sees is in US spelling** (2026-12-07, by request): `color`,
+  `gray`, `annualized`, `stabilized`, `judgment`. That covers both pages and
+  every generator string that reaches them (`build_lineage`, `extract_scorecard`,
+  `build_reviews_json`, the prose `extract_landing` writes). This file, code
+  comments and identifiers are not page text and were left alone. Text that
+  is quoted is left as written too: reviewer excerpts, workbook-authored notes in
+  `landing.json`, and every label an extractor matches against a report or
+  workbook (`"Gap, annualised"` is an anchor, and changing it would refuse the
+  workbook).
 - **Dark is the default, on both pages.** `index.html` and `data.html` each set
   `data-theme` from `localStorage["align-theme"]` in a script before the
   stylesheet, so a stored choice never flashes the other theme; with nothing

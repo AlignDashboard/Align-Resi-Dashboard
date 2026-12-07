@@ -2268,7 +2268,7 @@
     "t-sc-workbook",
     "t-sc-overrides"
    ],
-   "note": "The grid itself is not evidence: a cell carries colour and counts toward the tally only where a report supplied the number and the band could place it.",
+   "note": "The grid itself is not evidence: a cell carries color and counts toward the tally only where a report supplied the number and the band could place it.",
    "registered": null,
    "parser": null,
    "documented": true,
@@ -2290,7 +2290,7 @@
    "title": "The Landing analyst workbook",
    "origin_kind": "workbook",
    "source_label": "The_Landing_Dashboard_V37.xlsx",
-   "source_detail": "Refreshed by hand: reports are pasted into the grey Source tabs and Excel recalculates.",
+   "source_detail": "Refreshed by hand: reports are pasted into the gray Source tabs and Excel recalculates.",
    "carries": "The whole Landing view \u2014 rent capture, expense and NOI, renewals, holdovers, unit-level gaps, delinquency, trade-outs, insights.",
    "steps": [
     {

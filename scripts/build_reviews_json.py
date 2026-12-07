@@ -150,7 +150,7 @@ REVIEWS = [
      "Current resident, since renewed. The owner's reply answers comments on the elevators, BBQ grills and common "
      "areas that the copy cuts off, so the building theme is taken from it"),
     (7, "2 months ago", 2, False, "none", "No text", False, False, None, [], "Yes",
-     None, "Star rating only; the owner's reply apologises"),
+     None, "Star rating only; the owner's reply apologizes"),
     (8, "2 months ago", 2, False, "full", "Negative", False, False, None, ["P4"], "Yes",
      "[staff member] is so rude and stingy",
      "Staff name replaced with role; unit number removed"),
@@ -266,7 +266,7 @@ REVIEWS = [
      "Nice ambiance, close to dogpatch, clean.",
      None),
     (44, "a year ago", 12, False, "none", "No text", False, False, None, [], "Yes",
-     None, "Star rating only; the owner's reply apologises"),
+     None, "Star rating only; the owner's reply apologizes"),
     (45, "a year ago", 12, False, "cut off", "Positive", False, False, None, ["H1"], "Yes",
      "I moved in right as the management changed and have had an incredible experience with the new management. "
      "They are extremely helpful, someone is always here even on weekends",
@@ -337,7 +337,7 @@ UPDATE = {
         {"metric": "tone", "lead": "Tone is a little less negative",
          "finding": "Two new negative reviews (54, 55) arrived with two positive ones (57, 58), and a rewritten "
                     "review joined the window as mixed (22), so the share fell even though the complaints grew."},
-        {"metric": "theme:H1", "lead": "Praise still centres on the leasing team",
+        {"metric": "theme:H1", "lead": "Praise still centers on the leasing team",
          "finding": "A new review praises a tour with the community manager (58), and Lina is still named again "
                     "and again (19, 21, 22, 27, 32), the rewritten review included."},
         {"lead": "One review is gone and two were edited",

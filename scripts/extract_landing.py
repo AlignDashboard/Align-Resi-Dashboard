@@ -106,7 +106,7 @@ data["meta"] = {
                        "RealPage rate tracker (typed in)"],
     "note": ("Derived from the analyst workbook, which is fed by the same Yardi/RealPage "
              "reports the Drive pipeline collects. Refresh by pasting new reports into "
-             "the workbook's grey Source tabs, recalculating in Excel, and re-running "
+             "the workbook's gray Source tabs, recalculating in Excel, and re-running "
              "scripts/extract_landing.py."),
 }
 data["inputs"] = {
@@ -424,7 +424,7 @@ data["renewal"] = {
                                       required=False, **RPC)},
     "scenario_note": cell(rp, find_row(rp, "SCENARIO - stabilised sensitivity",
                                        col=3, exact=False) + 1, 3),
-    "model_note": ("Recomputed live from unit level. Stabilised sensitivity, not a "
+    "model_note": ("Recomputed live from unit level. Stabilized sensitivity, not a "
                    "forecast: every move-out re-leases at the market assumption, and "
                    "vacancy/downtime are charged as a recurring incremental-vacancy "
                    "haircut on the new run-rate rather than one-time costs."),

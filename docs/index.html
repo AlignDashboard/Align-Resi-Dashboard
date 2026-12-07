@@ -2353,7 +2353,7 @@ function rvEvery(R) {
     .forEach(([k, t]) => (c[k] || []).forEach(n => (tags[n] = tags[n] || []).push(t)));
   const shade = new Set(c ? [...c.new, ...c.edited] : []);
   document.getElementById("drallEyebrow").textContent = R.rows.length + " REVIEWS, NEWEST FIRST · "
-    + "REVIEWER NAMES AND UNIT NUMBERS LEFT OUT · STAFF CRITICISED BY NAME SHOWN BY ROLE"
+    + "REVIEWER NAMES AND UNIT NUMBERS LEFT OUT · STAFF CRITICIZED BY NAME SHOWN BY ROLE"
     + (c ? " · SHADED: NEW OR EDITED SINCE " + rvDay(c.since).toUpperCase() : "");
   document.getElementById("drallSum").textContent = "Show all " + R.rows.length + " reviews"
     + (c && c.new.length ? " · " + c.new.length + " new since " + rvDay(c.since) : "");
@@ -2756,7 +2756,7 @@ Chart.Interaction.modes.rtDots = function (chart, e, options, useFinalPosition) 
 // The overlay cards' shared first sentence. A building's colour is its own
 // only while the palette has a step for it, and it has five.
 function rtOverlayHow() {
-  return "Each building has its own " + (RT.data.properties.length <= 5 ? "colour and marker" : "marker")
+  return "Each building has its own " + (RT.data.properties.length <= 5 ? "color and marker" : "marker")
     + "; switch one off above and the vertical axis rescales to the buildings left. ";
 }
 // One chart for every building, each switchable on a box above it.
@@ -3472,7 +3472,7 @@ function rtTradePsfView(L) {
   });
   return { rows, all: L, why, noun: "lease", none: "new lease", below: "prior rent",
     hasPct: l => l.toPct != null, pctCard: "trade-out % chart",
-    how: "Each stem is one new lease on its lease date, from the prior lease's $/sqft at the grey tick to the "
+    how: "Each stem is one new lease on its lease date, from the prior lease's $/sqft at the gray tick to the "
        + "new lease's at the building's marker; a stem that runs down is a cut. ",
     basis: "The prior rent is as its source reports it; the new rent follows the basis above. ",
     eyebrow: "ONE STEM PER NEW LEASE · NEW RENT " + rtBasis().toUpperCase() };
@@ -3519,7 +3519,7 @@ function rtRenewPsfView(R) {
   });
   return { rows, all: R, why, noun: "renewal", none: "renewal", below: "rate before",
     hasPct: r => r.incPct != null, pctCard: "renewal % chart",
-    how: "Each stem is one renewal on its lease date, from the rate before at the grey tick to the renewal "
+    how: "Each stem is one renewal on its lease date, from the rate before at the gray tick to the renewal "
        + "rate at the building's marker; a stem that runs down is a cut. ",
     basis: "The rent basis above does not move this view: a renewal carries one rate either side. ",
     eyebrow: "ONE STEM PER RENEWAL · RENEWAL RATES CARRY ONE BASIS" };
@@ -4492,7 +4492,7 @@ async function loadDashboard() {
           return { keys: monthKeysBack(r.eb.period_end, c.length),
                    vals: c.map(v => v / r.doors),
                    fig: (sumOf(c.slice(-w)) / r.doors) * (12 / w),
-                   figKey: (w === 12 ? "T12" : "T" + w + " annualised") + " per door",
+                   figKey: (w === 12 ? "T12" : "T" + w + " annualized") + " per door",
                    basis: cap(expRow(r)) + " less taxes, insurance, utilities and the "
                      + "management fee ÷ " + r.doors.toLocaleString() + " doors" };
         },
@@ -5155,7 +5155,7 @@ function scCellTitle(name, st, v, unscored, prefix, srcKind) {
   if (srcKind === "value_only" && v && v.display != null) {
     return head + v.display + (v.window ? " (7-day totals, " + v.window + ")" : "") +
       " — reported, not graded against " + (scBand(name, st).trim() || "the band") +
-      "; the colour is the workbook's own status" +
+      "; the color is the workbook's own status" +
       ((SC.legend.find(l => l.state === st) || {}).label
         ? " (" + (SC.legend.find(l => l.state === st) || {}).label.toLowerCase() + ")" : "")
       + SC_SRC_HINT;
@@ -5641,11 +5641,11 @@ async function renderScorecard(ids, chosen) {
     "The chart ranks each property by the share of its GRADED KPIs at or above " +
     "target, with that count in brackets after its name — two graded cells and " +
     "seven are not the same evidence for a percentage. Hover a cell for its " +
-    "status. A cell carries a colour, and counts, only " +
+    "status. A cell carries a color, and counts, only " +
     "where a report has supplied the number and the published band could place it — " +
     cov.graded + " of " + cov.total + " cells. " +
     "\u201c" + SC_PENDING + "\u201d marks the " + cov.awaiting + " still awaiting a feed, " +
-    "and a figure in grey is one no band can grade. The workbook's hand-set symbol is " +
+    "and a figure in gray is one no band can grade. The workbook's hand-set symbol is " +
     "kept in the data for every cell but is not treated as a result: counting it had " +
     "the portfolio reading 90% at or above target off cells no report had ever " +
     "measured. " +
@@ -5972,7 +5972,7 @@ async function renderOpSummary(slug, ids) {
             + "is excluded. "
           : "NOI is revenue less operating expense (" + (pt.basis || "") + "), so the "
             + "three rows reconcile; non-operating items below that line are excluded. ")
-      + "Variance is the difference between the two columns, coloured by favourability "
+      + "Variance is the difference between the two columns, colored by favorability "
       + "rather than by sign: green is more revenue, more NOI, or less expense.";
   }
 
@@ -6478,7 +6478,7 @@ async function renderBudgetActual(d) {
             + "than planned is the good direction whatever the sign. Switch to "
             + "Categories for which category moved it. "
           : "One bar a month: actual less plan, stacked into the categories the "
-        + "Expense Deep Dive uses, in the same colours. Above the line is an "
+        + "Expense Deep Dive uses, in the same colors. Above the line is an "
         + "overspend, below it an underspend, and the dashed line is the "
         + "month\u2019s net. The Basket row switches the controllable and "
         + "non-controllable halves, the boxes below it one category at a time, "
@@ -7110,7 +7110,7 @@ const SCD_MISSING = [
     fix: "No new report at all: publish an aggregate aging block out of the parse that already runs (open item G2)",
     needs: null },
   { what: "Insights scorecard",
-    why: "The analyst's own scored read of the workbook — a judgement, not a feed",
+    why: "The analyst's own scored read of the workbook — a judgment, not a feed",
     fix: "No report produces it",
     needs: null },
   { what: "Concession load",
@@ -7322,7 +7322,7 @@ async function loadLandingDrive() {
     tiles.push(ctrlPerDoorMo
       ? [fm$(ctrlPerDoorMo[ctrlPerDoorMo.length - 1] * 12), "Controllable / door",
          shortMo(ctrlKeys[ctrlKeys.length - 1]) + " ×12 · " + doors + " doors",
-         "cdNoi", "expense load & NOI", "", false, "annualised"]
+         "cdNoi", "expense load & NOI", "", false, "annualized"]
       : ["—", "Controllable / door", ctrlWhy, "cdNoi", "expense load & NOI", "", false, ""]);
     // Leased and Delinquency used to finish this row. They are scorecard cells
     // rather than statement figures, so they moved up into the row above when
@@ -8509,7 +8509,7 @@ function mcMethod(p) {
                         ? mcSign(p.premium.median) : "the subject's own") + " over "
      + (ring.properties || 0) + " comps, across " + ((p.premium || {}).quarters || 0)
      + " quarters — is the stand-in: it is whatever this building has actually "
-     + "commanded over its neighbours, rather than a judgement about why."],
+     + "commanded over its neighbors, rather than a judgment about why."],
     [(vintages.length > 1
        ? "Read from the newest of " + vintages.length + " extracts"
        : "One vintage"),

@@ -373,7 +373,7 @@ def main():
         tot, avail = units(row)
         print(f"{heading}  ->  {prop['label']}  "
               f"(≈{tot and round(tot)} units, {avail and round(avail, 1)} available)"
-              + ("   [LEASE-UP: stabilised bands not applied]" if leaseup else ""))
+              + ("   [LEASE-UP: stabilized bands not applied]" if leaseup else ""))
 
         filled, basis = [], {}
         for kpi, (value, display, why, skip) in meas.items():

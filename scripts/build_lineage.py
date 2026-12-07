@@ -847,7 +847,7 @@ OTHER_FLOWS = [
         "title": "The Landing analyst workbook",
         "origin_kind": "workbook",
         "source_label": "The_Landing_Dashboard_V37.xlsx",
-        "source_detail": "Refreshed by hand: reports are pasted into the grey "
+        "source_detail": "Refreshed by hand: reports are pasted into the gray "
                          "Source tabs and Excel recalculates.",
         "carries": "The whole Landing view — rent capture, expense and NOI, "
                    "renewals, holdovers, unit-level gaps, delinquency, "
@@ -930,7 +930,7 @@ OTHER_FLOWS = [
         ],
         "tables": ["t-sc-matrix", "t-sc-thresholds", "t-sc-workbook",
                    "t-sc-overrides"],
-        "note": "The grid itself is not evidence: a cell carries colour and "
+        "note": "The grid itself is not evidence: a cell carries color and "
                 "counts toward the tally only where a report supplied the "
                 "number and the band could place it.",
         "evidence_kind": "scorecard_meta",
