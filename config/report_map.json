@@ -214,6 +214,14 @@
       "_comment": "rs_sql_JPM_Demographics_Combined extracts."
     },
     {
+      "drive_folder": "Monthly Reports",
+      "report_type": "monthly_reports",
+      "parser": null,
+      "file_glob": "*",
+      "status": "pending",
+      "_comment": "Monthly report packages (month-end reports, monthly report packages, bank recs) and the month-end workpapers sent with them (accrual and distribution workbooks, query supports, RE tax and insurance schedules, loan billing statements, bank activity), filed by building and then by the month they cover: Monthly Reports/<building>/<YYYY-MM>. No parser, ON PURPOSE -- they are PDFs and workbooks for people, so pending is their permanent state, and registering the folder is what stops fetch_drive reporting it as a new report type every run. The split is the filer's (SPLIT_INSIDE in gmail_drive_filing.js); a name that does not say its building or month files at the top of the folder rather than under a guess. Owner, 2026-12-07; until then each building's month made a folder of its own (C12)."
+    },
+    {
       "drive_folder": "Budgets",
       "report_type": "budget",
       "parser": "parse_budget",

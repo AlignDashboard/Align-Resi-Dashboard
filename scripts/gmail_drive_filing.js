@@ -166,6 +166,18 @@ const ROUTING_RULES = [
   // tidy it here alone: renaming means the Drive folder, report_map.json and
   // this line all change together, or reports stop being read.
   { folder: 'Workorders - Mainentance ',  patterns: [/workorder/, /maintenance/, /maintaince/, /servicerequest/] },
+  // Monthly report packages and the month-end workpapers that travel with
+  // them (owner, 2026-12-07): one folder, split by building and then by month
+  // inside it -- see SPLIT_INSIDE. Before this rule each was auto-named, and a
+  // name carrying its month ("Oct Month End Report", "Ansel October Monthly
+  // Report Package", "Billing ... Sep") made a new folder every month (C12).
+  // Nothing parses these; they are for people. Low in the table on purpose: a
+  // report the pipeline reads is never claimed here, so a monthly rent roll is
+  // still a rent roll. Above T12 Expenses only because /expense/ is greedy.
+  { folder: 'Monthly Reports',            patterns: [/monthendreport/, /monthlyreport/, /monthlyaccrual/,
+                                                     /querysupport/, /distributionworkbook/, /accountingview/,
+                                                     /retaxschedule/, /retaxandinsurance/, /realestatetaxschedule/,
+                                                     /bankactivity/, /billing\d{6,}/] },
   { folder: 'T12 Expenses',               patterns: [/t12/, /trailing12/, /expense/, /profitandloss/, /pandl/,
                                                      /monthstatement/, /incomestatement/, /operatingstatement/,
                                                      /financialstatement/] },
@@ -323,7 +335,7 @@ function fileGmailPdfsToDrive() {
           dest = getSubfolder_(root, CONFIG.UNSORTED_FOLDER, cache);
           unsorted++;
         } else {
-          dest = applySplit_(dest, target, att.getName(), cache);
+          dest = applySplit_(dest, target, att.getName(), cache, dateStr);
         }
         const finalName = resolveName_(dest, wanted, att);
 
@@ -563,9 +575,10 @@ function getRootFolder_() {
 // ---------------------------------------------------------------------------
 // Subfolders inside a category folder
 //
-// Five category folders are split inside: Daily Leasing Reports (A11), Rent
-// Roll, Delinquency and Residential AR Analytics by property, and Comps by
-// market and then by which of the paired exports it is. Yardi's rent roll names no property in its
+// Six category folders are split inside: Daily Leasing Reports (A11), Rent
+// Roll, Delinquency and Residential AR Analytics by property, Comps by
+// market and then by which of the paired exports it is, and Monthly Reports by
+// building and then by the month the report covers. Yardi's rent roll names no property in its
 // filename (RentRoll09_15_2026.xlsx), so most rolls file at the top of Rent
 // Roll; the split catches the ones that do.
 // Splitting happens at FILING time, from the attachment's own name, because
@@ -585,8 +598,10 @@ function getRootFolder_() {
 // of it.
 //
 // Every table is the same {folder, words} shape, matched the same way, so the
-// contract test can read all three out of this file and the matcher is written
-// once. A rule's own `folder` never carries a '/': nesting is this table's job,
+// contract test can read them out of this file and the matcher is written
+// once. The one segment no table can hold is a month, which is read from the
+// name by reportMonthFor_ below; a split names that function in place of a
+// table. A rule's own `folder` never carries a '/': nesting is this table's job,
 // and a slash in a folder name is a real Drive folder name, which is the
 // accident test_routing.py check 2 exists to catch.
 
@@ -646,14 +661,112 @@ const COMP_KINDS = [
   { folder: "Full",   words: ["- Full -"] },
 ];
 
-// Which folders are split inside, and by what. One segment per table, in order.
+// Align buildings whose monthly reports reach this mailbox but which are not
+// in config/properties.json -- the pipeline has no feed for them, so they are
+// not in the property master and PROPERTY_FOLDERS cannot carry them. Monthly
+// Reports needs them anyway: Ansel's packages are the reason the folder exists.
+// Folder names only; nothing else reads this list. If one of these joins the
+// master, take it out of here (test_routing.py check 7e fails while it is in
+// both, since the master's name for it would then win and this one go unused).
+const OTHER_BUILDINGS = [
+  { folder: "Ansel",          words: ["Ansel"] },
+  { folder: "The Fitzgerald", words: ["The Fitzgerald", "Fitzgerald"] },
+];
+const MONTHLY_BUILDINGS = PROPERTY_FOLDERS.concat(OTHER_BUILDINGS);
+
+// Which folders are split inside, and by what. One segment per entry, in
+// order: a {folder, words} table, or a function of the name.
 const SPLIT_INSIDE = {
   "Daily Leasing Reports": [PROPERTY_FOLDERS],
   "Rent Roll":             [PROPERTY_FOLDERS],
   "Delinquency":           [PROPERTY_FOLDERS],
   "Residential AR Analytics": [PROPERTY_FOLDERS],
   "Comps": [COMP_MARKETS, COMP_KINDS],
+  "Monthly Reports": [MONTHLY_BUILDINGS, reportMonthFor_],
 };
+
+// The month a monthly report covers, read from its own name, as a "YYYY-MM"
+// folder name. In order of trust:
+//   1. a spelled month with a four-digit year beside it, or the two in digits:
+//      "October 2026", "ACCOUNTING_VIEW_Oct_2026", "Billing__..__2026__Sep",
+//      "2026-10";
+//   2. a spelled month and a two-digit year: "Landing_Oct_26_...";
+//   3. a month and a two-digit year in digits: "08.26 Chorus Monthly Report";
+//   4. a full date, month first as the US writes it: "11.17.26" -- the as-of
+//      date a workpaper carries when it names no period;
+//   5. a spelled month alone: "The Landing-Aug- Month end Report". Its year is
+//      the arrival's: the latest such month not after the arrival, so an
+//      October report arriving in November is October's, and a December one
+//      arriving in January is last year's.
+// A two-digit number counts as a year only within a year of the arrival, so
+// "Oct 26" in 2026 is October 2026 while a stray "Jan" before "11.17.26" is
+// read past: the full date wins over a month word that may be someone's name.
+// Null when the name gives no month, or a month alone and no arrival to place
+// it in a year -- the file then lands at the top of the folder, like any split
+// its name cannot answer.
+//
+// `arrived` is the email's own date (yyyy-MM-dd) on a live filing. A re-sort
+// reads the same date off the prefix the filer put on the saved name, so an
+// arrival and a re-sort file a report into the same month.
+const MONTH_NAMES_ = ['jan', 'feb', 'mar', 'apr', 'may', 'jun',
+                      'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+const MONTH_WORD_ = 'jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|' +
+                    'aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?';
+
+function reportMonthFor_(filename, arrived) {
+  var s = String(filename || '');
+  const prefix = /^(\d{4})-(\d{2})-\d{2}\s+/.exec(s);
+  if (prefix) s = s.slice(prefix[0].length);
+  const at = /^(\d{4})-(\d{2})-\d{2}/.exec(String(arrived || '')) || prefix;
+  const arrY = at ? +at[1] : null, arrM = at ? +at[2] : null;
+  // The extension goes, and underscores read as spaces: "Oct_26" is "Oct 26".
+  s = s.replace(/\.[A-Za-z0-9]{2,4}$/, '').replace(/_/g, ' ');
+
+  function ym(y, m) {
+    return (y >= 2000 && y <= 2099 && m >= 1 && m <= 12)
+      ? y + '-' + (m < 10 ? '0' : '') + m : null;
+  }
+  function twoDigitYear(n) {
+    const y = 2000 + n;
+    return (arrY === null || Math.abs(y - arrY) <= 1) ? y : null;
+  }
+  function monthOf(word) { return MONTH_NAMES_.indexOf(word.slice(0, 3).toLowerCase()) + 1; }
+  function firstValid(re, read) {
+    re.lastIndex = 0;
+    for (var m = re.exec(s); m; m = re.exec(s)) {
+      const v = read(m);
+      if (v) return v;
+    }
+    return null;
+  }
+
+  // Full dates first, so their pieces cannot be read as a month and year
+  // below; they are kept for rule 4 and blanked out of the name.
+  const fullDates = [];
+  s = s.replace(/\b(\d{1,4})[.\/-](\d{1,2})[.\/-](\d{1,4})\b/g, function (all, a, b, c) {
+    fullDates.push(a.length === 4 ? ym(+a, +b)
+      : ym(c.length === 4 ? +c : (c.length === 2 ? 2000 + (+c) : 0), +a));
+    return ' ';
+  });
+
+  return firstValid(new RegExp('\\b(' + MONTH_WORD_ + ')\\.?[\\s,\'-]*(\\d{4})\\b', 'gi'),
+                    function (m) { return ym(+m[2], monthOf(m[1])); })
+    || firstValid(new RegExp('\\b(\\d{4})[\\s,-]*(' + MONTH_WORD_ + ')\\b', 'gi'),
+                  function (m) { return ym(+m[1], monthOf(m[2])); })
+    || firstValid(/\b(\d{4})[.\/-](\d{1,2})\b/g,
+                  function (m) { return ym(+m[1], +m[2]); })
+    || firstValid(new RegExp('\\b(' + MONTH_WORD_ + ')\\.?[\\s\'-]*(\\d{2})\\b', 'gi'),
+                  function (m) { const y = twoDigitYear(+m[2]); return y && ym(y, monthOf(m[1])); })
+    || firstValid(/\b(\d{1,2})[.\/-](\d{2})\b/g,
+                  function (m) { const y = twoDigitYear(+m[2]); return y && ym(y, +m[1]); })
+    || fullDates.filter(Boolean)[0]
+    || firstValid(new RegExp('\\b(' + MONTH_WORD_ + ')\\b', 'gi'), function (m) {
+         if (arrY === null) return null;
+         const mo = monthOf(m[1]);
+         return ym(mo <= arrM ? arrY : arrY - 1, mo);
+       })
+    || null;
+}
 
 function firstMatch_(table, filename) {
   const hay = String(filename || '').toLowerCase();
@@ -672,13 +785,17 @@ function firstMatch_(table, filename) {
 /**
  * The subfolders under `target` this file belongs in: [] when that folder is
  * not split, null when it is and the name does not say where it goes.
+ * `arrived` (yyyy-MM-dd, optional) is for a segment that needs the arrival
+ * date to read the name -- the month a report covers.
  */
-function subpathFor_(target, filename) {
+function subpathFor_(target, filename, arrived) {
   const tables = SPLIT_INSIDE[target];
   if (!tables) return [];
   const segs = [];
   for (var i = 0; i < tables.length; i++) {
-    const seg = firstMatch_(tables[i], filename);
+    const seg = typeof tables[i] === 'function'
+      ? tables[i](filename, arrived)
+      : firstMatch_(tables[i], filename);
     if (!seg) return null;
     segs.push(seg);
   }
@@ -691,8 +808,8 @@ function subpathFor_(target, filename) {
  * does not say. Used by the live filing AND by resortExistingFiles, so a
  * re-sort lands a file exactly where an arrival would.
  */
-function applySplit_(dest, target, filename, cache) {
-  const segs = subpathFor_(target, filename);
+function applySplit_(dest, target, filename, cache, arrived) {
+  const segs = subpathFor_(target, filename, arrived);
   if (segs === null) {
     Logger.log('"' + filename + '" -> ' + target + ' (top level): its name does ' +
       'not say which subfolder of ' + target + ' it belongs in, so it is not ' +

@@ -876,7 +876,7 @@ rather than superseded. It is matched by folder name at any depth, like
 `NEVER_SWEEP`, and logged every run for the same reason.
 
 **The filer writes this tree itself**, market folder and kind folder both, from
-the export's own name — see *Two folders are split inside* below. It does not
+the export's own name — see *Six folders are split inside* below. It does not
 yet do so in Drive, because the deployed script is sixteen days behind the repo
 (A16's dead credential, consequence recorded as C9).
 
@@ -3553,7 +3553,7 @@ Two traps worth knowing:
   `report_map.json` and the `.js` rule all change together; `test_routing.py`
   fails if only one moves.
 
-### Five folders are split inside, and `SPLIT_INSIDE` is how
+### Six folders are split inside, and `SPLIT_INSIDE` is how
 
 Since 2026-09-23 **`Rent Roll`, `Delinquency` and `Residential AR Analytics`
 split by property** as well (the last has no Drive folder yet: every delinquency
@@ -3587,7 +3587,9 @@ in the `.js` maps a category folder to the tables it is split by, one segment
 per table — `PROPERTY_FOLDERS` for the leasing families, `COMP_MARKETS` then
 `COMP_KINDS` for the comps — and all three tables are the same
 `{folder, words}` shape matched by one `firstMatch_`, so a third split is a
-table and a line rather than a second mechanism.
+table and a line rather than a second mechanism. The one segment no table can
+hold is a month, so `Monthly Reports` — the sixth — names a function in its
+place; see the next section.
 
 Three things about how it behaves:
 
@@ -3643,6 +3645,75 @@ then `resortExistingFiles`. `_Unsorted` doubles as a retry queue:
 `resortExistingFiles` re-scans it, so a new rule rescues files that arrived
 before the rule existed. Do **not** re-run `createHourlyTrigger` — the trigger
 survives edits, and running it again just creates a duplicate.
+
+### Monthly Reports: by building, then by month
+
+**Monthly report packages, and the month-end workpapers that travel with them,
+file into one folder** (owner, 2026-12-07): `Monthly Reports/<building>/<YYYY-MM>/`,
+the month being the one the report **covers**, not the one it arrived in.
+Until then each was auto-named, and a name carrying its month — `Oct Month End
+Report`, `Ansel October Monthly Report Package`, `Billing … Sep` — made a
+folder of its own every month: twenty of them by December (C12).
+
+The rule sits **low in `ROUTING_RULES`**, just above `T12 Expenses` (whose
+`/expense/` is greedy), so a report the pipeline reads is never claimed by it.
+Its patterns cover the families on file: month-end reports and monthly report
+packages, Chorus's bank-rec pair, accrual and distribution workbooks, query
+supports, the Accounting View, the RE tax and insurance schedules, the loan
+billing statement and bank activity. `test_routing.py` check 7e fences it from
+look-alikes that reach the same mailbox and are not monthly — the annual
+property tax bills, a weekly one-sheet, a comp analysis.
+
+Three things about the split:
+
+- **The month is computed, not looked up.** `reportMonthFor_` reads it from the
+  name, in order of trust: a spelled month with a four-digit year (`October
+  2026`, `ACCOUNTING_VIEW_Oct_2026`, `…__2026__Sep`) or `2026-10`; a spelled
+  month and a two-digit year (`Landing_Oct_26_…`); `08.26`; a full date
+  (`11.17.26`, the as-of a workpaper carries); and last a month alone (`The
+  Landing-Aug- Month end Report`), whose year is the arrival's — the latest
+  such month not after it, so December's report arriving in January is last
+  year's. A two-digit number is a year only within a year of the arrival, which
+  is what keeps the `Jan` in `Landing Real Estate Tax schedule- Jan 11.17.26`
+  from filing a workpaper that runs to Nov 30 under January: the full date
+  beside it wins. The arrival is the email's date on a live filing and the
+  filer's own prefix on a re-sort, so the two agree.
+- **The buildings are the master's plus two.** Ansel's packages are the reason
+  the folder exists, and Ansel is not in `config/properties.json` — the
+  pipeline has no feed for it — so `PROPERTY_FOLDERS` cannot carry it.
+  `OTHER_BUILDINGS` does, with The Fitzgerald, and `MONTHLY_BUILDINGS` is the
+  two joined. Check 7e fails while a building is in both, since the master's
+  name would win and the other go unused.
+- **A name that does not say lands at the top**, the partial case included —
+  the rule above. Several workpapers name no building (the RE tax schedules,
+  the loan billing, the bank activity, the Accounting View) or no month, so
+  they will sit loose in `Monthly Reports` for someone to place by hand. Their
+  contents would answer it; the filer reads names, not contents.
+
+**`SPLIT_INSIDE` takes a function as a segment** for this, beside the tables.
+`test_routing.py` cannot mirror a computed segment the way it mirrors a table
+match, so check 7d runs the script's own `subpathFor_` in **node** for any split
+with one, and fails rather than skips when node is missing — a skipped check
+measures nothing. Every guard was verified by mutation: the function segment,
+the order of trust, the two-digit year, the year rollover, the Ansel entry, the
+master overlap and the look-alike fence.
+
+`config/report_map.json` registers the folder as **`pending` with no parser,
+on purpose and for good** — these are PDFs and workbooks for people.
+Registering it is what stops `fetch_drive` reporting a new report type every
+run; it lists the folder's files on its `[skip]` line instead.
+
+**None of it is live until A16 is fixed.** The filer in the Apps Script
+project is the one deployed 2026-09-02, so new monthly reports keep making
+their own folders until the deploy login is refreshed or the script is pasted
+in by hand. The backlog — 31 files across 20 folders and `_Unsorted`, listed
+2026-12-07 — went to the owner as a one-off Apps Script to run as the filing
+account, kept out of the repo because it lists file ids and names. It moves 25
+files into the new tree, trashes 6 duplicates only after checking each is
+byte-identical to the copy kept, and **renames each emptied folder before
+trashing it**. The rename is the point: the old filer finds a folder by name,
+and a trashed `Monthly Report Bank Recs` still answering to its name could take
+the next Chorus report into the trash with it.
 
 ### Deploying the script automatically
 

@@ -26,6 +26,10 @@ Checks, all fixture-free:
     actually claim, by file_glob or name_patterns. Routing a report correctly
     and then never reading it is the same silent failure wearing a tidier
     Drive -- see check 10.
+  - monthly reports file by building and then by the month they cover. The
+    month is read from the name by a function rather than matched in a table,
+    so those cases run the script itself in node instead of a mirror of it --
+    see checks 7d and 7e.
 
 Run: python scripts/test_routing.py
 """
@@ -34,6 +38,8 @@ import fnmatch
 import json
 import pathlib
 import re
+import shutil
+import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -91,7 +97,17 @@ def load_table(name):
     function over there, so they are one reader here. A table that stops
     parsing is a hard exit rather than an empty result: a silent [] would make
     every subpath check below pass by measuring nothing.
+
+    A table built by joining others (MONTHLY_BUILDINGS is PROPERTY_FOLDERS and
+    OTHER_BUILDINGS) is read as the join, in the same order the script uses.
     """
+    joined = re.search(r"const " + name + r" = ([A-Z_]+)\.concat\(([A-Z_,\s]+)\);",
+                       SCRIPT.read_text())
+    if joined:
+        out = load_table(joined.group(1))
+        for part in re.findall(r"[A-Z_]+", joined.group(2)):
+            out = out + load_table(part)
+        return out
     block = re.search(r"const " + name + r" = \[(.*?)\n\];", SCRIPT.read_text(), re.S)
     if not block:
         sys.exit(f"FAIL: could not find {name} in {SCRIPT}")
@@ -104,15 +120,58 @@ def load_table(name):
 
 
 def load_split_inside():
-    """SPLIT_INSIDE: which category folders are split inside, and by what."""
+    """SPLIT_INSIDE: which category folders are split inside, and by what.
+
+    Each segment is a table (an UPPER_CASE name) or a function that reads the
+    segment from the name (camelCase, e.g. reportMonthFor_); see is_table."""
     block = re.search(r"const SPLIT_INSIDE = \{(.*?)\n\};", SCRIPT.read_text(), re.S)
     if not block:
         sys.exit("FAIL: could not find SPLIT_INSIDE in " + str(SCRIPT))
-    out = {m.group(1): re.findall(r"[A-Z][A-Z_]+", m.group(2))
+    out = {m.group(1): re.findall(r"[A-Za-z_][A-Za-z0-9_]*", m.group(2))
            for m in re.finditer(r'"([^"]+)":\s*\[([^\]]*)\]', block.group(1))}
     if not out:
         sys.exit("FAIL: SPLIT_INSIDE parsed to nothing -- has the format changed?")
     return out
+
+
+def is_table(segment):
+    """A {folder, words} table, as opposed to a function of the name."""
+    return segment.isupper()
+
+
+# Runs the script's own subpathFor_ on each [target, filename] pair. The
+# script defines constants and functions at the top level and touches no Apps
+# Script service until a function is called, so it loads in a bare context.
+NODE_SUBPATHS = r"""
+const fs = require("fs"), vm = require("vm");
+const ctx = vm.createContext({ Logger: { log() {} } });
+vm.runInContext(fs.readFileSync(process.argv[1], "utf8"), ctx);
+const cases = JSON.parse(fs.readFileSync(0, "utf8"));
+process.stdout.write(JSON.stringify(cases.map(c => ctx.subpathFor_(c[0], c[1]))));
+"""
+
+
+def js_subpaths(cases):
+    """subpathFor_() itself, run in node, for a split with a derived segment.
+
+    A month is computed from the name, not looked up, so there is no table to
+    mirror here -- and a second implementation of the month rules would be a
+    second place for them to be wrong. Returns {(target, filename): subpath},
+    or a string saying why node could not answer, which the caller fails on:
+    a check that quietly skips measures nothing.
+    """
+    if not cases:
+        return {}
+    node = shutil.which("node")
+    if not node:
+        return "node is not installed"
+    run = subprocess.run([node, "-e", NODE_SUBPATHS, str(SCRIPT)],
+                         input=json.dumps(cases), capture_output=True, text=True,
+                         timeout=60)
+    if run.returncode != 0:
+        lines = run.stderr.strip().splitlines() or ["?"]
+        return "node failed: " + next((l for l in lines if "Error" in l), lines[-1]).strip()
+    return {tuple(c): got for c, got in zip(cases, json.loads(run.stdout))}
 
 
 def subpath(target, filename, split, tables):
@@ -175,6 +234,48 @@ SPLIT_CASES = [
      "Residential AR Analytics", ["Chorus"]),
     # A folder nobody splits.
     ("12_Month_Budget_Accrual.xlsx", "Budgets", []),
+    # Monthly Reports (2026-12-07): building, then the month the report
+    # covers -- run through the script itself, since the month is computed.
+    # Real names, as filed (the billing statement's loan number replaced). A
+    # spelled month alone takes its year from the filer's arrival prefix: an
+    # October report that arrived in November.
+    ("2026-11-13 The Landing - Oct Month End Report.pdf",
+     "Monthly Reports", ["The Landing", "2026-10"]),
+    ("2026-09-15 The Landing-Aug- Month end Report.pdf",
+     "Monthly Reports", ["The Landing", "2026-08"]),
+    ("2026-09-15 08.26 Chorus Monthly Report Bank Recs.pdf",
+     "Monthly Reports", ["Chorus", "2026-08"]),
+    ("2026-11-13 10.26 Chorus Monthly Report Without Bank Recs.pdf",
+     "Monthly Reports", ["Chorus", "2026-10"]),
+    # Ansel is not in the property master; OTHER_BUILDINGS carries it.
+    ("2026-11-06 Ansel - September 2026 Monthly Report Package.pdf",
+     "Monthly Reports", ["Ansel", "2026-09"]),
+    ("2026-10-09 Landing Distribution Workbook 09.26 SEPT.xlsx",
+     "Monthly Reports", ["The Landing", "2026-09"]),
+    ("2026-10-19 Landing_Oct_26_Monthly_Accrual_Workbook_UPDATED.xlsx",
+     "Monthly Reports", ["The Landing", "2026-10"]),
+    # The "Jan" is not the month: the workpaper runs to 11/30/26, and the full
+    # date beside the word is what the name actually says.
+    ("2026-12-04 Landing Real Estate Tax schedule- Jan 11.17.26.xlsx",
+     "Monthly Reports", ["The Landing", "2026-11"]),
+    # Names that do not say. A month but no building, a building but no month,
+    # neither: all three land at the top, the partial ones included.
+    ("2026-10-09 Billing__123456789__2026__Sep.PDF", "Monthly Reports", None),
+    ("2026-10-16 Landing Real Estate Tax schedule.xlsx", "Monthly Reports", None),
+    ("2026-11-12 RE tax and Insurance schedule.xlsx", "Monthly Reports", None),
+    # A spelled month alone and no arrival to give it a year.
+    ("The Landing - Oct Month End Report.pdf", "Monthly Reports", None),
+    # Shapes no real file has yet. December's report arriving in January is
+    # last year's; a two-digit year counts only beside its arrival; a year and
+    # month in digits; a spelled month inside "Nov 2026"; the Fitzgerald.
+    ("2027-01-08 The Landing - Dec Month End Report.pdf",
+     "Monthly Reports", ["The Landing", "2026-12"]),
+    ("2026-12-01 Landing Oct 15 Query Supports.xlsx",
+     "Monthly Reports", ["The Landing", "2026-10"]),
+    ("2026-12-01 Chorus Monthly Report 2026-11.pdf",
+     "Monthly Reports", ["Chorus", "2026-11"]),
+    ("2026-12-01 Fitzgerald Monthly Report Package Nov 2026.pdf",
+     "Monthly Reports", ["The Fitzgerald", "2026-11"]),
 ]
 
 
@@ -289,6 +390,25 @@ CASES = [
     # parser decision rather than a routing one.
     ("2026-09-18 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx", "Comps"),
     ("2026-09-18 HelloData - Full - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",   "Comps"),
+    # Monthly report packages and the month-end workpapers sent with them,
+    # verbatim from Drive on 2026-12-07 but for the loan number in the billing
+    # statement's name, which is replaced. Each made a folder of its own until
+    # the Monthly Reports rule (C12); the split inside is check 7d's.
+    ("2026-11-13 The Landing - Oct Month End Report.pdf",           "Monthly Reports"),
+    ("2026-09-15 The Landing-Aug- Month end Report.pdf",            "Monthly Reports"),
+    ("2026-10-14 09.26 Chorus Monthly Report Bank Recs.pdf",        "Monthly Reports"),
+    ("2026-10-14 09.26 Chorus Monthly Report Without Bank Recs.pdf", "Monthly Reports"),
+    ("2026-11-23 Ansel - October 2026 Monthly Report Package.pdf",  "Monthly Reports"),
+    ("2026-10-19 Landing_Oct_26_Monthly_Accrual_Workbook_UPDATED.xlsx", "Monthly Reports"),
+    ("2026-12-01 Landing Oct 26 Query Supports.xlsx",               "Monthly Reports"),
+    ("2026-10-09 Landing Distribution Workbook 09.26 SEPT.xlsx",    "Monthly Reports"),
+    ("2026-10-21 ACCOUNTING_VIEW_Oct_2026.xlsx",                    "Monthly Reports"),
+    ("2026-10-13 RE tax schedule Sept.xlsx",                        "Monthly Reports"),
+    ("2026-11-13 Accrued RE Tax Schedule.xlsx",                     "Monthly Reports"),
+    ("2026-11-12 RE tax and Insurance schedule.xlsx",               "Monthly Reports"),
+    ("2026-12-04 Landing Real Estate Tax schedule- Jan 11.17.26.xlsx", "Monthly Reports"),
+    ("2026-10-09 Billing__123456789__2026__Sep.PDF",                "Monthly Reports"),
+    ("2026-10-09 Bank Activity 8th Oct.pdf",                        "Monthly Reports"),
     # already filed correctly today -- these must not move
     ("12_Month_Statement_Accrual.xlsx",                             "T12 Expenses"),
     ("2026-07-16 12_Month_Statement_rs335_accrual.xlsx",            "T12 Expenses"),
@@ -449,9 +569,21 @@ def main():
 
     print(f"\n7d. files land in the right subfolder ({len(SPLIT_CASES)} case(s))")
     split = load_split_inside()
-    tables = {n: load_table(n) for ns in split.values() for n in ns}
+    tables = {n: load_table(n) for ns in split.values() for n in ns if is_table(n)}
+    # A split with a computed segment runs through the script itself.
+    derived = {t for t, ns in split.items() if not all(is_table(n) for n in ns)}
+    from_js = js_subpaths([[t, f] for f, t, _ in SPLIT_CASES if t in derived])
+    if isinstance(from_js, str):
+        print(f"   FAIL cannot check the {sorted(derived)} split: {from_js}")
+        failures.append("the computed split was not checked: " + from_js)
+        from_js = {}
     for filename, target, want in SPLIT_CASES:
-        got = subpath(target, filename, split, tables)
+        if target in derived:
+            if (target, filename) not in from_js:
+                continue                      # already failed above
+            got = from_js[(target, filename)]
+        else:
+            got = subpath(target, filename, split, tables)
         if got == want:
             where = ("/".join([target] + got) if got
                      else target + (" (top level)" if want is None else ""))
@@ -496,6 +628,42 @@ def main():
         failures.append("a subfolder name contains a slash")
     else:
         print("   PASS no subfolder name contains a slash")
+
+    print("\n7e. Monthly Reports names every building once, and claims only monthly reports")
+    # The building list is the master's PROPERTY_FOLDERS followed by
+    # OTHER_BUILDINGS -- buildings with monthly reports and no pipeline feed.
+    # One of those joining the master would leave it named twice, and the
+    # master's spelling would quietly win.
+    monthly = load_table("MONTHLY_BUILDINGS")
+    master_tbl, others = load_table("PROPERTY_FOLDERS"), load_table("OTHER_BUILDINGS")
+    if monthly != master_tbl + others:
+        print("   FAIL MONTHLY_BUILDINGS is not PROPERTY_FOLDERS then OTHER_BUILDINGS")
+        failures.append("MONTHLY_BUILDINGS is not the master plus OTHER_BUILDINGS")
+    master_words = {w.lower() for w in expected} | {x["name"].lower() for x in props}
+    twice = sorted({f for f, ws in others
+                    if f.lower() in master_words or any(w.lower() in master_words for w in ws)})
+    if twice:
+        print(f"   FAIL in both OTHER_BUILDINGS and properties.json: {twice}")
+        failures.append("a building is in OTHER_BUILDINGS and the property master")
+    else:
+        print(f"   PASS {len(monthly)} buildings, {len(others)} of them outside the "
+              f"master ({', '.join(f for f, _ in others)})")
+    # The rule's patterns are broad enough to want a fence: these arrive in the
+    # same mailbox, look similar, and are not monthly reports.
+    not_monthly = [
+        "2026-12-02 Lot -279 - 07.01.26 - 06.30.27 City & County of SF Property "
+        "Tax Bill (1st Installment) (1).pdf",
+        "2026-12-04 2026-2027 San-Francisco-Property-Tax Landing 4167-279.pdf",
+        "2026-09-15 The Fitzgerald Weekly Report Client OneSheet.pdf",
+        "2026-11-02 Ansel Comp Analysis.xlsx",
+    ]
+    claimed = [n for n in not_monthly if route(n, rules) == "Monthly Reports"]
+    if claimed:
+        print(f"   FAIL Monthly Reports claims what is not a monthly report: {claimed}")
+        failures.append("Monthly Reports claims non-monthly files")
+    else:
+        print(f"   PASS {len(not_monthly)} look-alikes (tax bills, a weekly, a comp) "
+              f"are not claimed")
 
     print(f"\n8. a new report type names its own folder ({len(NEW_TYPE_CASES)} case(s))")
     for filename, want in NEW_TYPE_CASES:
