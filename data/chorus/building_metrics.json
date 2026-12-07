@@ -141,6 +141,20 @@
       "first_tours_attended": 73.0,
       "applications_completed": 16.0,
       "leases_signed": 17.0
+    },
+    {
+      "as_of": "2026-12-07",
+      "source_file": "metrics-building-2026-12-07.csv",
+      "landed_at": "2026-12-07T18:22:46.293Z",
+      "heading": "Chorus",
+      "occupancy": 96.3942,
+      "exposure": 6.7308,
+      "vacant_units": 15.0,
+      "new_prospects": 271.0,
+      "first_tours_booked": 102.0,
+      "first_tours_attended": 63.0,
+      "applications_completed": 14.0,
+      "leases_signed": 16.0
     }
   ]
 }

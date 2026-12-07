@@ -400,7 +400,7 @@
   }
  },
  "meta": {
-  "generated_at": "2026-12-06T19:06:49.023729+00:00",
+  "generated_at": "2026-12-07T18:31:36.504146+00:00",
   "note": "The chain from a report in Google Drive to a card on the dashboard. The Drive side is derived from config/report_map.json, so a newly registered folder appears here by itself; the downstream edges are declared in scripts/build_lineage.py and checked against index.html and data.html on every run. Arrival times and as-of dates are read from what the pipeline actually wrote, not asserted.",
   "counts": {
    "live": 14,
@@ -1071,65 +1071,65 @@
     {
      "property": "335-third-street",
      "file": "data/335-third-street/building_metrics.json",
-     "as_of": "2026-11-30",
-     "source_file": "metrics-building-2026-11-30.csv",
-     "landed_at": "2026-11-30T18:53:47.450Z",
-     "detail": "10 export(s) kept, 2026-08-19 to 2026-11-30"
+     "as_of": "2026-12-07",
+     "source_file": "metrics-building-2026-12-07.csv",
+     "landed_at": "2026-12-07T18:22:46.293Z",
+     "detail": "11 export(s) kept, 2026-08-19 to 2026-12-07"
     },
     {
      "property": "chorus",
      "file": "data/chorus/building_metrics.json",
-     "as_of": "2026-11-30",
-     "source_file": "metrics-building-2026-11-30.csv",
-     "landed_at": "2026-11-30T18:53:47.450Z",
-     "detail": "10 export(s) kept, 2026-08-19 to 2026-11-30"
+     "as_of": "2026-12-07",
+     "source_file": "metrics-building-2026-12-07.csv",
+     "landed_at": "2026-12-07T18:22:46.293Z",
+     "detail": "11 export(s) kept, 2026-08-19 to 2026-12-07"
     },
     {
      "property": "madelon",
      "file": "data/madelon/building_metrics.json",
-     "as_of": "2026-11-30",
-     "source_file": "metrics-building-2026-11-30.csv",
-     "landed_at": "2026-11-30T18:53:47.450Z",
-     "detail": "10 export(s) kept, 2026-08-19 to 2026-11-30"
+     "as_of": "2026-12-07",
+     "source_file": "metrics-building-2026-12-07.csv",
+     "landed_at": "2026-12-07T18:22:46.293Z",
+     "detail": "11 export(s) kept, 2026-08-19 to 2026-12-07"
     },
     {
      "property": "the-landing",
      "file": "data/the-landing/building_metrics.json",
-     "as_of": "2026-11-30",
-     "source_file": "metrics-building-2026-11-30.csv",
-     "landed_at": "2026-11-30T18:53:47.450Z",
-     "detail": "10 export(s) kept, 2026-08-19 to 2026-11-30"
+     "as_of": "2026-12-07",
+     "source_file": "metrics-building-2026-12-07.csv",
+     "landed_at": "2026-12-07T18:22:46.293Z",
+     "detail": "11 export(s) kept, 2026-08-19 to 2026-12-07"
     },
     {
      "property": "Landing",
-     "file": "EliseAI building metrics export (metrics-building-2026-11-30.csv)",
-     "as_of": "2026-11-30",
-     "source_file": "EliseAI building metrics export (metrics-building-2026-11-30.csv)",
-     "landed_at": "2026-11-30T18:53:47.450Z",
+     "file": "EliseAI building metrics export (metrics-building-2026-12-07.csv)",
+     "as_of": "2026-12-07",
+     "source_file": "EliseAI building metrics export (metrics-building-2026-12-07.csv)",
+     "landed_at": "2026-12-07T18:22:46.293Z",
      "detail": "6 KPI cell(s): # of Renewals, % Increase, AI Containment Rate, Avg First Response Time, Leased %, Total Delinquency"
     },
     {
      "property": "335 Third",
-     "file": "EliseAI building metrics export (metrics-building-2026-11-30.csv)",
-     "as_of": "2026-11-30",
-     "source_file": "EliseAI building metrics export (metrics-building-2026-11-30.csv)",
-     "landed_at": "2026-11-30T18:53:47.450Z",
+     "file": "EliseAI building metrics export (metrics-building-2026-12-07.csv)",
+     "as_of": "2026-12-07",
+     "source_file": "EliseAI building metrics export (metrics-building-2026-12-07.csv)",
+     "landed_at": "2026-12-07T18:22:46.293Z",
      "detail": "4 KPI cell(s): AI Containment Rate, Avg First Response Time, Leased %, Total Delinquency"
     },
     {
      "property": "Chorus",
-     "file": "EliseAI building metrics export (metrics-building-2026-11-30.csv)",
-     "as_of": "2026-11-30",
-     "source_file": "EliseAI building metrics export (metrics-building-2026-11-30.csv)",
-     "landed_at": "2026-11-30T18:53:47.450Z",
+     "file": "EliseAI building metrics export (metrics-building-2026-12-07.csv)",
+     "as_of": "2026-12-07",
+     "source_file": "EliseAI building metrics export (metrics-building-2026-12-07.csv)",
+     "landed_at": "2026-12-07T18:22:46.293Z",
      "detail": "7 KPI cell(s): # of Renewals, % Increase, AI Containment Rate, Avg First Response Time, Leased %, Total Delinquency, Trade-out %"
     },
     {
      "property": "Madelon",
-     "file": "EliseAI building metrics export (metrics-building-2026-11-30.csv)",
-     "as_of": "2026-11-30",
-     "source_file": "EliseAI building metrics export (metrics-building-2026-11-30.csv)",
-     "landed_at": "2026-11-30T18:53:47.450Z",
+     "file": "EliseAI building metrics export (metrics-building-2026-12-07.csv)",
+     "as_of": "2026-12-07",
+     "source_file": "EliseAI building metrics export (metrics-building-2026-12-07.csv)",
+     "landed_at": "2026-12-07T18:22:46.293Z",
      "detail": "7 KPI cell(s): # of Renewals, % Increase, AI Containment Rate, Avg First Response Time, Leased %, Total Delinquency, Trade-out %"
     }
    ],
@@ -1489,9 +1489,9 @@
     {
      "property": "the-landing",
      "file": "data/the-landing/rent_roll.json",
-     "as_of": "2026-11-30",
-     "source_file": "2026-11-30 RentRoll11_30_2026 - Landing.xlsx",
-     "landed_at": "2026-11-30T18:55:28.034Z",
+     "as_of": "2026-12-07",
+     "source_file": "2026-12-7 RentRoll12_07_2026 - Landing.xlsx",
+     "landed_at": "2026-12-07T18:26:28.099Z",
      "detail": null
     }
    ],
@@ -2208,17 +2208,17 @@
     {
      "property": "335-third-street",
      "file": "data/335-third-street/eliseai_daily.json",
-     "as_of": "2026-12-05",
+     "as_of": "2026-12-06",
      "source_file": null,
-     "landed_at": "2026-12-05T16:37:23Z",
-     "detail": "108 day(s) recorded"
+     "landed_at": "2026-12-06T16:37:24Z",
+     "detail": "109 day(s) recorded"
     },
     {
      "property": "335 Third",
      "file": "Leasing AI Daily Report email (counts only; the prospect roster is never persisted)",
-     "as_of": "2026-12-05",
+     "as_of": "2026-12-06",
      "source_file": "Leasing AI Daily Report email (counts only; the prospect roster is never persisted)",
-     "landed_at": "2026-12-05T16:37:23Z",
+     "landed_at": "2026-12-06T16:37:24Z",
      "detail": "2 KPI cell(s): # of Tours/Leads/Applications, Open Elise Tasks"
     }
    ],
@@ -2487,7 +2487,7 @@
      "file": "docs/metrics.json",
      "as_of": null,
      "source_file": null,
-     "landed_at": "2026-12-06T19:06:48.340850+00:00",
+     "landed_at": "2026-12-07T18:31:35.746250+00:00",
      "detail": "carried through the last pipeline run untouched"
     }
    ],

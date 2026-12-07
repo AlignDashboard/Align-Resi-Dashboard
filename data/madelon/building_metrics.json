@@ -141,6 +141,20 @@
       "first_tours_attended": 43.0,
       "applications_completed": 7.0,
       "leases_signed": 4.0
+    },
+    {
+      "as_of": "2026-12-07",
+      "source_file": "metrics-building-2026-12-07.csv",
+      "landed_at": "2026-12-07T18:22:46.293Z",
+      "heading": "The Madelon",
+      "occupancy": 95.0495,
+      "exposure": 2.9703,
+      "vacant_units": 10.0,
+      "new_prospects": 187.0,
+      "first_tours_booked": 52.0,
+      "first_tours_attended": 38.0,
+      "applications_completed": 4.0,
+      "leases_signed": 5.0
     }
   ]
 }
