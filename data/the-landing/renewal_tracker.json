@@ -795,10 +795,10 @@
       "(blank)": 2,
       "MTM": 1,
       "Moved Out": 8,
-      "Notice": 2,
+      "Notice": 3,
       "Offer Accepted": 2,
       "Renewed": 5,
-      "Waiting For Response": 13
+      "Waiting For Response": 12
     },
     "rows": [
       {
@@ -952,7 +952,7 @@
         "offer_basis": null
       },
       {
-        "status": "Waiting For Response",
+        "status": "Notice",
         "unit": 659,
         "unit_type": "lab9",
         "mtm_charge": "\u00a0",
@@ -1303,8 +1303,8 @@
     "2025-04 appears on two sheets ('April 2025 - Pending Approval' with 24 offers and 'April 2025' with 25); the fuller one is used",
     "2025-07 appears on two sheets ('July 2025 (2)' with 21 offers and 'July 2025' with 21); the fuller one is used"
   ],
-  "source_file": "2026-11-30 Landing 2025 Renewal Tracker - Full (53).xlsx",
-  "landed_at": "2026-12-01T02:28:48.406Z",
+  "source_file": "2026-12-07 Landing 2025 Renewal Tracker - Full.xlsx",
+  "landed_at": "2026-12-07T19:28:45.863Z",
   "checks": [
     {
       "check": "month sheets read",
