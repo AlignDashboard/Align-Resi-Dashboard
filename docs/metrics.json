@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T00:23:40.452857+00:00",
+    "generated_at": "2026-12-08T22:17:36.774121+00:00",
     "portfolio": "Align Asset Management",
     "note": "Populated from uploaded reports. Placeholder charts await their source feeds."
   },
@@ -4547,13 +4547,13 @@
           "mean_tradeout": 0.255398
         },
         "renewals": {
-          "as_of": "2027-02",
+          "as_of": "2027-03",
           "covers": {
             "from": "2024-04",
-            "to": "2027-02"
+            "to": "2027-03"
           },
-          "landed_at": "2026-11-30T20:28:47.247Z",
-          "source_file": "2026-11-30 Chorus 2026 Renewal Tracker (11).xlsx",
+          "landed_at": "2026-12-08T18:28:37.157Z",
+          "source_file": "2026-12-08 Chorus 2026 Renewal Tracker (12).xlsx",
           "months": [
             {
               "month": "2024-04",
@@ -4918,8 +4918,8 @@
               "statuses": {
                 "MTM": 1,
                 "Notice": 5,
-                "Renewed": 11,
-                "Waiting For Response": 1
+                "Offer Accepted": 1,
+                "Renewed": 11
               }
             },
             {
@@ -4945,6 +4945,17 @@
               "statuses": {
                 "Notice": 1,
                 "Pending": 30
+              }
+            },
+            {
+              "month": "2027-03",
+              "leases": 32,
+              "mean_increase": 0.195672,
+              "wtd_increase": 0.181616,
+              "current_rent": 130224.0,
+              "offered_rent": 153874.8,
+              "statuses": {
+                "Pending": 32
               }
             }
           ],
@@ -10740,7 +10751,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -12334,7 +12345,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -13981,7 +13992,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -14964,7 +14975,7 @@
         "properties_in_file": 10,
         "listings_in_file": 739,
         "source_file": "2026-10-06 HelloData - Simple - 335 Third Street.xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T17:28:32.665Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",

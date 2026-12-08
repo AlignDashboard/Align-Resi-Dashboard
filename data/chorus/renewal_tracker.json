@@ -1,10 +1,10 @@
 {
   "report_type": "renewal_tracker",
   "property": "Chorus",
-  "as_of": "2027-02",
+  "as_of": "2027-03",
   "covers": {
     "from": "2024-04",
-    "to": "2027-02"
+    "to": "2027-03"
   },
   "months": [
     {
@@ -561,8 +561,8 @@
       "statuses": {
         "MTM": 1,
         "Notice": 5,
-        "Renewed": 11,
-        "Waiting For Response": 1
+        "Offer Accepted": 1,
+        "Renewed": 11
       },
       "offer_basis": [
         "offered_rent (a rate)"
@@ -609,6 +609,24 @@
       "unresolved": 0,
       "sheet": "February 2027",
       "header_row": 8
+    },
+    {
+      "month": "2027-03",
+      "rows": 32,
+      "mean_increase": 0.195672,
+      "leases": 32,
+      "current_rent": 130224.0,
+      "offered_rent": 153874.8,
+      "wtd_increase": 0.181616,
+      "statuses": {
+        "Pending": 32
+      },
+      "offer_basis": [
+        "offered_rent (a rate)"
+      ],
+      "unresolved": 0,
+      "sheet": "March 2027",
+      "header_row": 8
     }
   ],
   "mtm": null,
@@ -621,13 +639,13 @@
   "problems": [
     "1 sheet(s) were skipped because their header could not be matched \u2014 they are older layouts, and their months are absent from the series rather than wrong: MTM"
   ],
-  "source_file": "2026-11-30 Chorus 2026 Renewal Tracker (11).xlsx",
-  "landed_at": "2026-11-30T20:28:47.247Z",
+  "source_file": "2026-12-08 Chorus 2026 Renewal Tracker (12).xlsx",
+  "landed_at": "2026-12-08T18:28:37.157Z",
   "checks": [
     {
       "check": "month sheets read",
       "ok": true,
-      "note": "30 month sheet(s) read, 1 not read"
+      "note": "31 month sheet(s) read, 1 not read"
     },
     {
       "check": "MTM roster read",
