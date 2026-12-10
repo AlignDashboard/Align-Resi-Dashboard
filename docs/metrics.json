@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T22:17:36.774121+00:00",
+    "generated_at": "2026-12-10T01:21:32.793057+00:00",
     "portfolio": "Align Asset Management",
     "note": "Populated from uploaded reports. Placeholder charts await their source feeds."
   },
@@ -3722,9 +3722,9 @@
         "name": "Madelon"
       },
       {
-        "as_of": "2026-11-22",
-        "landed_at": "2026-11-26T03:28:41.170Z",
-        "source_file": "2026-11-25 RentRoll11_23_2026 - 335 3rd St.xlsx",
+        "as_of": "2026-12-06",
+        "landed_at": "2026-12-09T03:28:40.648Z",
+        "source_file": "2026-12-08 RentRoll12_07_2026 - 335 3rd St.xlsx",
         "units": 38,
         "occupied": 9,
         "vacant": 29,
@@ -3732,13 +3732,13 @@
         "occupancy": 0.236842,
         "sqft": 22876.0,
         "market_rent_total": 94671.0,
-        "actual_rent_total": 23156.0,
-        "market_rent_occupied": 23156.0,
-        "actual_rent_occupied": 23156.0,
+        "actual_rent_total": 22068.2,
+        "market_rent_occupied": 23155.0,
+        "actual_rent_occupied": 23155.0,
         "loss_to_lease": 0.0,
         "loss_to_lease_pct": 0.0,
-        "market_psf": 4.2739,
-        "inplace_psf": 4.2739,
+        "market_psf": 4.2737,
+        "inplace_psf": 4.2737,
         "holdovers": {
           "units": 0,
           "share_of_occupied": 0.0,
@@ -3771,13 +3771,13 @@
           },
           {
             "month": "2027-09",
-            "units": 3,
-            "sqft": 1806.0,
-            "inplace": 7660.0,
-            "market": 7660.0,
+            "units": 4,
+            "sqft": 2408.0,
+            "inplace": 10155.0,
+            "market": 10155.0,
             "uncaptured": 0.0,
-            "cum_units": 4,
-            "cum_pct": 0.444444
+            "cum_units": 5,
+            "cum_pct": 0.555556
           },
           {
             "month": "2027-10",
@@ -3786,15 +3786,15 @@
             "inplace": 5290.0,
             "market": 5290.0,
             "uncaptured": 0.0,
-            "cum_units": 6,
-            "cum_pct": 0.666667
+            "cum_units": 7,
+            "cum_pct": 0.777778
           },
           {
             "month": "2027-11",
-            "units": 3,
-            "sqft": 1806.0,
-            "inplace": 7661.0,
-            "market": 7661.0,
+            "units": 2,
+            "sqft": 1204.0,
+            "inplace": 5165.0,
+            "market": 5165.0,
             "uncaptured": 0.0,
             "cum_units": 9,
             "cum_pct": 1.0
@@ -3803,32 +3803,19 @@
         "gaps": [
           {
             "rank": 1,
-            "unit": "204",
+            "unit": "302",
             "unit_type": "3353rd",
             "sqft": 602.0,
-            "inplace": 2470.0,
-            "market": 2470.0,
+            "inplace": 2495.0,
+            "market": 2495.0,
             "gap_mo": 0.0,
             "gap_yr": 0.0,
             "pct_below": 0.0,
-            "expiry": "2027-11-05",
+            "expiry": "2027-09-24",
             "status": "Current"
           },
           {
             "rank": 2,
-            "unit": "401",
-            "unit_type": "3353rd",
-            "sqft": 602.0,
-            "inplace": 2671.0,
-            "market": 2671.0,
-            "gap_mo": 0.0,
-            "gap_yr": 0.0,
-            "pct_below": 0.0,
-            "expiry": "2027-11-07",
-            "status": "Current"
-          },
-          {
-            "rank": 3,
             "unit": "402",
             "unit_type": "3353rd",
             "sqft": 602.0,
@@ -3841,7 +3828,7 @@
             "status": "Current"
           },
           {
-            "rank": 4,
+            "rank": 3,
             "unit": "405",
             "unit_type": "3353rd",
             "sqft": 602.0,
@@ -3854,7 +3841,7 @@
             "status": "Current"
           },
           {
-            "rank": 5,
+            "rank": 4,
             "unit": "501",
             "unit_type": "3353rd",
             "sqft": 602.0,
@@ -3867,7 +3854,7 @@
             "status": "Current"
           },
           {
-            "rank": 6,
+            "rank": 5,
             "unit": "601",
             "unit_type": "3353rd",
             "sqft": 602.0,
@@ -3880,7 +3867,7 @@
             "status": "Current"
           },
           {
-            "rank": 7,
+            "rank": 6,
             "unit": "605",
             "unit_type": "3353rd",
             "sqft": 602.0,
@@ -3893,7 +3880,7 @@
             "status": "Current"
           },
           {
-            "rank": 8,
+            "rank": 7,
             "unit": "702",
             "unit_type": "3353rd",
             "sqft": 602.0,
@@ -3903,6 +3890,19 @@
             "gap_yr": 0.0,
             "pct_below": 0.0,
             "expiry": "2027-10-31",
+            "status": "Current"
+          },
+          {
+            "rank": 8,
+            "unit": "704",
+            "unit_type": "3353rd",
+            "sqft": 602.0,
+            "inplace": 2645.0,
+            "market": 2645.0,
+            "gap_mo": 0.0,
+            "gap_yr": 0.0,
+            "pct_below": 0.0,
+            "expiry": "2027-11-30",
             "status": "Current"
           },
           {
@@ -3932,14 +3932,14 @@
           {
             "check": "actual_rent ties to the report Total row",
             "ok": true,
-            "parsed": 23156.0,
-            "report": 23156.0,
+            "parsed": 22068.2,
+            "report": 22068.2,
             "delta": 0.0
           },
           {
             "check": "as-of date found",
             "ok": true,
-            "note": "2026-11-22"
+            "note": "2026-12-06"
           },
           {
             "check": "stopped at a section marker",
@@ -10751,7 +10751,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -12345,7 +12345,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -13992,7 +13992,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -14975,7 +14975,7 @@
         "properties_in_file": 10,
         "listings_in_file": 739,
         "source_file": "2026-10-06 HelloData - Simple - 335 Third Street.xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T17:28:32.665Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
