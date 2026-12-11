@@ -1076,6 +1076,63 @@
       "problems": [
         "the file disagrees with itself about which property it is: Information sheet says 'The Landing'. 'Chorus' is used, from the filename. The Information sheet is a template field and is not always updated"
       ]
+    },
+    {
+      "week_ending": "2026-12-13",
+      "source_file": "2026-12-10 12.7.2026- 12.13.2026- Chorus - Daily Report (3).xlsx",
+      "landed_at": "2026-12-11T03:28:34.217Z",
+      "totals": {
+        "leases": 1,
+        "lease_rent": 4000,
+        "prior_rent": 3767,
+        "tradeout_amount": 233,
+        "tradeout_pct_mean": 0.061853,
+        "sqft": 453,
+        "concession": 0
+      },
+      "leases": [
+        {
+          "unit": " 0624",
+          "unit_type": null,
+          "floor_plan": "cha1A",
+          "beds_baths": "1x1",
+          "sqft": 453,
+          "lease_rent": 4000,
+          "prior_rent": 3767,
+          "tradeout_amount": 233,
+          "tradeout_pct": 0.061853,
+          "concession": 0,
+          "net_rent": 4000,
+          "move_in": "\t\n12/26/2026",
+          "term": "8"
+        }
+      ],
+      "checks": [
+        {
+          "check": "every lease reconciles to its own trade-out",
+          "ok": true,
+          "clean": 1,
+          "leases": 1
+        },
+        {
+          "check": "week-ending date found",
+          "ok": true,
+          "note": "2026-12-13 (from the filename)"
+        },
+        {
+          "check": "stopped at a section marker",
+          "ok": true,
+          "note": "stopped at row 51 ('cancel/denials')"
+        },
+        {
+          "check": "property resolved",
+          "ok": true,
+          "note": "Chorus (from the filename)"
+        }
+      ],
+      "problems": [
+        "the file disagrees with itself about which property it is: Information sheet says 'The Landing'. 'Chorus' is used, from the filename. The Information sheet is a template field and is not always updated"
+      ]
     }
   ]
 }
