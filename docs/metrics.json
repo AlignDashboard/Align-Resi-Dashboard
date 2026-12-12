@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T04:14:49.460717+00:00",
+    "generated_at": "2026-12-12T04:00:58.381891+00:00",
     "portfolio": "Align Asset Management",
     "note": "Populated from uploaded reports. Placeholder charts await their source feeds."
   },
@@ -4515,8 +4515,8 @@
         "new_leases": {
           "weeks": 12,
           "as_of": "2026-12-13",
-          "landed_at": "2026-12-11T03:28:34.217Z",
-          "source_file": "2026-12-10 12.7.2026- 12.13.2026- Chorus - Daily Report (3).xlsx",
+          "landed_at": "2026-12-12T02:28:30.437Z",
+          "source_file": "2026-12-11 12.7.2026- 12.13.2026- Chorus - Daily Report (6).xlsx",
           "months": [
             {
               "month": "2026-09",
@@ -10759,7 +10759,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -12353,7 +12353,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -14000,7 +14000,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -14983,7 +14983,7 @@
         "properties_in_file": 10,
         "listings_in_file": 739,
         "source_file": "2026-10-06 HelloData - Simple - 335 Third Street.xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T17:28:32.665Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
