@@ -1079,15 +1079,15 @@
     },
     {
       "week_ending": "2026-12-13",
-      "source_file": "2026-12-11 12.7.2026- 12.13.2026- Chorus - Daily Report (6).xlsx",
-      "landed_at": "2026-12-12T02:28:30.437Z",
+      "source_file": "2026-12-12 12.7.2026- 12.13.2026- Chorus - Daily Report (7).xlsx",
+      "landed_at": "2026-12-13T03:28:31.516Z",
       "totals": {
-        "leases": 1,
-        "lease_rent": 4000,
-        "prior_rent": 3767,
-        "tradeout_amount": 233,
-        "tradeout_pct_mean": 0.061853,
-        "sqft": 453,
+        "leases": 2,
+        "lease_rent": 8409.43,
+        "prior_rent": 8167,
+        "tradeout_amount": 242.43,
+        "tradeout_pct_mean": 0.031998,
+        "sqft": 902,
         "concession": 0
       },
       "leases": [
@@ -1105,14 +1105,29 @@
           "net_rent": 4000,
           "move_in": "\t\n12/26/2026",
           "term": "8"
+        },
+        {
+          "unit": "2507",
+          "unit_type": null,
+          "floor_plan": "chs1H",
+          "beds_baths": "Studio",
+          "sqft": 449,
+          "lease_rent": 4409.43,
+          "prior_rent": 4400,
+          "tradeout_amount": 9.43,
+          "tradeout_pct": 0.002143,
+          "concession": 0,
+          "net_rent": 4409.43,
+          "move_in": "2027-01-14",
+          "term": "12"
         }
       ],
       "checks": [
         {
           "check": "every lease reconciles to its own trade-out",
           "ok": true,
-          "clean": 1,
-          "leases": 1
+          "clean": 2,
+          "leases": 2
         },
         {
           "check": "week-ending date found",
