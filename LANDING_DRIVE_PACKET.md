@@ -92,14 +92,14 @@ _Feed state as of 2026-12-14 — regenerate with `python scripts/landing_drive_s
 
 | Feed | Covers | Landed | Status |
 | --- | --- | --- | --- |
-| **T12 statement** | Oct 2026 | 2026-11-09 | **35d — DUE (every 30d)** |
+| T12 statement | Nov 2026 | 2026-12-14 | 0d — current |
 | Budget | Jan 2026-Dec 2026 | 2026-09-16 | 89d — current |
 | Rent roll | 2026-12-07 | 2026-12-07 | 7d — current |
-| Delinquency | — | 2026-12-07 | 7d — current |
+| Delinquency | — | 2026-12-14 | 0d — current |
 | **Weekly leasing** | 2026-09-20 | 2026-09-21 | **84d — DUE (every 7d)** |
-| Renewal tracker | 2027-02 | 2026-12-07 | 7d — current |
+| Renewal tracker | 2027-03 | 2026-12-14 | 0d — current |
 | Unit directory | 2026-08-25 | 2026-08-26 | 110d — refresh on change only |
-| EliseAI bldg metrics | 2026-12-07 | 2026-12-07 | 7d — current |
+| EliseAI bldg metrics | 2026-12-14 | 2026-12-14 | 0d — current |
 | **EliseAI funnel** | — | — | **never arrived** |
 <!-- END STATUS -->
 

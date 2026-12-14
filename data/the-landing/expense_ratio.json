@@ -137,6 +137,50 @@
         18.0,
         26.7
       ]
+    },
+    {
+      "period_end": "Nov 2026",
+      "landed_at": "2026-12-14T18:42:41.438Z",
+      "source_files": [
+        "2026-12-14 12_Month_Statement_p0005611_Accrual.xlsx"
+      ],
+      "ratio_t12": 27.1,
+      "revenue_t12": 14832793.56,
+      "expense_t12": 4022329.92,
+      "expense_scope": "total",
+      "expense_anchor": "549999-9999",
+      "basis": "jpm 549999-9999 total expenses (operating and non-operating)",
+      "source_codes": [
+        "p0005611"
+      ],
+      "labels": [
+        "Dec",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov"
+      ],
+      "monthly_ratio": [
+        34.2,
+        30.3,
+        34.1,
+        36.0,
+        52.9,
+        32.5,
+        27.7,
+        24.5,
+        3.8,
+        18.0,
+        27.4,
+        8.7
+      ]
     }
   ]
 }

@@ -155,6 +155,20 @@
       "first_tours_attended": 47.0,
       "applications_completed": 17.0,
       "leases_signed": 6.0
+    },
+    {
+      "as_of": "2026-12-14",
+      "source_file": "metrics-building-2026-12-14.csv",
+      "landed_at": "2026-12-14T18:39:55.330Z",
+      "heading": "The Landing",
+      "occupancy": 90.1141,
+      "exposure": 11.0266,
+      "vacant_units": 26.0,
+      "new_prospects": 152.0,
+      "first_tours_booked": 68.0,
+      "first_tours_attended": 49.0,
+      "applications_completed": 19.0,
+      "leases_signed": 10.0
     }
   ]
 }

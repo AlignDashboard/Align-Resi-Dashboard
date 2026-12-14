@@ -400,7 +400,7 @@
   }
  },
  "meta": {
-  "generated_at": "2026-12-14T02:23:41.548788+00:00",
+  "generated_at": "2026-12-14T18:47:54.997862+00:00",
   "note": "The chain from a report in Google Drive to a card on the dashboard. The Drive side is derived from config/report_map.json, so a newly registered folder appears here by itself; the downstream edges are declared in scripts/build_lineage.py and checked against index.html and data.html on every run. Arrival times and as-of dates are read from what the pipeline actually wrote, not asserted.",
   "counts": {
    "live": 14,
@@ -616,10 +616,10 @@
     {
      "property": "the-landing",
      "file": "data/the-landing/expense_ratio.json, data/the-landing/monthly_pl.json, data/the-landing/expense_buckets.json, data/the-landing/monthly_revenue.json",
-     "as_of": "Oct 2026",
-     "source_file": "2026-11-09 12_Month_Statement_p0005611_Accrual.xlsx",
-     "landed_at": "2026-11-09T19:11:25.170Z",
-     "detail": "3 statement period(s) accumulated"
+     "as_of": "Nov 2026",
+     "source_file": "2026-12-14 12_Month_Statement_p0005611_Accrual.xlsx",
+     "landed_at": "2026-12-14T18:42:41.438Z",
+     "detail": "4 statement period(s) accumulated"
     }
    ],
    "status": "live"
@@ -812,10 +812,10 @@
    "evidence": [
     {
      "property": "Landing",
-     "file": "2026-12-07 rs_rp_DelinquencySummaryReport - The Landing.xlsx",
+     "file": "2026-12-14 rs_rp_DelinquencySummaryReport - The Landing.xlsx",
      "as_of": null,
-     "source_file": "2026-12-07 rs_rp_DelinquencySummaryReport - The Landing.xlsx",
-     "landed_at": "2026-12-07T19:28:33.504Z",
+     "source_file": "2026-12-14 rs_rp_DelinquencySummaryReport - The Landing.xlsx",
+     "landed_at": "2026-12-14T18:29:01.438Z",
      "detail": "1 KPI cell(s): Split Between 30/60/90"
     },
     {
@@ -836,10 +836,10 @@
     },
     {
      "property": "Chorus",
-     "file": "2026-12-08 rs_rp_DelinquencySummaryReport - Chorus (4).xlsx",
+     "file": "2026-12-14 rs_rp_DelinquencySummaryReport - Chorus.xlsx",
      "as_of": null,
-     "source_file": "2026-12-08 rs_rp_DelinquencySummaryReport - Chorus (4).xlsx",
-     "landed_at": "2026-12-08T18:28:43.996Z",
+     "source_file": "2026-12-14 rs_rp_DelinquencySummaryReport - Chorus.xlsx",
+     "landed_at": "2026-12-14T17:28:44.584Z",
      "detail": "1 KPI cell(s): Split Between 30/60/90"
     },
     {
@@ -904,10 +904,10 @@
    "evidence": [
     {
      "property": "Landing",
-     "file": "2026-12-07 rs_rp_DelinquencySummaryReport - The Landing.xlsx",
+     "file": "2026-12-14 rs_rp_DelinquencySummaryReport - The Landing.xlsx",
      "as_of": null,
-     "source_file": "2026-12-07 rs_rp_DelinquencySummaryReport - The Landing.xlsx",
-     "landed_at": "2026-12-07T19:28:33.504Z",
+     "source_file": "2026-12-14 rs_rp_DelinquencySummaryReport - The Landing.xlsx",
+     "landed_at": "2026-12-14T18:29:01.438Z",
      "detail": "1 KPI cell(s): Split Between 30/60/90"
     },
     {
@@ -928,10 +928,10 @@
     },
     {
      "property": "Chorus",
-     "file": "2026-12-08 rs_rp_DelinquencySummaryReport - Chorus (4).xlsx",
+     "file": "2026-12-14 rs_rp_DelinquencySummaryReport - Chorus.xlsx",
      "as_of": null,
-     "source_file": "2026-12-08 rs_rp_DelinquencySummaryReport - Chorus (4).xlsx",
-     "landed_at": "2026-12-08T18:28:43.996Z",
+     "source_file": "2026-12-14 rs_rp_DelinquencySummaryReport - Chorus.xlsx",
+     "landed_at": "2026-12-14T17:28:44.584Z",
      "detail": "1 KPI cell(s): Split Between 30/60/90"
     },
     {
@@ -1071,65 +1071,65 @@
     {
      "property": "335-third-street",
      "file": "data/335-third-street/building_metrics.json",
-     "as_of": "2026-12-07",
-     "source_file": "metrics-building-2026-12-07.csv",
-     "landed_at": "2026-12-07T18:22:46.293Z",
-     "detail": "11 export(s) kept, 2026-08-19 to 2026-12-07"
+     "as_of": "2026-12-14",
+     "source_file": "metrics-building-2026-12-14.csv",
+     "landed_at": "2026-12-14T18:39:55.330Z",
+     "detail": "12 export(s) kept, 2026-08-19 to 2026-12-14"
     },
     {
      "property": "chorus",
      "file": "data/chorus/building_metrics.json",
-     "as_of": "2026-12-07",
-     "source_file": "metrics-building-2026-12-07.csv",
-     "landed_at": "2026-12-07T18:22:46.293Z",
-     "detail": "11 export(s) kept, 2026-08-19 to 2026-12-07"
+     "as_of": "2026-12-14",
+     "source_file": "metrics-building-2026-12-14.csv",
+     "landed_at": "2026-12-14T18:39:55.330Z",
+     "detail": "12 export(s) kept, 2026-08-19 to 2026-12-14"
     },
     {
      "property": "madelon",
      "file": "data/madelon/building_metrics.json",
-     "as_of": "2026-12-07",
-     "source_file": "metrics-building-2026-12-07.csv",
-     "landed_at": "2026-12-07T18:22:46.293Z",
-     "detail": "11 export(s) kept, 2026-08-19 to 2026-12-07"
+     "as_of": "2026-12-14",
+     "source_file": "metrics-building-2026-12-14.csv",
+     "landed_at": "2026-12-14T18:39:55.330Z",
+     "detail": "12 export(s) kept, 2026-08-19 to 2026-12-14"
     },
     {
      "property": "the-landing",
      "file": "data/the-landing/building_metrics.json",
-     "as_of": "2026-12-07",
-     "source_file": "metrics-building-2026-12-07.csv",
-     "landed_at": "2026-12-07T18:22:46.293Z",
-     "detail": "11 export(s) kept, 2026-08-19 to 2026-12-07"
+     "as_of": "2026-12-14",
+     "source_file": "metrics-building-2026-12-14.csv",
+     "landed_at": "2026-12-14T18:39:55.330Z",
+     "detail": "12 export(s) kept, 2026-08-19 to 2026-12-14"
     },
     {
      "property": "Landing",
-     "file": "EliseAI building metrics export (metrics-building-2026-12-07.csv)",
-     "as_of": "2026-12-07",
-     "source_file": "EliseAI building metrics export (metrics-building-2026-12-07.csv)",
-     "landed_at": "2026-12-07T18:22:46.293Z",
+     "file": "EliseAI building metrics export (metrics-building-2026-12-14.csv)",
+     "as_of": "2026-12-14",
+     "source_file": "EliseAI building metrics export (metrics-building-2026-12-14.csv)",
+     "landed_at": "2026-12-14T18:39:55.330Z",
      "detail": "6 KPI cell(s): # of Renewals, % Increase, AI Containment Rate, Avg First Response Time, Leased %, Total Delinquency"
     },
     {
      "property": "335 Third",
-     "file": "EliseAI building metrics export (metrics-building-2026-12-07.csv)",
-     "as_of": "2026-12-07",
-     "source_file": "EliseAI building metrics export (metrics-building-2026-12-07.csv)",
-     "landed_at": "2026-12-07T18:22:46.293Z",
+     "file": "EliseAI building metrics export (metrics-building-2026-12-14.csv)",
+     "as_of": "2026-12-14",
+     "source_file": "EliseAI building metrics export (metrics-building-2026-12-14.csv)",
+     "landed_at": "2026-12-14T18:39:55.330Z",
      "detail": "4 KPI cell(s): AI Containment Rate, Avg First Response Time, Leased %, Total Delinquency"
     },
     {
      "property": "Chorus",
-     "file": "EliseAI building metrics export (metrics-building-2026-12-07.csv)",
-     "as_of": "2026-12-07",
-     "source_file": "EliseAI building metrics export (metrics-building-2026-12-07.csv)",
-     "landed_at": "2026-12-07T18:22:46.293Z",
+     "file": "EliseAI building metrics export (metrics-building-2026-12-14.csv)",
+     "as_of": "2026-12-14",
+     "source_file": "EliseAI building metrics export (metrics-building-2026-12-14.csv)",
+     "landed_at": "2026-12-14T18:39:55.330Z",
      "detail": "7 KPI cell(s): # of Renewals, % Increase, AI Containment Rate, Avg First Response Time, Leased %, Total Delinquency, Trade-out %"
     },
     {
      "property": "Madelon",
-     "file": "EliseAI building metrics export (metrics-building-2026-12-07.csv)",
-     "as_of": "2026-12-07",
-     "source_file": "EliseAI building metrics export (metrics-building-2026-12-07.csv)",
-     "landed_at": "2026-12-07T18:22:46.293Z",
+     "file": "EliseAI building metrics export (metrics-building-2026-12-14.csv)",
+     "as_of": "2026-12-14",
+     "source_file": "EliseAI building metrics export (metrics-building-2026-12-14.csv)",
+     "landed_at": "2026-12-14T18:39:55.330Z",
      "detail": "7 KPI cell(s): # of Renewals, % Increase, AI Containment Rate, Avg First Response Time, Leased %, Total Delinquency, Trade-out %"
     }
    ],
@@ -1338,16 +1338,16 @@
      "property": "chorus",
      "file": "data/chorus/renewal_tracker.json",
      "as_of": "2027-03",
-     "source_file": "2026-12-08 Chorus 2026 Renewal Tracker (12).xlsx",
-     "landed_at": "2026-12-08T18:28:37.157Z",
+     "source_file": "2026-12-14 Chorus 2026 Renewal Tracker.xlsx",
+     "landed_at": "2026-12-14T17:28:42.274Z",
      "detail": null
     },
     {
      "property": "the-landing",
      "file": "data/the-landing/renewal_tracker.json",
-     "as_of": "2027-02",
-     "source_file": "2026-12-07 Landing 2025 Renewal Tracker - Full.xlsx",
-     "landed_at": "2026-12-07T19:28:45.863Z",
+     "as_of": "2027-03",
+     "source_file": "2026-12-14 Landing 2025 Renewal Tracker - Full.xlsx",
+     "landed_at": "2026-12-14T18:29:06.392Z",
      "detail": null
     }
    ],
@@ -2470,9 +2470,9 @@
     {
      "property": "all",
      "file": "docs/rental_tracker.enc.json",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "source_file": "Rental Rate Tracker, github.com/dbalduc/rental-rates (index.html)",
-     "landed_at": "2026-12-13T05:53:45Z",
+     "landed_at": "2026-12-14T05:31:10Z",
      "detail": "226 leases, 299 renewals and 96 weekly rows across 5 buildings, encrypted"
     }
    ],
@@ -2523,7 +2523,7 @@
      "file": "docs/metrics.json",
      "as_of": null,
      "source_file": null,
-     "landed_at": "2026-12-14T02:23:40.974921+00:00",
+     "landed_at": "2026-12-14T18:47:54.273968+00:00",
      "detail": "carried through the last pipeline run untouched"
     }
    ],

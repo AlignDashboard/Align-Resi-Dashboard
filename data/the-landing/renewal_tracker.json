@@ -1,10 +1,10 @@
 {
   "report_type": "renewal_tracker",
   "property": "The Landing",
-  "as_of": "2027-02",
+  "as_of": "2027-03",
   "covers": {
     "from": "2024-01",
-    "to": "2027-02"
+    "to": "2027-03"
   },
   "months": [
     {
@@ -780,6 +780,24 @@
       "unresolved": 0,
       "sheet": "February 2027",
       "header_row": 9
+    },
+    {
+      "month": "2027-03",
+      "rows": 21,
+      "mean_increase": 0.319203,
+      "leases": 21,
+      "current_rent": 100602.0,
+      "offered_rent": 132088.0,
+      "wtd_increase": 0.312976,
+      "statuses": {
+        "Waiting For Response": 21
+      },
+      "offer_basis": [
+        "offered_rent (a rate)"
+      ],
+      "unresolved": 0,
+      "sheet": "March 2027",
+      "header_row": 9
     }
   ],
   "mtm": {
@@ -1303,13 +1321,13 @@
     "2025-04 appears on two sheets ('April 2025 - Pending Approval' with 24 offers and 'April 2025' with 25); the fuller one is used",
     "2025-07 appears on two sheets ('July 2025 (2)' with 21 offers and 'July 2025' with 21); the fuller one is used"
   ],
-  "source_file": "2026-12-07 Landing 2025 Renewal Tracker - Full.xlsx",
-  "landed_at": "2026-12-07T19:28:45.863Z",
+  "source_file": "2026-12-14 Landing 2025 Renewal Tracker - Full.xlsx",
+  "landed_at": "2026-12-14T18:29:06.392Z",
   "checks": [
     {
       "check": "month sheets read",
       "ok": true,
-      "note": "38 month sheet(s) read, 0 not read"
+      "note": "39 month sheet(s) read, 0 not read"
     },
     {
       "check": "MTM roster read",
