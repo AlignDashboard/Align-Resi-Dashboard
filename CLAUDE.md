@@ -527,27 +527,38 @@ every card above, unchanged; `Google reviews` swaps the grid for an executive
 summary of The Landing's Google Maps reviews: four tiles, the latest update in
 words, what changed since the last copy, a bottom line with what is going well and where to improve, what
 reviewers raise, tone and owner replies by period, problems and highlights with
-what reviewers say, three further notes, and every review in a collapsed table.
+what reviewers say, further notes, and every review in a collapsed table.
 
 **There is no feed behind it**, and that is the first thing to know:
 
 - Google answers the pipeline's network, and a headless browser in a cloud
   session, with its "unusual traffic" page. The reviews arrive as the Google
-  Maps list **copied by hand** (newest first) and pasted into a session; the
-  2026-09-30 copy took a network-policy change just to reach Google, and the
-  scrape still hit the CAPTCHA.
+  Maps list **copied by hand** and pasted into a session; the 2026-09-30 copy
+  took a network-policy change just to reach Google, and the scrape still hit
+  the CAPTCHA. The first two copies were sorted newest first; the 2026-12-14
+  one was sorted **by relevance**, which reached back to 2019 and left out every
+  star rating with no text. The page lists rows newest first by `months_ago`
+  whatever order the copy was in, and the build sorts them so.
 - **The copy carries no star ratings.** Google draws them as an icon and copied
   text leaves it out, so tone (Positive / Mixed / Negative / Unclear / No text)
   is read from each review's visible text, and the pane says so above its first
   card. No rating is published. Stars need the Business Profile (Takeout or its
   API) or a console snippet run in the reader's own browser on the Maps page.
 - **Dates are relative.** "3 months ago" is `months_ago: 3`, so a month is
-  approximate, and "a year ago" covers 12 to 23 months: the older group is
-  "12+ months ago" and the copy may stop before its oldest review.
-- 29 of the 57 reviews in the 2026-10-19 copy were cut at Google's "More" link
+  approximate; "a year ago" covers 12 to 23 months and "2 years ago" 24 to 35.
+  A copy reaching past two years gets a fourth period, **`2+ years ago`**
+  (`early`), and the older group becomes `12–23 months ago` — **the year
+  before**, which is what the last 12 months are then compared with, rather than
+  seven years that mostly predate the current management (late November 2024,
+  per the owner's replies to 11, 49 and 52). Without one it stays `12+ months
+  ago`. `rvCompute` reads which from the periods, so the previous copy, counted
+  by the same function, keeps its three.
+- 61 of the 97 reviews in the 2026-12-14 copy were cut at Google's "More" link
   and are coded from what was visible. Where an owner's reply names what the
   hidden text raised, the theme is taken from the reply and the row's note says
-  so (6 and 14 on 2026-10-19; 49 since the first copy).
+  so (6 and 14 on 2026-10-19; 49 since the first copy; 59 and ten older reviews
+  on 2026-12-14). Two reviews this copy cut off (3, 12) the last one showed in
+  full: they keep the fuller excerpt, and the note says so.
 
 `scripts/build_reviews_json.py` holds the coding, one row per review: tone, the
 themes it raises, the owner's reply (`Yes`, `No`, or `Before edit` when the
@@ -555,10 +566,14 @@ reply predates the reviewer's latest edit and so answers an older version),
 whether the reviewer has moved out, whether the review is about touring,
 applying or moving in, staff praised by name, and a shortened verbatim excerpt.
 It writes `docs/reviews.json`; never edit the JSON. The script asserts the
-tallies made by hand for the current copy (on 2026-10-19: 57 reviews, 36 in the
-last 12 months, the per-theme counts, negatives and replies per window, and what
-changed since the last copy), so a slipped row cannot change the view
-unnoticed. Change those numbers deliberately, with the rows.
+tallies made by hand for the current copy (on 2026-12-14: 109 reviews, 34 in
+the last 12 months, 26 in the year before and 49 from 2+ years ago, the
+per-theme counts, negatives and replies per window, and what changed since the
+last copy), so a slipped row cannot change the view unnoticed. Change those
+numbers deliberately, with the rows. Before running it, check the rows against
+the paste mechanically as well: the 2026-12-14 refresh counted every relative
+date and every owner reply in the paste, bucket by bucket, against the coded
+rows, and scanned the JSON for every reviewer's name.
 
 **Every figure on the pane is computed from the rows in the page**, each
 bottom-line sentence and its lead included: "Reviews have turned more
@@ -573,27 +588,43 @@ date, the rows are recoded against the paste — Google's relative dates age, an
 edit re-dates a review, replies appear — and each run stores its copy as coded
 in `data/the-landing/reviews/<copied>.json`. The run compares itself with the
 newest copy stored before it and publishes the review numbers that moved as
-`changes` (new, edited, gone, newly answered, recoded, now past 12 months,
-carried) and the earlier copy's rows as `previous`. The pane's **What Changed**
+`changes` (new, first seen, edited, gone, newly answered, recoded, now past 12
+months, now past two years, carried) and the earlier copy's rows as
+`previous`. The pane's **What Changed**
 card, under the tiles, sets the four tile figures then and now above that list,
 each copy counted by the same `rvCompute`/`rvFour` over its own rows and
 periods, so a "then" figure is the one the page showed then. Every Review shades
 the rows new or edited since and names each change under the row's number.
-Four things it depends on:
+Five things it depends on:
 
 - **A review keeps its number.** A new review takes the next number and one
   Google no longer lists leaves its number unused, so "review 26" in a finding
   means the same review after every refresh; the build refuses a new review on
   an existing or retired number. Numbering by position would have renumbered
   every citation on the first refresh, when five reviews arrived at the top.
+  New numbers are given newest first: 59–62 on 2026-12-14, then 63–110.
+- **New and first seen are told apart by age.** A review the last copy did not
+  have is `new` only if it is young enough to have been posted since — its
+  `months_ago` no more than the months between the copies. An older one is
+  `first_seen`: a review the last copy did not reach. The 2026-12-14 copy had
+  four of the first and 48 of the second, posted 2 to 7 years ago; calling those
+  new would have read seven years of reviews as two months' news. Every Review
+  tags them `First seen` and does not shade them.
 - **Edited is read off the date.** Aging only adds months, so a review whose
   `months_ago` went down has been edited since — Google dates a review by its
   latest edit. 22 was rewritten from praise into a complaint that way, and
   still carries the owner's reply to the praise.
-- **A copy can stop early.** The 2026-10-19 paste ends before the sixteen
-  oldest reviews, 38–53. They are listed in `CARRIED`, kept exactly as coded in
-  the copy they were last seen in (the build asserts it), and the source line
-  and the card both say so.
+- **A copy can leave reviews out.** The 2026-10-19 paste ended before the
+  sixteen oldest reviews, 38–53; the 2026-12-14 paste, sorted by relevance,
+  holds none of the star ratings left without text and lacks 14, 29 and 38.
+  Each is listed in `CARRIED`, which the build asserts names only reviews the
+  last copy had and this one does not, and is **taken from the stored copy
+  rather than retyped**, every coded field as it was, with its age moved on to
+  the new copy's date. `seen_months_ago` keeps the age Google showed when it
+  was last seen and `carried_from` the date, so a review carried twice is aged
+  from the copy that saw it, not twice. The source line, the Latest Update
+  card, What Changed and Every Review each say so, grouped by the copy each
+  came from (`rvCarried`).
 - **The reply sentence reads against the last copy.** Its lead was written when
   no recent review had a reply: "stopped" at nil, otherwise "fallen off" below
   the oldest period's rate. On 2026-10-19 the owner had answered 20 earlier
@@ -604,15 +635,20 @@ Four things it depends on:
   there on the last copy (22 of 28), so a rate restored by one catch-up batch
   does not read as a habit. The most-raised problems sentence likewise names
   any problem tied with the third, rather than whichever the sort left in
-  front.
+  front. **The tone lead reads against the last copy too** (2026-12-14): where
+  the last six months moved ten points or more since it, the lead says so
+  first, and adds when they still sit on the other side of the year before.
+  On 2026-12-14 that is 44% negative against 61% on Oct 19 and 35% the year
+  before — "less negative than on Oct 19, but still more negative than the
+  year before", where a lead reading one comparison would have said only half.
 
 **The Latest Update card sits above What Changed and says it in words**
 (2026-10-19, by request: "a new card summarizing the updates and changes"):
 *What the new copy shows* — each point a typed lead and finding that cite review
 numbers, with a figure the page counts against the earlier copy in front
-(`metric`: `new`, `replies_added`, `tone` or `theme:<code>`, read by
-`rvMetric`) — and *What changed on this page*, typed notes plus a computed line
-for the carried reviews. It is `update` in `reviews.json`, written for **one
+(`metric`: `new`, `first_seen`, `replies_added`, `tone` or `theme:<code>`,
+read by `rvMetric`) — and *What changed on this page*, typed notes plus a
+computed line for the carried reviews. It is `update` in `reviews.json`, written for **one
 copy**: the build refuses an `UPDATE` whose `copied` is not `COPIED`, and the
 page hides the card unless the two dates match, so a refresh has to rewrite the
 notes rather than carry last time's news forward. The pane's typed dates follow
@@ -626,7 +662,7 @@ Scan the page for duplicate `id=` values after adding a card.
 the computed summary, *What we're doing well* and *Where we need to improve*,
 each point a finding that cites review numbers and a `Next:` step. They are
 `assessment` in `reviews.json`, and each names the theme whose count the page
-prints in front of it ("8 of 36 reviews this year"), or `metric: "replies"` for
+prints in front of it ("9 of 34 reviews this year"), or `metric: "replies"` for
 the owner's reply rate, so a recount moves those figures without touching the
 prose. On 2026-10-19 the replies point moved to *What we're doing well*, since
 the owner had caught up, and deposits took the lead of the improvements after
@@ -675,15 +711,22 @@ Four things about how the pane is built:
   labels choose their ink by contrast, so the grey takes dark ink on dark and
   white on light. Below 520px of chart width the axis labels wrap to two lines;
   Chart.js clips them at the canvas edge otherwise ("partments & building").
+  The tone chart is 70px plus 40 a period, set on its wrapper before the chart
+  sizes itself, so a fourth period keeps the height three bars always had; the
+  numeric headers of its table and of the theme table wrap, which is what lets
+  five columns fit at 390px.
 
 It has no lineage entry, so its cards carry no `Data ↗` link and `reviews.json`
 is neither on the data page nor in What Feeds This Tab; the pane's own Every
 Review card is the table behind it.
 
 Verified in the browser through the gate at 1440, 1100 (light) and 390px: every
-tab opens with no page errors and no sideways scroll, all seven sections draw,
+tab opens with no page errors and no sideways scroll, every section draws,
 both charts settle on their own scales, the deep link switches the pane, and
-switching back restores the operations cards. **Judge the charts once they
+switching back restores the operations cards. Rechecked on 2026-12-14 with four
+periods: no section falls back to `— not available`, the figures the page prints
+match a recount from the JSON, and 4 rows shade, 48 carry `First seen` and 12
+the carried note. **Judge the charts once they
 settle**: Playwright's full-page capture resizes the viewport and catches
 Chart.js mid-animation, which reads as bars a quarter of their length.
 

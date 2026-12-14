@@ -1,0 +1,1960 @@
+{
+ "_comment": "The 2026-12-14 copy as coded then: the other half of the next copy's diff. Written by scripts/build_reviews_json.py; never edit by hand.",
+ "copied": "2026-12-14",
+ "periods": [
+  {
+   "key": "early",
+   "label": "2+ years ago",
+   "min": 24,
+   "max": null
+  },
+  {
+   "key": "old",
+   "label": "12–23 months ago",
+   "min": 12,
+   "max": 23
+  },
+  {
+   "key": "prior",
+   "label": "Jan–Jun 2026",
+   "min": 6,
+   "max": 11
+  },
+  {
+   "key": "recent",
+   "label": "Jul–Dec 2026",
+   "min": 0,
+   "max": 5
+  }
+ ],
+ "reviews": [
+  {
+   "n": 59,
+   "shown": "2 weeks ago",
+   "months_ago": 0,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Since the management change mid 2026, this property has felt very well taken care of. The team is kind and welcoming but also reinforces expectations of the lease agreement to ensure all residents have a great experience and enjoy the place…",
+   "note": "Current resident, staying another year according to the owner's reply, which also thanks it for noticing the maintenance, community upkeep, resident events and holiday decorations the copy cuts off, so the community theme is taken from it"
+  },
+  {
+   "n": 60,
+   "shown": "2 weeks ago",
+   "months_ago": 0,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H1",
+    "H3"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "The Landing has been an exceptional living experience. The responsive and approachable management, friendly staff, and well-maintained amenities make the building warm and inviting. We have loved living at the Landing and can’t recommend it enough.",
+   "note": "Current resident"
+  },
+  {
+   "n": 61,
+   "shown": "3 weeks ago",
+   "months_ago": 0,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Marissa",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Marissa came in on a Saturday to show us the property, and going that extra mile was very appreciated. She was attentive, engaged and articulate. Clearly The Landing has good management!",
+   "note": "Visitor on a tour. The owner's replies to 6 and 18 name Marissa as the property manager"
+  },
+  {
+   "n": 62,
+   "shown": "a month ago",
+   "months_ago": 1,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": "Edwin",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Nearly a year at The Landing- love it here and it keeps getting better. New leadership has changed the place, starting with communication: you know what’s going on, and when you reach out you get a real response. Huge shout-out to Edwin,…",
+   "note": "Current resident of nearly a year"
+  },
+  {
+   "n": 54,
+   "shown": "2 months ago",
+   "months_ago": 2,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "The Landing has made getting our security deposit back an absolute nightmare. We moved out in January 2026. It is October, and the nearly $6,000 refund they calculated is still unpaid, even though our lease says the refund was due within 21…",
+   "note": "Moved out in January 2026; the owner's reply says the account and the earlier refund checks are being reviewed"
+  },
+  {
+   "n": 55,
+   "shown": "2 months ago",
+   "months_ago": 2,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P4",
+    "P2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Literally never live here. To be more specific, they will steal your deposit and never give it back. Do not live at The Landing if you expect competent management or to get your…",
+   "note": "Same household as review 54, per the owner's replies, which mention refund checks that could not be deposited"
+  },
+  {
+   "n": 56,
+   "shown": "a week ago",
+   "months_ago": 2,
+   "edited": false,
+   "text": "none",
+   "tone": "No text",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [],
+   "owner_reply": "No",
+   "excerpt": null,
+   "note": "Star rating only",
+   "seen_months_ago": 0,
+   "carried_from": "2026-10-19"
+  },
+  {
+   "n": 57,
+   "shown": "2 months ago",
+   "months_ago": 2,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Lived there since 2020 and lived across 3 different units and really loved my time there. The property is beautiful and the building and units are very well maintained even after all these years. It's very dog friendly and the staff is very…",
+   "note": "Lived there from 2020, across three units; cut off as it turns to the staff"
+  },
+  {
+   "n": 22,
+   "shown": "Edited 2 months ago",
+   "months_ago": 2,
+   "edited": true,
+   "text": "cut off",
+   "tone": "Mixed",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": "Lina",
+   "themes": [
+    "P4",
+    "H1"
+   ],
+   "owner_reply": "Before edit",
+   "excerpt": "Updating my review: While Lina is an awesome member of the team. This place has gone through 3…",
+   "note": "Rewritten since Sep 30, when it praised the leasing team; cut off after “gone through 3”, coded as turnover. Its reply answers the earlier version, in the words of the reply to review 21"
+  },
+  {
+   "n": 58,
+   "shown": "2 months ago",
+   "months_ago": 2,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": null,
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Had a tour & was very impressed ! The community manager was super helpful. She was extremely knowledgable on the property and amenities. 10/10!",
+   "note": "Visitor on a tour"
+  },
+  {
+   "n": 11,
+   "shown": "Edited 2 months ago",
+   "months_ago": 2,
+   "edited": true,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P5"
+   ],
+   "owner_reply": "Before edit",
+   "excerpt": "Their alarms have been blasting all day. This is probably annoying 10,000 people in the area.",
+   "note": "Edited again since Sep 30. The owner's reply, from a year ago, says no lease record was found for the reviewer"
+  },
+  {
+   "n": 1,
+   "shown": "3 weeks ago",
+   "months_ago": 2,
+   "edited": false,
+   "text": "none",
+   "tone": "No text",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [],
+   "owner_reply": "Yes",
+   "excerpt": null,
+   "note": "Star rating only; the owner's reply thanks them for a 5-star review",
+   "seen_months_ago": 0,
+   "carried_from": "2026-10-19"
+  },
+  {
+   "n": 2,
+   "shown": "a month ago",
+   "months_ago": 3,
+   "edited": false,
+   "text": "none",
+   "tone": "No text",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [],
+   "owner_reply": "Yes",
+   "excerpt": null,
+   "note": "Star rating only; the owner's reply thanks them for a 4-star review",
+   "seen_months_ago": 1,
+   "carried_from": "2026-10-19"
+  },
+  {
+   "n": 3,
+   "shown": "3 months ago",
+   "months_ago": 3,
+   "edited": false,
+   "text": "full",
+   "tone": "Negative",
+   "former_resident": true,
+   "about_leasing": true,
+   "staff_praised": null,
+   "themes": [
+    "P1",
+    "P3",
+    "P4"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Greedy, incompetent, and condescending… when I was moving in I emailed, called, and had someone look for [the property manager] in her office but got no response… after leaving a negative review I get contacted by [the property manager] and not when I needed help",
+   "note": "Staff name replaced with role. This copy cuts it off at “More”; the excerpt is the full text the Oct 19 copy showed"
+  },
+  {
+   "n": 4,
+   "shown": "3 months ago",
+   "months_ago": 3,
+   "edited": false,
+   "text": "full",
+   "tone": "Negative",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "the new management is incompetent and greedy. The common areas aren't well kept, they got rid of the monthly social activities and charge random fees that aren't a part of the lease agreement until you confront them",
+   "note": null
+  },
+  {
+   "n": 5,
+   "shown": "a month ago",
+   "months_ago": 3,
+   "edited": false,
+   "text": "none",
+   "tone": "No text",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [],
+   "owner_reply": "Yes",
+   "excerpt": null,
+   "note": "Star rating only; the owner's reply thanks them for a 4-star review",
+   "seen_months_ago": 1,
+   "carried_from": "2026-10-19"
+  },
+  {
+   "n": 6,
+   "shown": "4 months ago",
+   "months_ago": 4,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Mixed",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P1",
+    "P5",
+    "H2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Quite a nice spot to live, I would rate higher but management has not responded to our 5 or so emails about lease renewal options / negotiation. It seems they respond to bad google reviews though!",
+   "note": "Current resident, since renewed. The owner's reply answers comments on the elevators, BBQ grills and common areas that the copy cuts off, so the building theme is taken from it"
+  },
+  {
+   "n": 7,
+   "shown": "2 months ago",
+   "months_ago": 4,
+   "edited": false,
+   "text": "none",
+   "tone": "No text",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [],
+   "owner_reply": "Yes",
+   "excerpt": null,
+   "note": "Star rating only; the owner's reply apologizes",
+   "seen_months_ago": 2,
+   "carried_from": "2026-10-19"
+  },
+  {
+   "n": 8,
+   "shown": "4 months ago",
+   "months_ago": 4,
+   "edited": false,
+   "text": "full",
+   "tone": "Negative",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P4"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "[staff member] is so rude and stingy",
+   "note": "Staff name replaced with role; unit number removed"
+  },
+  {
+   "n": 9,
+   "shown": "4 months ago",
+   "months_ago": 4,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H3"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "theres a conference room by the gym. took all my meetings here",
+   "note": null
+  },
+  {
+   "n": 10,
+   "shown": "4 months ago",
+   "months_ago": 4,
+   "edited": false,
+   "text": "full",
+   "tone": "Negative",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P3",
+    "P5"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Not worth it - super small gym and nothing worth the price",
+   "note": null
+  },
+  {
+   "n": 12,
+   "shown": "Edited 5 months ago",
+   "months_ago": 5,
+   "edited": true,
+   "text": "full",
+   "tone": "Negative",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P1",
+    "P3",
+    "P5",
+    "P6"
+   ],
+   "owner_reply": "Before edit",
+   "excerpt": "saw the life of it get drained away. They have a mail room that loses your mail, lockers for large packages that they charge you $ for… rent is absolute highway robbery (even for SF)… they haven't forwarded a single piece",
+   "note": "Owner's reply answers an earlier, positive version of the review. This copy cuts it off at “More”; the excerpt is the full text the Oct 19 copy showed"
+  },
+  {
+   "n": 13,
+   "shown": "5 months ago",
+   "months_ago": 5,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H2",
+    "H3"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Very good apartments and ammenities",
+   "note": null
+  },
+  {
+   "n": 14,
+   "shown": "4 months ago",
+   "months_ago": 6,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P1",
+    "P4"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "The new management SUCKS. Their website, email, and phone are run by AI. No one ever gets back to you. They're never in the office",
+   "note": "Moved out in May 2026. The owner's reply answers concerns about interactions with the team, so the staff theme is taken from it",
+   "seen_months_ago": 4,
+   "carried_from": "2026-10-19"
+  },
+  {
+   "n": 15,
+   "shown": "Edited 6 months ago",
+   "months_ago": 6,
+   "edited": true,
+   "text": "full",
+   "tone": "Negative",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P3",
+    "P4"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Rude, unprofessional, and only concerned with making money.",
+   "note": null
+  },
+  {
+   "n": 16,
+   "shown": "6 months ago",
+   "months_ago": 6,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Latiffia",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "The leasing manager was incredibly welcoming. I also got to meet Latiffia… she went above and beyond to help me and really made my day. Great team!",
+   "note": "Visitor on a tour"
+  },
+  {
+   "n": 17,
+   "shown": "7 months ago",
+   "months_ago": 7,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P1",
+    "P4",
+    "P2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "It's been 3 months since we've moved out and no sign of our deposit check. We have contacted building management repeatedly with zero response. Have never experienced unprofessionalism to this degree",
+   "note": null
+  },
+  {
+   "n": 18,
+   "shown": "9 months ago",
+   "months_ago": 9,
+   "edited": false,
+   "text": "full",
+   "tone": "Negative",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P1",
+    "P3"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "doesn't reply to emails. extremely poor customer service, especially when you consider rental for a 2 bedroom apartment is 6.5K per month.",
+   "note": null
+  },
+  {
+   "n": 19,
+   "shown": "9 months ago",
+   "months_ago": 9,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Lina",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Amazing time at The Landing, Lina in particular was incredibly helpful throughout the entire process.",
+   "note": null
+  },
+  {
+   "n": 20,
+   "shown": "9 months ago",
+   "months_ago": 9,
+   "edited": false,
+   "text": "full",
+   "tone": "Mixed",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P4",
+    "P2",
+    "H2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "The building is nice overall but management was not good - rude and disorganized… Move out process was also very difficult.",
+   "note": null
+  },
+  {
+   "n": 21,
+   "shown": "9 months ago",
+   "months_ago": 9,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": "Lina",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "thank the resident service department for helping me locate a missing package… Thank you, Lina for your support.",
+   "note": null
+  },
+  {
+   "n": 24,
+   "shown": "Edited 10 months ago",
+   "months_ago": 10,
+   "edited": true,
+   "text": "cut off",
+   "tone": "Mixed",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P4",
+    "P5"
+   ],
+   "owner_reply": "Before edit",
+   "excerpt": "I truly believe it is the way property was built, there are only so many things a management company can do. The turnover of staff…",
+   "note": "Owner's reply is three years old"
+  },
+  {
+   "n": 25,
+   "shown": "11 months ago",
+   "months_ago": 11,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Mixed",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P5",
+    "P2",
+    "H2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Lived here for 3 years. Nice residence, pretty new building with nice appliances and finishes. The gym is on the smaller side and gets busy during peak hours",
+   "note": "The owner's reply answers notes on inspection scheduling and deposit accounting that the copy cuts off, and offers to review the final billing, so the deposit theme is taken from it"
+  },
+  {
+   "n": 26,
+   "shown": "11 months ago",
+   "months_ago": 11,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P1",
+    "P3",
+    "P2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "this building has extremely illegal, shady, predatory, and heartbreaking practices. That's what they spend all their time on instead of responding to residents' needs. They are extremely greedy.",
+   "note": "The owner's reply ties it to a lease buy-out clause and reopens the deposit accounting, so the deposit theme is taken from it"
+  },
+  {
+   "n": 27,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Lina",
+   "themes": [
+    "H1",
+    "H2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Beautiful light filled apartment with East Bay views. Lovely modern finishes. Loved the comprehensive tour—Lena was courteous and friendly",
+   "note": "Written 'Lena'; the owner's reply calls her Lina"
+  },
+  {
+   "n": 28,
+   "shown": "Edited a year ago",
+   "months_ago": 12,
+   "edited": true,
+   "text": "cut off",
+   "tone": "Unclear",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [],
+   "owner_reply": "No",
+   "excerpt": "Writing a new review. I was a resident this last year (06/24-06/25). There was a change in management halfway through the year.",
+   "note": "Cut off before giving a view"
+  },
+  {
+   "n": 30,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": null,
+   "themes": [
+    "P1",
+    "P2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "they require a $1000 security deposit for the application… after I cancelled the application, their return policy…",
+   "note": "Applicant; refund of an application deposit. The owner's reply says the team is not always at its desks and that the two spoke by phone in the end, so the response theme is taken from it"
+  },
+  {
+   "n": 31,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P1",
+    "P4",
+    "P2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "I moved out in May 2025 and didn't receive any portion of my security deposit until this October, only after months of fighting this and being ignored. Management was shady, unresponsive, and unprofessional",
+   "note": null
+  },
+  {
+   "n": 32,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Lina",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "No",
+   "excerpt": "I am not a resident, and I've so far only had a chance to interact with the leasing agent Lina… Lina is super kind, caring, and diligent.",
+   "note": "Not a resident"
+  },
+  {
+   "n": 33,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "full",
+   "tone": "Negative",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P2"
+   ],
+   "owner_reply": "No",
+   "excerpt": "They don't return your security deposit and charge hefty cleaning fees and repainting fees even when you have hired a professional cleaner before leaving and never touched the walls",
+   "note": null
+  },
+  {
+   "n": 34,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Mixed",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P3",
+    "H1",
+    "H2"
+   ],
+   "owner_reply": "No",
+   "excerpt": "Apartments are fairly nice and maintenance staff is responsive… priced and marketed like a luxury apartment community and that's definitely not the experience.",
+   "note": null
+  },
+  {
+   "n": 35,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Unclear",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [],
+   "owner_reply": "No",
+   "excerpt": "Typical SF apartment rental experience. Positives:…",
+   "note": "Cut off before giving a view"
+  },
+  {
+   "n": 36,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P4"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "I don't even live in the building and I go to the coffee called Progeny… The way she approached us…",
+   "note": "Café visitor, not a resident"
+  },
+  {
+   "n": 39,
+   "shown": "Edited a year ago",
+   "months_ago": 12,
+   "edited": true,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H1",
+    "H3"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "UPDATE - Ownership and tenant facing management has changed hands a few times since my review - updating comments to reflect current management. The current management at The Landing has taken the baton and run with the…",
+   "note": "The owner's reply thanks it for a shoutout to the team and the Progeny café, so the amenities theme is taken from it"
+  },
+  {
+   "n": 41,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": "Nicholas",
+   "themes": [
+    "H1",
+    "H3"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Nicholas and the team are doing an amazing job with livening up the community here at The Landing.",
+   "note": null
+  },
+  {
+   "n": 42,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": "Vince, John and Will",
+   "themes": [
+    "H1",
+    "H2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Very happy with my experience here. Easily the nicest apartment I've lived in. Top of the line appliances, 10+ ft ceilings, spectacular view.",
+   "note": "The owner's reply thanks it for shoutouts to the management, maintenance and front desk teams, naming Vince, John and Will, so the staff theme is taken from it"
+  },
+  {
+   "n": 43,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H2",
+    "H3"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Nice ambiance, close to dogpatch, clean.",
+   "note": null
+  },
+  {
+   "n": 45,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H1",
+    "H3"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "I moved in right as the management changed and have had an incredible experience with the new management. They are extremely helpful, someone is always here even on weekends",
+   "note": "The owner's reply thanks it for praise of the new coffee shop, the gym and the co-working space, so the amenities theme is taken from it"
+  },
+  {
+   "n": 46,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P1",
+    "P3",
+    "P2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "New management is not better than the old one. Poor communication during the management change. Move out experience is terrible… Wall paint charge is overpriced",
+   "note": "The owner's reply also answers a point on utility billing that the copy cuts off, so the fees theme is taken from it"
+  },
+  {
+   "n": 47,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Mixed",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P3",
+    "P5",
+    "H1",
+    "H2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Overall has been a nice experience. Major flaw is the utilities. Water/sewage/trash are prorated by floor, and we have been charged anywhere from $80-$175 for WATER ALONE on some months.",
+   "note": "The owner's reply thanks it for praising the team's kindness and the building's cleanliness and safety, and answers points on renters insurance charges and the espresso machine, so the staff, apartments and amenities themes are taken from it"
+  },
+  {
+   "n": 48,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Marissa",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Marissa was awesome!! She explained everything in the showing and process.",
+   "note": null
+  },
+  {
+   "n": 49,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Do yourself a favor and avoid this place at all costs! I had a terrible experience with this apartment complex. They didn't return my…",
+   "note": "Deposit theme and move-out taken from the owner's reply, which dates the move-out before the current management"
+  },
+  {
+   "n": 50,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P3",
+    "P5"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "It's stupidly overpriced and poorly designed. The building has like 0 signs… The game room is terrible for hosting",
+   "note": null
+  },
+  {
+   "n": 51,
+   "shown": "a year ago",
+   "months_ago": 12,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Mixed",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P3",
+    "P2",
+    "H3"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Great common area spaces and great for hosting. Gym is well equipped. Package service is great… Apartment itself was pretty average.",
+   "note": "The owner's reply answers points on utility costs and on move-in and move-out procedures that the copy cuts off, so the fees and move-out themes are taken from it"
+  },
+  {
+   "n": 29,
+   "shown": "11 months ago",
+   "months_ago": 13,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": "Parris",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "I worked with this property as a vendor, and my experience was exceptional. Parris was professional, engaged, and consistently reliable.",
+   "note": "Vendor, not a resident",
+   "seen_months_ago": 11,
+   "carried_from": "2026-10-19"
+  },
+  {
+   "n": 37,
+   "shown": "a year ago",
+   "months_ago": 14,
+   "edited": false,
+   "text": "none",
+   "tone": "No text",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [],
+   "owner_reply": "No",
+   "excerpt": null,
+   "note": "Star rating only",
+   "seen_months_ago": 12,
+   "carried_from": "2026-10-19"
+  },
+  {
+   "n": 38,
+   "shown": "a year ago",
+   "months_ago": 14,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Great Service",
+   "note": null,
+   "carried_from": "2026-09-30",
+   "seen_months_ago": 12
+  },
+  {
+   "n": 40,
+   "shown": "Edited a year ago",
+   "months_ago": 14,
+   "edited": true,
+   "text": "none",
+   "tone": "No text",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [],
+   "owner_reply": "Yes",
+   "excerpt": null,
+   "note": "Star rating only; the owner's reply thanks them for a 5-star review",
+   "carried_from": "2026-09-30",
+   "seen_months_ago": 12
+  },
+  {
+   "n": 44,
+   "shown": "a year ago",
+   "months_ago": 14,
+   "edited": false,
+   "text": "none",
+   "tone": "No text",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [],
+   "owner_reply": "Yes",
+   "excerpt": null,
+   "note": "Star rating only; the owner's reply apologizes",
+   "carried_from": "2026-09-30",
+   "seen_months_ago": 12
+  },
+  {
+   "n": 53,
+   "shown": "a year ago",
+   "months_ago": 14,
+   "edited": false,
+   "text": "none",
+   "tone": "No text",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [],
+   "owner_reply": "Yes",
+   "excerpt": null,
+   "note": "Star rating only; the owner's reply notes it had no text",
+   "carried_from": "2026-09-30",
+   "seen_months_ago": 12
+  },
+  {
+   "n": 52,
+   "shown": "Edited 2 years ago",
+   "months_ago": 24,
+   "edited": true,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P3",
+    "P4",
+    "P5",
+    "P2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Do not rent here. We moved in thinking it was going to be a great; fun amenities, nice people, friendly staff etc... It was the opposite.",
+   "note": "The owner's reply dates the concerns to the previous management and answers points on fees and on deposits and move-out, so those themes are taken from it"
+  },
+  {
+   "n": 63,
+   "shown": "2 years ago",
+   "months_ago": 24,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Tameka",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "No",
+   "excerpt": "I had the pleasure of working with Tameka today. I walked in without making an appointment and she kindly helped me with a self-guided tour, as she had to assist with the other appointment.",
+   "note": "Visitor on a tour"
+  },
+  {
+   "n": 64,
+   "shown": "2 years ago",
+   "months_ago": 24,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Tamika",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "No",
+   "excerpt": "I first looked at The Landing Apartments in October/November 23. On my initial meeting I was met by Tamika, who took the time to sit with me and ask what I was looking for in an apartment.",
+   "note": "Written “Tamika”"
+  },
+  {
+   "n": 65,
+   "shown": "2 years ago",
+   "months_ago": 24,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Daniel",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "No",
+   "excerpt": "Daniel was very helpful, knowledgeable, kind, and professional, showing us 3 units and answering all the questions we had. We've visited some 10 other apartments and he was by far the best leasing agent we interacted…",
+   "note": null
+  },
+  {
+   "n": 66,
+   "shown": "2 years ago",
+   "months_ago": 24,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P2"
+   ],
+   "owner_reply": "No",
+   "excerpt": "Please avoid the landing as much as possible. 1. I've never gotten my deposit back. 2. Inform them on the phone calls about my termination of the lease, and they…",
+   "note": null
+  },
+  {
+   "n": 67,
+   "shown": "2 years ago",
+   "months_ago": 24,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": null,
+   "themes": [
+    "P4"
+   ],
+   "owner_reply": "No",
+   "excerpt": "It is truly unbelievable how below any sort of quality standard this apartment is. From our move-in experience -- in which the company spent over a month unable to figure out a technical glitch in order to get the lease signed…",
+   "note": "Posted under the same name as review 55, from a different Google account, two years earlier"
+  },
+  {
+   "n": 68,
+   "shown": "2 years ago",
+   "months_ago": 24,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Daniel",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "No",
+   "excerpt": "I recently had the pleasure of working with Daniel from the leasing office while searching for my new apartment, and I must say, the experience was nothing short of exceptional.",
+   "note": null
+  },
+  {
+   "n": 69,
+   "shown": "2 years ago",
+   "months_ago": 24,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": "AJ",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "No",
+   "excerpt": "I've had the pleasure of spending a few months at The Landing, and I must commend the maintenance team. Since the new administration took over, the service has been top-notch. AJ and his team are always prompt and efficient…",
+   "note": null
+  },
+  {
+   "n": 70,
+   "shown": "Edited 2 years ago",
+   "months_ago": 24,
+   "edited": true,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": null,
+   "themes": [
+    "P1"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Impossible to get in contact with. I've been trying to contact (email, phone, text, airbnb, etc.) anyone at the building in regard to leasing a unit for the past week and a half and haven't received anything.",
+   "note": "Prospective resident"
+  },
+  {
+   "n": 71,
+   "shown": "2 years ago",
+   "months_ago": 24,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Tameka",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "No",
+   "excerpt": "I just put in an application after meeting with Tameka who showed me several available units and answered all my questions. I saw about a dozen nearby apartments, but meeting with Tameka really sealed the deal for me on The Landing…",
+   "note": "Applicant"
+  },
+  {
+   "n": 72,
+   "shown": "2 years ago",
+   "months_ago": 24,
+   "edited": false,
+   "text": "full",
+   "tone": "Negative",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P4",
+    "P5"
+   ],
+   "owner_reply": "No",
+   "excerpt": "If you want the smell of drugs and the sound of loud partying this is the place for you. Never had a good day here… maintenance is a creep who enters your apartment without permission.",
+   "note": null
+  },
+  {
+   "n": 73,
+   "shown": "Edited 2 years ago",
+   "months_ago": 24,
+   "edited": true,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": "William, Daniel and Bryan",
+   "themes": [
+    "H1",
+    "H2"
+   ],
+   "owner_reply": "No",
+   "excerpt": "Great place, nice team..Thank You William, Daniel, Bryan and rest of the House Keeping Team",
+   "note": null
+  },
+  {
+   "n": 74,
+   "shown": "3 years ago",
+   "months_ago": 36,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H2",
+    "H3"
+   ],
+   "owner_reply": "No",
+   "excerpt": "We love the neighborhood, a lot of cute coffee shops, restaurants and bars that are walking distance. The apartment itself is nice, we enjoy the newer appliances. In addition to the amenities there are several community events…",
+   "note": null
+  },
+  {
+   "n": 75,
+   "shown": "3 years ago",
+   "months_ago": 36,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H1",
+    "H2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "I lived at the Landing when I moved to SF. It made me feel very safe and comfortable. Lots of nearby places to eat, shop, and a great view to downtown. Most of the staff was amazing, and their ambassadors are there to help you.",
+   "note": null
+  },
+  {
+   "n": 76,
+   "shown": "3 years ago",
+   "months_ago": 36,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "William",
+   "themes": [
+    "H1",
+    "H3"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "I love this space and all the amazing staff! I met William at one of the events and he was so genuine and kind! I truly enjoyed the event and he later showed me all the fancy amenities and services the building offers.",
+   "note": "Shown round after a building event"
+  },
+  {
+   "n": 77,
+   "shown": "3 years ago",
+   "months_ago": 36,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Stephanie",
+   "themes": [
+    "H1",
+    "H3"
+   ],
+   "owner_reply": "No",
+   "excerpt": "Stephanie was professional and welcoming! The tour she took me on was informative and gave me a great idea of complex. The facilitates are clean and well maintained!… Based on the tour I received I would absolutely consider living here.",
+   "note": "Visitor on a tour"
+  },
+  {
+   "n": 78,
+   "shown": "3 years ago",
+   "months_ago": 36,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Mixed",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": "William",
+   "themes": [
+    "H1",
+    "H3"
+   ],
+   "owner_reply": "No",
+   "excerpt": "So, William at the front is fantastic. So are the building amenities! That's about where the fun ends.",
+   "note": "Cut off as it turns to what went wrong"
+  },
+  {
+   "n": 79,
+   "shown": "3 years ago",
+   "months_ago": 36,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Tameka",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "No doubt the only reason I signed with The Landing is because of Tameka. I only signed up for a tour out of curiosity, but she exemplified such a high quality level of service, professionalism, and personality…",
+   "note": null
+  },
+  {
+   "n": 80,
+   "shown": "3 years ago",
+   "months_ago": 36,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Tameka",
+   "themes": [
+    "H1",
+    "H3"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Tameka gave us a great tour of The Landing - the facilities really stood out and we loved the idea of the communal feel she told us about. In the end we decided that for our first year in San Francisco we wanted a different experience…",
+   "note": "Toured and chose somewhere else"
+  },
+  {
+   "n": 81,
+   "shown": "3 years ago",
+   "months_ago": 36,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Stephanie",
+   "themes": [
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "What a great tour!! Stephanie showed us all the possible floor plans that fit our needs and desires. Very pet friendly with great facilities and many amenities. Ideally located for Caltrain but still a quiet neighborhood.",
+   "note": "Visitor on a tour"
+  },
+  {
+   "n": 82,
+   "shown": "3 years ago",
+   "months_ago": 36,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Tameka",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "No",
+   "excerpt": "Although we didn't end up renting here. I would love to give a shoutout to Tameka. She showed us around the apartment, and her enthusiasm and friendliness made the whole tour feel like a breeze.",
+   "note": "Toured and chose somewhere else"
+  },
+  {
+   "n": 83,
+   "shown": "3 years ago",
+   "months_ago": 36,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H1",
+    "H2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "The two young ladies in the office are beyond helpful. They are super nice and always without hesitation ready to help out with any questions or concerns that I have… The landing is in an amazing growing neighborhood as well.",
+   "note": null
+  },
+  {
+   "n": 84,
+   "shown": "3 years ago",
+   "months_ago": 36,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": "William",
+   "themes": [
+    "H1",
+    "H2"
+   ],
+   "owner_reply": "No",
+   "excerpt": "I stayed at the short term rentals at the landing and absolutely recommend it! It's such a beautiful building in a really good neighbourhood close to transportation for commuters! Also, William at the front was so helpful throughout my stay…",
+   "note": "Short-term rental guest, not a resident"
+  },
+  {
+   "n": 85,
+   "shown": "3 years ago",
+   "months_ago": 36,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": null,
+   "themes": [
+    "P4"
+   ],
+   "owner_reply": "No",
+   "excerpt": "the worst property management ever… I went with my husband with high hopes to tour a unit only to find [the leasing agent] to be the rudest lady I’ve ever met ! She was very unprofessional…",
+   "note": "Staff name replaced with role; visitor on a tour"
+  },
+  {
+   "n": 86,
+   "shown": "3 years ago",
+   "months_ago": 36,
+   "edited": false,
+   "text": "full",
+   "tone": "Negative",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P3",
+    "P2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "The check they sent for returning my deposit was clawbacked and taken out from my checking account without notice. There were also several instances of mismanagement from their accounting team that charged me violation fees when there was no violation.",
+   "note": null
+  },
+  {
+   "n": 87,
+   "shown": "Edited 3 years ago",
+   "months_ago": 36,
+   "edited": true,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": "Erica Harris and William",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "Before edit",
+   "excerpt": "We have enjoyed living at The Landing for years. We especially like Erica Harris and William who always go the extra mile for residents. Thanks to your team!",
+   "note": null
+  },
+  {
+   "n": 88,
+   "shown": "3 years ago",
+   "months_ago": 36,
+   "edited": false,
+   "text": "full",
+   "tone": "Mixed",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P1",
+    "P3",
+    "H2"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "It's a nice place to live, but dealing with the billing procedures here is absolutely not worth it. Every single month brings new discrepancies and superfluous charges, with very poor support or help from anybody at The Landing.",
+   "note": null
+  },
+  {
+   "n": 89,
+   "shown": "3 years ago",
+   "months_ago": 36,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Tameka",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Tameka was an awesome agent - very friendly, competent, and thorough! Def ask for her",
+   "note": null
+  },
+  {
+   "n": 90,
+   "shown": "4 years ago",
+   "months_ago": 48,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H2",
+    "H3"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "I have loved my time at the landing. I’m unfortunately moving due to work but would stay another year if I could. The facilities are beautiful and I love the apt layouts. They utilize space very well to make them feel open.",
+   "note": "Moving out for work"
+  },
+  {
+   "n": 91,
+   "shown": "4 years ago",
+   "months_ago": 48,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P3"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "I have finally moved out from this place and I can not be happier. I would not recommend this place to my friends, family or anyone who wants a good and comfortable condo in an apartment complex. The Landing is presented as luxury…",
+   "note": null
+  },
+  {
+   "n": 92,
+   "shown": "4 years ago",
+   "months_ago": 48,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": null,
+   "themes": [
+    "P1"
+   ],
+   "owner_reply": "No",
+   "excerpt": "I can't understand how this can be so overrated. I spent 4 days trying to schedule a tour as every call goes directly to voicemail and they don't answer emails.",
+   "note": "Prospective resident"
+  },
+  {
+   "n": 93,
+   "shown": "4 years ago",
+   "months_ago": 48,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": null,
+   "themes": [],
+   "owner_reply": "No",
+   "excerpt": "So this was the strangest encounter for me regarding this apt. complex. I spoke to [a staff member] at the office, inquired about the apt I was looking for, she noted down my contact info and sent over all the details…",
+   "note": "Staff name replaced with role; cut off before it says what was strange"
+  },
+  {
+   "n": 94,
+   "shown": "4 years ago",
+   "months_ago": 48,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Stephanie",
+   "themes": [
+    "H1",
+    "H3"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Stephanie at The Landing was really helpful during the virtual tour I requested, and I had a great experience looking at the building amenities and several units.",
+   "note": "Virtual tour"
+  },
+  {
+   "n": 95,
+   "shown": "4 years ago",
+   "months_ago": 48,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "My maintenance request was handled very promptly and professionally, I came home to a thoughtful notecard detailing what had been done",
+   "note": null
+  },
+  {
+   "n": 96,
+   "shown": "4 years ago",
+   "months_ago": 48,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Erica",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "No",
+   "excerpt": "Erica was awesome! We really enjoyed our tour at the Landing.",
+   "note": "Visitor on a tour"
+  },
+  {
+   "n": 97,
+   "shown": "Edited 4 years ago",
+   "months_ago": 48,
+   "edited": true,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": null,
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "Yes",
+   "excerpt": "Fantastic, communication, w/ flexible open mindedness, I was kindly tolerated while bumbling through app.",
+   "note": null
+  },
+  {
+   "n": 98,
+   "shown": "5 years ago",
+   "months_ago": 60,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Mixed",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": "Ku, Kim and Marie",
+   "themes": [
+    "P1",
+    "P4",
+    "H1"
+   ],
+   "owner_reply": "No",
+   "excerpt": "Had a very unpleasant experience and moved out early. The day-to-day staff (Ku, Kim, Marie!) were AMAZING. The management office unfortunately was not. There was a change in attitude and responsiveness immediately after I signed the lease.",
+   "note": null
+  },
+  {
+   "n": 99,
+   "shown": "Edited 5 years ago",
+   "months_ago": 60,
+   "edited": true,
+   "text": "cut off",
+   "tone": "Mixed",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P2"
+   ],
+   "owner_reply": "No",
+   "excerpt": "Update 12/17/2020: After several weeks of negotiation and a postal fiasco with the check, I’ve received my full security deposit back. While I’m not happy with the process for getting this issue resolved…",
+   "note": null
+  },
+  {
+   "n": 100,
+   "shown": "5 years ago",
+   "months_ago": 60,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Negative",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": null,
+   "themes": [],
+   "owner_reply": "No",
+   "excerpt": "Having lived in \"luxury\" apartment buildings before, The Landing could do so much better! It started off great until our move-in date. We worked with [a leasing agent] to kick start everything…",
+   "note": "Staff name replaced with role; cut off before it says what went wrong at move-in"
+  },
+  {
+   "n": 101,
+   "shown": "Edited 5 years ago",
+   "months_ago": 60,
+   "edited": true,
+   "text": "cut off",
+   "tone": "Mixed",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P5"
+   ],
+   "owner_reply": "No",
+   "excerpt": "TLDR: I had some issues with noise/management earlier, but they’ve mostly been…",
+   "note": null
+  },
+  {
+   "n": 102,
+   "shown": "5 years ago",
+   "months_ago": 60,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [],
+   "owner_reply": "No",
+   "excerpt": "Landing is very helpful in arranging temporary housing for their clients and, as someone on the Apartment Community side of things, they are a pleasure to work with.",
+   "note": "Reads as being about Landing, the furnished-rental company, from someone at a partner apartment community, rather than about this building"
+  },
+  {
+   "n": 103,
+   "shown": "6 years ago",
+   "months_ago": 72,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": true,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "owner_reply": "No",
+   "excerpt": "I lived at The Landing for over a year and had an incredible experience. The location, building, roof, gym and amenities are all fantastic and very well kept. The property is excellently managed and the staff goes out of their way…",
+   "note": null
+  },
+  {
+   "n": 104,
+   "shown": "6 years ago",
+   "months_ago": 72,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Marie, Ane and Jen",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "No",
+   "excerpt": "The Landing has been a phenomenal place to live. What has highlighted the experience is the Resident Ambassador team of Marie, Ane and Jen. They make everyday happier & easier. Truly the easiest move-in of my life…",
+   "note": null
+  },
+  {
+   "n": 105,
+   "shown": "6 years ago",
+   "months_ago": 72,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Mixed",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P5",
+    "H3"
+   ],
+   "owner_reply": "No",
+   "excerpt": "Stayed here for a month via my employer relocation and overall wouldn’t recommend. The gym, game room and lobby are nice but the apartments are cheaply finished with exposed fire sprinkler piping in unit in particular being an eye sore.",
+   "note": "A month's stay on an employer relocation, not a lease"
+  },
+  {
+   "n": 106,
+   "shown": "6 years ago",
+   "months_ago": 72,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Mixed",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "P5",
+    "H1",
+    "H2"
+   ],
+   "owner_reply": "No",
+   "excerpt": "The Landing has a great building and the best staff onsite. Overall, its a good place to live - just choose your units wisely. Read noise and smell issues below. Avoid southside units facing Pennsylvania…",
+   "note": "Unit numbers removed"
+  },
+  {
+   "n": 107,
+   "shown": "7 years ago",
+   "months_ago": 84,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": null,
+   "themes": [
+    "H1",
+    "H2"
+   ],
+   "owner_reply": "No",
+   "excerpt": "I feel like I'm living in a 5 stars hotel. Everything works perfectly, the service is a 10. My husband and I moved to the building one week ago and everything has been so smooth.",
+   "note": null
+  },
+  {
+   "n": 108,
+   "shown": "7 years ago",
+   "months_ago": 84,
+   "edited": false,
+   "text": "cut off",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": true,
+   "staff_praised": "Martina",
+   "themes": [
+    "H1"
+   ],
+   "owner_reply": "No",
+   "excerpt": "My pup and I were probably within first 5 people to move here couple weeks ago… right from the get go we were met with such warmth from the mgmt team and [my pup]'s favorite -Martina-…",
+   "note": "The pet's name is left out"
+  },
+  {
+   "n": 109,
+   "shown": "7 years ago",
+   "months_ago": 84,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "owner_reply": "No",
+   "excerpt": "This building is amazing! The amenities are top of the line, the interiors are beautiful, and the staff is beyond accommodating. I love the neighborhood and cal train is 1 minute walk away.",
+   "note": null
+  },
+  {
+   "n": 110,
+   "shown": "7 years ago",
+   "months_ago": 84,
+   "edited": false,
+   "text": "full",
+   "tone": "Positive",
+   "former_resident": false,
+   "about_leasing": false,
+   "staff_praised": null,
+   "themes": [
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "owner_reply": "No",
+   "excerpt": "I just moved in here last week and I couldn't be more happy. The staff is phenomenal and are super helpful with anything that you need. Everything is brand new and the amenities are definitely great.",
+   "note": null
+  }
+ ]
+}
