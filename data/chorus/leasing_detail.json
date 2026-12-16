@@ -1148,6 +1148,176 @@
       "problems": [
         "the file disagrees with itself about which property it is: Information sheet says 'The Landing'. 'Chorus' is used, from the filename. The Information sheet is a template field and is not always updated"
       ]
+    },
+    {
+      "week_ending": "2026-12-20",
+      "source_file": "2026-12-15 12.14.2026- 12.20.2026- Chorus - Daily Report.xlsx",
+      "landed_at": "2026-12-16T04:28:30.859Z",
+      "totals": {
+        "leases": 8,
+        "lease_rent": 36981,
+        "prior_rent": 26102,
+        "tradeout_amount": 10879,
+        "tradeout_pct_mean": 0.0,
+        "sqft": 3120,
+        "concession": 0
+      },
+      "leases": [
+        {
+          "unit": "2606",
+          "unit_type": null,
+          "floor_plan": "cha1L",
+          "beds_baths": "1x1",
+          "sqft": 573,
+          "lease_rent": 6304,
+          "prior_rent": null,
+          "tradeout_amount": 6304,
+          "tradeout_pct": 0,
+          "concession": 0,
+          "net_rent": 0,
+          "move_in": "2026-12-16",
+          "term": "13"
+        },
+        {
+          "unit": "0635",
+          "unit_type": null,
+          "floor_plan": "cha1I",
+          "beds_baths": "1x1",
+          "sqft": 563,
+          "lease_rent": 4205,
+          "prior_rent": 3564,
+          "tradeout_amount": 0,
+          "tradeout_pct": 0,
+          "concession": 0,
+          "net_rent": 0,
+          "move_in": "2027-01-20",
+          "term": null
+        },
+        {
+          "unit": "0835",
+          "unit_type": null,
+          "floor_plan": "cha1I",
+          "beds_baths": "1x1",
+          "sqft": 563,
+          "lease_rent": 4105,
+          "prior_rent": 3596,
+          "tradeout_amount": null,
+          "tradeout_pct": 0,
+          "concession": 0,
+          "net_rent": 0,
+          "move_in": "2027-01-15",
+          "term": null
+        },
+        {
+          "unit": "2004",
+          "unit_type": null,
+          "floor_plan": "cha1jrb",
+          "beds_baths": "1x1",
+          "sqft": null,
+          "lease_rent": 3450,
+          "prior_rent": 3249,
+          "tradeout_amount": 0,
+          "tradeout_pct": 0,
+          "concession": 0,
+          "net_rent": 0,
+          "move_in": "2027-02-15",
+          "term": null
+        },
+        {
+          "unit": "0423",
+          "unit_type": null,
+          "floor_plan": "chs1C",
+          "beds_baths": "Studio",
+          "sqft": 467,
+          "lease_rent": 4001,
+          "prior_rent": 3037,
+          "tradeout_amount": 0,
+          "tradeout_pct": 0,
+          "concession": 0,
+          "net_rent": 0,
+          "move_in": "2027-01-16",
+          "term": null
+        },
+        {
+          "unit": "0729",
+          "unit_type": null,
+          "floor_plan": "cha1B",
+          "beds_baths": "1x1",
+          "sqft": 484,
+          "lease_rent": 4091,
+          "prior_rent": 3328,
+          "tradeout_amount": 0,
+          "tradeout_pct": 0,
+          "concession": 0,
+          "net_rent": 0,
+          "move_in": "2027-01-08",
+          "term": null
+        },
+        {
+          "unit": "0909",
+          "unit_type": null,
+          "floor_plan": "chs1D",
+          "beds_baths": "Studio",
+          "sqft": 470,
+          "lease_rent": 3400,
+          "prior_rent": 2758,
+          "tradeout_amount": 0,
+          "tradeout_pct": 0,
+          "concession": 0,
+          "net_rent": 0,
+          "move_in": "2027-01-03",
+          "term": null
+        },
+        {
+          "unit": "1903",
+          "unit_type": null,
+          "floor_plan": "chb2P",
+          "beds_baths": "2x2",
+          "sqft": null,
+          "lease_rent": 7425,
+          "prior_rent": 6570,
+          "tradeout_amount": 0,
+          "tradeout_pct": 0,
+          "concession": 0,
+          "net_rent": 0,
+          "move_in": "2027-01-23",
+          "term": null
+        }
+      ],
+      "checks": [
+        {
+          "check": "every lease reconciles to its own trade-out",
+          "ok": false,
+          "clean": 0,
+          "leases": 8
+        },
+        {
+          "check": "week-ending date found",
+          "ok": true,
+          "note": "2026-12-20 (from the filename)"
+        },
+        {
+          "check": "stopped at a section marker",
+          "ok": true,
+          "note": "stopped at row 51 ('cancel/denials')"
+        },
+        {
+          "check": "property resolved",
+          "ok": true,
+          "note": "Chorus (from the filename)"
+        }
+      ],
+      "problems": [
+        "the file disagrees with itself about which property it is: Information sheet says 'The Landing'. 'Chorus' is used, from the filename. The Information sheet is a template field and is not always updated",
+        "unit 2606: no prior lease rate \u2014 its trade-out cannot be verified",
+        "unit 0635: the report's own trade-out does not reconcile \u2014 rent 4205 less prior 3564 is 641, the report says 0 (0)",
+        "unit 0835: the report's own trade-out does not reconcile \u2014 rent 4105 less prior 3596 is 509, the report says None (0)",
+        "unit 2004: the report's own trade-out does not reconcile \u2014 rent 3450 less prior 3249 is 201, the report says 0 (0)",
+        "unit 0423: the report's own trade-out does not reconcile \u2014 rent 4001 less prior 3037 is 964, the report says 0 (0)",
+        "unit 0729: the report's own trade-out does not reconcile \u2014 rent 4091 less prior 3328 is 763, the report says 0 (0)",
+        "unit 0909: the report's own trade-out does not reconcile \u2014 rent 3400 less prior 2758 is 642, the report says 0 (0)",
+        "unit 1903: the report's own trade-out does not reconcile \u2014 rent 7425 less prior 6570 is 855, the report says 0 (0)"
+      ]
     }
   ]
 }
