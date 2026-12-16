@@ -400,7 +400,7 @@
   }
  },
  "meta": {
-  "generated_at": "2026-12-16T05:00:20.542426+00:00",
+  "generated_at": "2026-12-16T20:14:14.796122+00:00",
   "note": "The chain from a report in Google Drive to a card on the dashboard. The Drive side is derived from config/report_map.json, so a newly registered folder appears here by itself; the downstream edges are declared in scripts/build_lineage.py and checked against index.html and data.html on every run. Arrival times and as-of dates are read from what the pipeline actually wrote, not asserted.",
   "counts": {
    "live": 14,
@@ -2244,17 +2244,17 @@
     {
      "property": "335-third-street",
      "file": "data/335-third-street/eliseai_daily.json",
-     "as_of": "2026-12-15",
+     "as_of": "2026-12-16",
      "source_file": null,
-     "landed_at": "2026-12-15T16:39:00Z",
-     "detail": "118 day(s) recorded"
+     "landed_at": "2026-12-16T16:37:36Z",
+     "detail": "119 day(s) recorded"
     },
     {
      "property": "335 Third",
      "file": "Leasing AI Daily Report email (counts only; the prospect roster is never persisted)",
-     "as_of": "2026-12-15",
+     "as_of": "2026-12-16",
      "source_file": "Leasing AI Daily Report email (counts only; the prospect roster is never persisted)",
-     "landed_at": "2026-12-15T16:39:00Z",
+     "landed_at": "2026-12-16T16:37:36Z",
      "detail": "2 KPI cell(s): # of Tours/Leads/Applications, Open Elise Tasks"
     }
    ],
@@ -2470,10 +2470,10 @@
     {
      "property": "all",
      "file": "docs/rental_tracker.enc.json",
-     "as_of": "2026-12-14",
+     "as_of": "2026-12-15",
      "source_file": "Rental Rate Tracker, github.com/dbalduc/rental-rates (index.html)",
-     "landed_at": "2026-12-15T11:56:26Z",
-     "detail": "226 leases, 299 renewals and 96 weekly rows across 5 buildings, encrypted"
+     "landed_at": "2026-12-16T07:20:05Z",
+     "detail": "227 leases, 299 renewals and 96 weekly rows across 5 buildings, encrypted"
     }
    ],
    "status": "live"
@@ -2523,7 +2523,7 @@
      "file": "docs/metrics.json",
      "as_of": null,
      "source_file": null,
-     "landed_at": "2026-12-16T05:00:19.692983+00:00",
+     "landed_at": "2026-12-16T20:14:14.043754+00:00",
      "detail": "carried through the last pipeline run untouched"
     }
    ],
