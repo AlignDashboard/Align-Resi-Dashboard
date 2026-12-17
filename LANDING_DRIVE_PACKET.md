@@ -88,18 +88,18 @@ Four things worth knowing about the tables above:
 ## 2 · Current state
 
 <!-- BEGIN STATUS -->
-_Feed state as of 2026-12-16 — regenerate with `python scripts/landing_drive_status.py --write`._
+_Feed state as of 2026-12-17 — regenerate with `python scripts/landing_drive_status.py --write`._
 
 | Feed | Covers | Landed | Status |
 | --- | --- | --- | --- |
-| T12 statement | Nov 2026 | 2026-12-14 | 2d — current |
-| Budget | Jan 2026-Dec 2026 | 2026-09-16 | 91d — current |
-| **Rent roll** | 2026-12-07 | 2026-12-07 | **9d — DUE (every 7d)** |
-| Delinquency | — | 2026-12-14 | 2d — current |
-| **Weekly leasing** | 2026-09-20 | 2026-09-21 | **86d — DUE (every 7d)** |
-| Renewal tracker | 2027-03 | 2026-12-14 | 2d — current |
-| Unit directory | 2026-08-25 | 2026-08-26 | 112d — refresh on change only |
-| EliseAI bldg metrics | 2026-12-14 | 2026-12-14 | 2d — current |
+| T12 statement | Nov 2026 | 2026-12-14 | 3d — current |
+| Budget | Jan 2026-Dec 2026 | 2026-09-16 | 92d — current |
+| **Rent roll** | 2026-12-07 | 2026-12-07 | **10d — DUE (every 7d)** |
+| Delinquency | — | 2026-12-14 | 3d — current |
+| **Weekly leasing** | 2026-09-20 | 2026-09-21 | **87d — DUE (every 7d)** |
+| Renewal tracker | 2027-03 | 2026-12-14 | 3d — current |
+| Unit directory | 2026-08-25 | 2026-08-26 | 113d — refresh on change only |
+| EliseAI bldg metrics | 2026-12-14 | 2026-12-14 | 3d — current |
 | **EliseAI funnel** | — | — | **never arrived** |
 <!-- END STATUS -->
 
