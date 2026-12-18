@@ -400,7 +400,7 @@
   }
  },
  "meta": {
-  "generated_at": "2026-12-17T17:09:14.926747+00:00",
+  "generated_at": "2026-12-18T16:40:17.162348+00:00",
   "note": "The chain from a report in Google Drive to a card on the dashboard. The Drive side is derived from config/report_map.json, so a newly registered folder appears here by itself; the downstream edges are declared in scripts/build_lineage.py and checked against index.html and data.html on every run. Arrival times and as-of dates are read from what the pipeline actually wrote, not asserted.",
   "counts": {
    "live": 14,
@@ -2244,17 +2244,17 @@
     {
      "property": "335-third-street",
      "file": "data/335-third-street/eliseai_daily.json",
-     "as_of": "2026-12-16",
+     "as_of": "2026-12-17",
      "source_file": null,
-     "landed_at": "2026-12-16T16:37:36Z",
-     "detail": "119 day(s) recorded"
+     "landed_at": "2026-12-17T16:37:39Z",
+     "detail": "120 day(s) recorded"
     },
     {
      "property": "335 Third",
      "file": "Leasing AI Daily Report email (counts only; the prospect roster is never persisted)",
-     "as_of": "2026-12-16",
+     "as_of": "2026-12-17",
      "source_file": "Leasing AI Daily Report email (counts only; the prospect roster is never persisted)",
-     "landed_at": "2026-12-16T16:37:36Z",
+     "landed_at": "2026-12-17T16:37:39Z",
      "detail": "2 KPI cell(s): # of Tours/Leads/Applications, Open Elise Tasks"
     }
    ],
@@ -2470,9 +2470,9 @@
     {
      "property": "all",
      "file": "docs/rental_tracker.enc.json",
-     "as_of": "2026-12-16",
+     "as_of": "2026-12-17",
      "source_file": "Rental Rate Tracker, github.com/dbalduc/rental-rates (index.html)",
-     "landed_at": "2026-12-16T22:33:46Z",
+     "landed_at": "2026-12-17T19:38:14Z",
      "detail": "228 leases, 299 renewals and 98 weekly rows across 5 buildings, encrypted"
     }
    ],
@@ -2523,7 +2523,7 @@
      "file": "docs/metrics.json",
      "as_of": null,
      "source_file": null,
-     "landed_at": "2026-12-17T17:09:14.387254+00:00",
+     "landed_at": "2026-12-18T16:40:16.544246+00:00",
      "detail": "carried through the last pipeline run untouched"
     }
    ],
