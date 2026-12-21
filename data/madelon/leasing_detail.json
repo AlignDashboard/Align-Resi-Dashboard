@@ -3255,6 +3255,63 @@
         }
       ],
       "problems": []
+    },
+    {
+      "week_ending": "2026-12-20",
+      "source_file": "2026-12-21 12.20.26 - The Madelon - Daily Report .xlsx",
+      "landed_at": "2026-12-21T19:28:50.537Z",
+      "totals": {
+        "leases": 1,
+        "lease_rent": 4095.0,
+        "prior_rent": 0,
+        "tradeout_amount": 4095.0,
+        "tradeout_pct_mean": 0.0,
+        "sqft": 435.0,
+        "concession": 0
+      },
+      "leases": [
+        {
+          "unit": "509",
+          "unit_type": null,
+          "floor_plan": "A1 ",
+          "beds_baths": "1x1",
+          "sqft": 435.0,
+          "lease_rent": 4095.0,
+          "prior_rent": null,
+          "tradeout_amount": 4095,
+          "tradeout_pct": 0,
+          "concession": 0.0,
+          "net_rent": 4095,
+          "move_in": "2026-12-25",
+          "term": "15"
+        }
+      ],
+      "checks": [
+        {
+          "check": "every lease reconciles to its own trade-out",
+          "ok": false,
+          "clean": 0,
+          "leases": 1
+        },
+        {
+          "check": "week-ending date found",
+          "ok": true,
+          "note": "2026-12-20 (from the filename)"
+        },
+        {
+          "check": "stopped at a section marker",
+          "ok": true,
+          "note": "stopped at row 51 ('cancel/denials')"
+        },
+        {
+          "check": "property resolved",
+          "ok": true,
+          "note": "Madelon (from the filename)"
+        }
+      ],
+      "problems": [
+        "unit 509: no prior lease rate \u2014 its trade-out cannot be verified"
+      ]
     }
   ]
 }

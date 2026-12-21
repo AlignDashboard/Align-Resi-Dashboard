@@ -1,10 +1,10 @@
 {
   "report_type": "renewal_tracker",
   "property": "Chorus",
-  "as_of": "2027-03",
+  "as_of": "2027-04",
   "covers": {
     "from": "2024-04",
-    "to": "2027-03"
+    "to": "2027-04"
   },
   "months": [
     {
@@ -579,10 +579,10 @@
       "offered_rent": 84664.0,
       "wtd_increase": 0.242993,
       "statuses": {
-        "Notice": 2,
-        "Offer Accepted": 8,
-        "Renewed": 1,
-        "Waiting For Response": 6
+        "Notice": 5,
+        "Offer Accepted": 1,
+        "Renewed": 10,
+        "Waiting For Response": 1
       },
       "offer_basis": [
         "offer_difference (a difference)"
@@ -627,25 +627,43 @@
       "unresolved": 0,
       "sheet": "March 2027",
       "header_row": 8
+    },
+    {
+      "month": "2027-04",
+      "rows": 22,
+      "mean_increase": 0.35699,
+      "leases": 22,
+      "current_rent": 103969.0,
+      "offered_rent": 137827.0,
+      "wtd_increase": 0.325655,
+      "statuses": {
+        "Pending": 22
+      },
+      "offer_basis": [
+        "offer_difference (a difference)"
+      ],
+      "unresolved": 0,
+      "sheet": "April 2027",
+      "header_row": 8
     }
   ],
   "mtm": null,
   "unread_sheets": [
     {
       "sheet": "MTM",
-      "why": "'MTM': header found on row 2 but without current_rent"
+      "why": "'MTM': header found on row 8 but without current_rent"
     }
   ],
   "problems": [
     "1 sheet(s) were skipped because their header could not be matched \u2014 they are older layouts, and their months are absent from the series rather than wrong: MTM"
   ],
-  "source_file": "2026-12-14 Chorus 2026 Renewal Tracker.xlsx",
-  "landed_at": "2026-12-14T17:28:42.274Z",
+  "source_file": "2026-12-21 Chorus 2026 Renewal Tracker.xlsx",
+  "landed_at": "2026-12-21T18:28:41.503Z",
   "checks": [
     {
       "check": "month sheets read",
       "ok": true,
-      "note": "31 month sheet(s) read, 1 not read"
+      "note": "32 month sheet(s) read, 1 not read"
     },
     {
       "check": "MTM roster read",
