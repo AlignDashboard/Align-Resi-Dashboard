@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T20:08:02.887302+00:00",
+    "generated_at": "2026-12-22T17:54:33.326789+00:00",
     "portfolio": "Align Asset Management",
     "note": "Populated from uploaded reports. Placeholder charts await their source feeds."
   },
@@ -4001,8 +4001,8 @@
             "from": "2024-01",
             "to": "2027-03"
           },
-          "landed_at": "2026-12-14T18:29:06.392Z",
-          "source_file": "2026-12-14 Landing 2025 Renewal Tracker - Full.xlsx",
+          "landed_at": "2026-12-22T02:28:50.498Z",
+          "source_file": "2026-12-21 Landing 2025 Renewal Tracker - Full (54).xlsx",
           "months": [
             {
               "month": "2024-01",
@@ -4485,9 +4485,9 @@
               "current_rent": 73138.0,
               "offered_rent": 105512.0,
               "statuses": {
-                "Notice": 9,
+                "Notice": 11,
                 "Renewed": 1,
-                "Waiting For Response": 5
+                "Waiting For Response": 3
               }
             },
             {
@@ -4498,8 +4498,10 @@
               "current_rent": 49663.0,
               "offered_rent": 65610.0,
               "statuses": {
+                "Notice": 1,
                 "Offer Accepted": 1,
-                "Waiting For Response": 9
+                "Renewed": 1,
+                "Waiting For Response": 7
               }
             },
             {
@@ -4520,12 +4522,12 @@
             "market_rent": 238280.0,
             "statuses": {
               "(blank)": 2,
-              "MTM": 1,
+              "MTM": 3,
               "Moved Out": 8,
-              "Notice": 3,
-              "Offer Accepted": 2,
+              "Notice": 5,
+              "Offer Accepted": 3,
               "Renewed": 5,
-              "Waiting For Response": 12
+              "Waiting For Response": 7
             },
             "rows_without_rent": 0
           }
@@ -10801,7 +10803,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -12395,7 +12397,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -14042,7 +14044,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -15025,7 +15027,7 @@
         "properties_in_file": 10,
         "listings_in_file": 739,
         "source_file": "2026-10-06 HelloData - Simple - 335 Third Street.xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T17:28:32.665Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
