@@ -400,7 +400,7 @@
   }
  },
  "meta": {
-  "generated_at": "2026-12-23T17:49:00.725382+00:00",
+  "generated_at": "2026-12-24T17:37:22.608691+00:00",
   "note": "The chain from a report in Google Drive to a card on the dashboard. The Drive side is derived from config/report_map.json, so a newly registered folder appears here by itself; the downstream edges are declared in scripts/build_lineage.py and checked against index.html and data.html on every run. Arrival times and as-of dates are read from what the pipeline actually wrote, not asserted.",
   "counts": {
    "live": 14,
@@ -828,10 +828,10 @@
     },
     {
      "property": "335 Third",
-     "file": "2026-12-16 Delinquency_12_1_2026.xls - 335 3rd St (2).xlsx",
-     "as_of": "2026-12-14",
-     "source_file": "2026-12-16 Delinquency_12_1_2026.xls - 335 3rd St (2).xlsx",
-     "landed_at": "2026-12-16T20:28:30.776Z",
+     "file": "2026-12-23 Delinquency_12_1_2026.xls - 335 3rd St (3).xlsx",
+     "as_of": "2026-12-21",
+     "source_file": "2026-12-23 Delinquency_12_1_2026.xls - 335 3rd St (3).xlsx",
+     "landed_at": "2026-12-23T19:28:30.138Z",
      "detail": "1 KPI cell(s): Split Between 30/60/90"
     },
     {
@@ -920,10 +920,10 @@
     },
     {
      "property": "335 Third",
-     "file": "2026-12-16 Delinquency_12_1_2026.xls - 335 3rd St (2).xlsx",
-     "as_of": "2026-12-14",
-     "source_file": "2026-12-16 Delinquency_12_1_2026.xls - 335 3rd St (2).xlsx",
-     "landed_at": "2026-12-16T20:28:30.776Z",
+     "file": "2026-12-23 Delinquency_12_1_2026.xls - 335 3rd St (3).xlsx",
+     "as_of": "2026-12-21",
+     "source_file": "2026-12-23 Delinquency_12_1_2026.xls - 335 3rd St (3).xlsx",
+     "landed_at": "2026-12-23T19:28:30.138Z",
      "detail": "1 KPI cell(s): Split Between 30/60/90"
     },
     {
@@ -1473,9 +1473,9 @@
     {
      "property": "335-third-street",
      "file": "data/335-third-street/rent_roll.json",
-     "as_of": "2026-12-13",
-     "source_file": "2026-12-16 RentRoll12_14_2026 - 335 3rd St.xlsx",
-     "landed_at": "2026-12-16T20:28:39.233Z",
+     "as_of": "2026-12-20",
+     "source_file": "2026-12-23 RentRoll12_21_2026 - 335 3rd St.xlsx",
+     "landed_at": "2026-12-23T19:28:32.018Z",
      "detail": null
     },
     {
@@ -2244,17 +2244,17 @@
     {
      "property": "335-third-street",
      "file": "data/335-third-street/eliseai_daily.json",
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "source_file": null,
-     "landed_at": "2026-12-22T16:38:39Z",
-     "detail": "125 day(s) recorded"
+     "landed_at": "2026-12-23T16:37:23Z",
+     "detail": "126 day(s) recorded"
     },
     {
      "property": "335 Third",
      "file": "Leasing AI Daily Report email (counts only; the prospect roster is never persisted)",
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "source_file": "Leasing AI Daily Report email (counts only; the prospect roster is never persisted)",
-     "landed_at": "2026-12-22T16:38:39Z",
+     "landed_at": "2026-12-23T16:37:23Z",
      "detail": "2 KPI cell(s): # of Tours/Leads/Applications, Open Elise Tasks"
     }
    ],
@@ -2523,7 +2523,7 @@
      "file": "docs/metrics.json",
      "as_of": null,
      "source_file": null,
-     "landed_at": "2026-12-23T17:48:59.966311+00:00",
+     "landed_at": "2026-12-24T17:37:21.912281+00:00",
      "detail": "carried through the last pipeline run untouched"
     }
    ],

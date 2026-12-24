@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T17:48:59.966311+00:00",
+    "generated_at": "2026-12-24T17:37:21.912281+00:00",
     "portfolio": "Align Asset Management",
     "note": "Populated from uploaded reports. Placeholder charts await their source feeds."
   },
@@ -3733,9 +3733,9 @@
         "name": "Madelon"
       },
       {
-        "as_of": "2026-12-13",
-        "landed_at": "2026-12-16T20:28:39.233Z",
-        "source_file": "2026-12-16 RentRoll12_14_2026 - 335 3rd St.xlsx",
+        "as_of": "2026-12-20",
+        "landed_at": "2026-12-23T19:28:32.018Z",
+        "source_file": "2026-12-23 RentRoll12_21_2026 - 335 3rd St.xlsx",
         "units": 38,
         "occupied": 9,
         "vacant": 29,
@@ -3950,7 +3950,7 @@
           {
             "check": "as-of date found",
             "ok": true,
-            "note": "2026-12-13"
+            "note": "2026-12-20"
           },
           {
             "check": "stopped at a section marker",
@@ -10803,7 +10803,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -12397,7 +12397,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -14044,7 +14044,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -15027,7 +15027,7 @@
         "properties_in_file": 10,
         "listings_in_file": 739,
         "source_file": "2026-10-06 HelloData - Simple - 335 Third Street.xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T17:28:32.665Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
