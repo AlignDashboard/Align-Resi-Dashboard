@@ -400,7 +400,7 @@
   }
  },
  "meta": {
-  "generated_at": "2026-12-24T17:37:22.608691+00:00",
+  "generated_at": "2026-12-25T17:33:11.883263+00:00",
   "note": "The chain from a report in Google Drive to a card on the dashboard. The Drive side is derived from config/report_map.json, so a newly registered folder appears here by itself; the downstream edges are declared in scripts/build_lineage.py and checked against index.html and data.html on every run. Arrival times and as-of dates are read from what the pipeline actually wrote, not asserted.",
   "counts": {
    "live": 14,
@@ -2244,17 +2244,17 @@
     {
      "property": "335-third-street",
      "file": "data/335-third-street/eliseai_daily.json",
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "source_file": null,
-     "landed_at": "2026-12-23T16:37:23Z",
-     "detail": "126 day(s) recorded"
+     "landed_at": "2026-12-24T16:37:26Z",
+     "detail": "127 day(s) recorded"
     },
     {
      "property": "335 Third",
      "file": "Leasing AI Daily Report email (counts only; the prospect roster is never persisted)",
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "source_file": "Leasing AI Daily Report email (counts only; the prospect roster is never persisted)",
-     "landed_at": "2026-12-23T16:37:23Z",
+     "landed_at": "2026-12-24T16:37:26Z",
      "detail": "2 KPI cell(s): # of Tours/Leads/Applications, Open Elise Tasks"
     }
    ],
@@ -2523,7 +2523,7 @@
      "file": "docs/metrics.json",
      "as_of": null,
      "source_file": null,
-     "landed_at": "2026-12-24T17:37:21.912281+00:00",
+     "landed_at": "2026-12-25T17:33:11.023792+00:00",
      "detail": "carried through the last pipeline run untouched"
     }
    ],
