@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T17:19:47.676846+00:00",
+    "generated_at": "2026-12-28T21:26:35.440320+00:00",
     "portfolio": "Align Asset Management",
     "note": "Populated from uploaded reports. Placeholder charts await their source feeds."
   },
@@ -4584,8 +4584,8 @@
             "from": "2024-04",
             "to": "2027-04"
           },
-          "landed_at": "2026-12-21T18:28:41.503Z",
-          "source_file": "2026-12-21 Chorus 2026 Renewal Tracker.xlsx",
+          "landed_at": "2026-12-28T19:28:53.527Z",
+          "source_file": "2026-12-28 Chorus 2026 Renewal Tracker.xlsx",
           "months": [
             {
               "month": "2024-04",
@@ -4730,84 +4730,6 @@
                 "Offer Accepted": 6,
                 "Renewed": 6,
                 "Waiting For Response": 2
-              }
-            },
-            {
-              "month": "2025-08",
-              "leases": 24,
-              "mean_increase": 0.02896,
-              "wtd_increase": 0.025714,
-              "current_rent": 96716.0,
-              "offered_rent": 99203.0,
-              "statuses": {
-                "MTM": 5,
-                "Notice": 10,
-                "Renewed": 9
-              }
-            },
-            {
-              "month": "2025-09",
-              "leases": 16,
-              "mean_increase": 0.02404,
-              "wtd_increase": 0.031986,
-              "current_rent": 70436.0,
-              "offered_rent": 72689.0,
-              "statuses": {
-                "MTM": 6,
-                "Notice": 4,
-                "Renewed": 6
-              }
-            },
-            {
-              "month": "2025-10",
-              "leases": 36,
-              "mean_increase": 0.017523,
-              "wtd_increase": 0.018689,
-              "current_rent": 153404.0,
-              "offered_rent": 156271.0,
-              "statuses": {
-                "MTM": 10,
-                "Notice": 10,
-                "Renewed": 16
-              }
-            },
-            {
-              "month": "2025-11",
-              "leases": 9,
-              "mean_increase": 0.038557,
-              "wtd_increase": 0.037738,
-              "current_rent": 36144.0,
-              "offered_rent": 37508.0,
-              "statuses": {
-                "MTM": 5,
-                "Notice": 3,
-                "Renewed": 1
-              }
-            },
-            {
-              "month": "2025-12",
-              "leases": 19,
-              "mean_increase": 0.024615,
-              "wtd_increase": 0.028382,
-              "current_rent": 78147.0,
-              "offered_rent": 80365.0,
-              "statuses": {
-                "MTM": 4,
-                "Notice": 7,
-                "Renewed": 8
-              }
-            },
-            {
-              "month": "2026-01",
-              "leases": 31,
-              "mean_increase": 0.049788,
-              "wtd_increase": 0.049666,
-              "current_rent": 123847.0,
-              "offered_rent": 129998.0,
-              "statuses": {
-                "MTM": 3,
-                "Notice": 12,
-                "Renewed": 16
               }
             },
             {
@@ -4961,10 +4883,10 @@
               "current_rent": 68113.0,
               "offered_rent": 84664.0,
               "statuses": {
+                "MTM": 1,
                 "Notice": 5,
                 "Offer Accepted": 1,
-                "Renewed": 10,
-                "Waiting For Response": 1
+                "Renewed": 10
               }
             },
             {
@@ -4976,7 +4898,8 @@
               "offered_rent": 165046.7,
               "statuses": {
                 "Notice": 1,
-                "Pending": 30
+                "Pending": 29,
+                "Renewed": 1
               }
             },
             {
@@ -4993,10 +4916,10 @@
             {
               "month": "2027-04",
               "leases": 22,
-              "mean_increase": 0.35699,
-              "wtd_increase": 0.325655,
+              "mean_increase": 0.360543,
+              "wtd_increase": 0.330368,
               "current_rent": 103969.0,
-              "offered_rent": 137827.0,
+              "offered_rent": 138317.0,
               "statuses": {
                 "Pending": 22
               }
@@ -10803,7 +10726,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -12397,7 +12320,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -14044,7 +13967,7 @@
         "properties_in_file": 36,
         "listings_in_file": 6526,
         "source_file": "2026-10-06 HelloData - Simple - Align San Francisco Comps (Mid Market, Mission, Dogpatch_Mission Bay).xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T23:28:31.629Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
@@ -15027,7 +14950,7 @@
         "properties_in_file": 10,
         "listings_in_file": 739,
         "source_file": "2026-10-06 HelloData - Simple - 335 Third Street.xlsx",
-        "landed_at": null,
+        "landed_at": "2026-10-06T17:28:32.665Z",
         "checks": [
           {
             "check": "every listed building is described in 'Property Data'",
