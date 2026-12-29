@@ -771,10 +771,10 @@
       "offered_rent": 65610.0,
       "wtd_increase": 0.321104,
       "statuses": {
-        "Notice": 1,
+        "Notice": 3,
         "Offer Accepted": 1,
         "Renewed": 1,
-        "Waiting For Response": 7
+        "Waiting For Response": 5
       },
       "offer_basis": [
         "offered_rent (a rate)"
@@ -792,7 +792,8 @@
       "offered_rent": 132088.0,
       "wtd_increase": 0.312976,
       "statuses": {
-        "Waiting For Response": 21
+        "Notice": 3,
+        "Waiting For Response": 18
       },
       "offer_basis": [
         "offered_rent (a rate)"
@@ -1290,8 +1291,8 @@
     "2025-04 appears on two sheets ('April 2025 - Pending Approval' with 24 offers and 'April 2025' with 25); the fuller one is used",
     "2025-07 appears on two sheets ('July 2025 (2)' with 21 offers and 'July 2025' with 21); the fuller one is used"
   ],
-  "source_file": "2026-12-21 Landing 2025 Renewal Tracker - Full (54).xlsx",
-  "landed_at": "2026-12-22T02:28:50.498Z",
+  "source_file": "2026-12-28 Landing 2025 Renewal Tracker - Full (55).xlsx",
+  "landed_at": "2026-12-29T00:28:33.642Z",
   "checks": [
     {
       "check": "month sheets read",
